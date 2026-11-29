@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-11-29",
+ "lang": "ja",
+ "title": "オープンAI、アップルを逆提訴",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十一月二十九日日曜日、おはようございます。",
+   "show": "あさAIラジオです。11月29日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAIが逆提訴",
+   "points": [
+    "OpenAIがAppleを逆提訴",
+    "取引先への圧力を主張",
+    "Appleは「目くらまし」"
+   ],
+   "details": [
+    "Appleがこの夏、企業秘密の盗用でOpenAIを訴えたのに対し、OpenAIが反訴したとBloombergが報じました。",
+    "反訴では、ハードウェア参入を前にAppleが取引先へOpenAIと組まないよう不当に圧力をかけたと主張しています。",
+    "Appleは、訴訟の中身から目をそらす試みだとし、OpenAIはすでに機密情報の使用停止を命じられていると述べました。"
+   ],
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイとアップルの裁判のお話です。",
+     "show": "OpenAIとAppleの裁判"
+    },
+    {
+     "say": "この夏、企業秘密の盗用でオープンエーアイを訴えたアップルに、オープンエーアイが訴え返しました。",
+     "show": "OpenAIがAppleを逆提訴"
+    },
+    {
+     "say": "アップルが取引先に、オープンエーアイと組まないよう不当な圧力をかけた、と主張しているそうです。",
+     "show": "取引先への不当な圧力を主張"
+    }
+   ],
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "link": {
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ | TechCrunch",
+    "site": "TechCrunch",
+    "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+    "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180"
+   }
+  },
+  {
+   "label": "Sakanaが独自モデル",
+   "points": [
+    "基盤モデル「Sawara」",
+    "2027年初めに小型版",
+    "製造業と安全保障に"
+   ],
+   "details": [
+    "Sakana AIのデイビッド・ハCEOが、開発する基盤モデル「Sawara」についてTechCrunchに語りました。",
+    "今月から開発を始め、2027年初めに小規模なモデルを公開し、その後に大きな版を出す計画です。",
+    "長期的には製造業や産業を支えるのが狙いで、短期的には日本にセキュリティ関連の需要があるとしています。"
+   ],
+   "lines": [
+    {
+     "say": "続いては、日本のスタートアップ、サカナエーアイのお話です。",
+     "show": "日本のSakana AIの話題"
+    },
+    {
+     "say": "独自の基盤モデル、サワラを今月から作り始めて、2027年の初めに小さめのモデルを公開する予定です。",
+     "show": "Sawaraの小型版を2027年初めに"
+    },
+    {
+     "say": "長い目では製造業を支えるのが狙いで、日本ではセキュリティ向けの需要もある、と話しています。",
+     "show": "製造業とセキュリティに"
+    }
+   ],
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "link": {
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security | TechCrunch",
+    "site": "TechCrunch",
+    "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+    "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180"
+   }
+  },
+  {
+   "label": "AI音声で虚偽通報",
+   "points": [
+    "AI音声で虚偽通報が増加",
+    "担当者の約14%が標的に",
+    "見分ける訓練も実施"
+   ],
+   "details": [
+    "アメリカで、人の声と変わらないAI音声を使った警察への虚偽通報が問題になっていると、NPRが報じました。",
+    "2026年6月の専門家766人への調査で、通報受付担当者の約14％がAIツールを使った攻撃の標的になったと答えました。",
+    "当局は、AIが推測しにくい細かい質問をするなど、AI音声を見分ける訓練を行っています。"
+   ],
+   "lines": [
+    {
+     "say": "次は、ちょっと心配なニュースです。アメリカで、エーアイ音声を使った、警察へのうその通報が問題になっています。",
+     "show": "AI音声で警察へ虚偽通報"
+    },
+    {
+     "say": "調査では、通報を受ける担当者のおよそ14パーセントが、エーアイを使った攻撃の標的になったと答えたそうです。",
+     "show": "担当者の約14%が標的に"
+    },
+    {
+     "say": "当局は、エーアイが答えにくい細かい質問をするなど、見分ける訓練を進めているそうですよ。",
+     "show": "見分ける訓練を実施"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261128-fake-911-call-ai/",
+   "link": {
+    "url": "https://gigazine.net/news/20261128-fake-911-call-ai/",
+    "title": "AI音声による虚偽通報が深刻化",
+    "site": "GIGAZINE",
+    "description": "人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。",
+    "image": "https://i.gzn.jp/img/2026/11/28/fake-911-call-ai/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、大きな会社どうしの裁判から、日本発のモデルづくり、エーアイ音声の悪用まで、いろいろな動きがありました。",
+   "show": "裁判、国産モデル、AI音声の悪用"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
