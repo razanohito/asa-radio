@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 80.03,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.432,
+   "show": "あさAIラジオです。11月29日日曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.682,
+   "end": 7.783,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.583,
+   "end": 11.826,
+   "show": "OpenAIとAppleの裁判",
+   "part": 1
+  },
+  {
+   "start": 12.076,
+   "end": 17.964,
+   "show": "OpenAIがAppleを逆提訴",
+   "part": 1
+  },
+  {
+   "start": 18.214,
+   "end": 24.07,
+   "show": "取引先への不当な圧力を主張",
+   "part": 1
+  },
+  {
+   "start": 24.87,
+   "end": 28.945,
+   "show": "日本のSakana AIの話題",
+   "part": 2
+  },
+  {
+   "start": 29.195,
+   "end": 36.736,
+   "show": "Sawaraの小型版を2027年初めに",
+   "part": 2
+  },
+  {
+   "start": 36.986,
+   "end": 43.215,
+   "show": "製造業とセキュリティに",
+   "part": 2
+  },
+  {
+   "start": 44.015,
+   "end": 51.973,
+   "show": "AI音声で警察へ虚偽通報",
+   "part": 3
+  },
+  {
+   "start": 52.223,
+   "end": 59.636,
+   "show": "担当者の約14%が標的に",
+   "part": 3
+  },
+  {
+   "start": 59.886,
+   "end": 66.073,
+   "show": "見分ける訓練を実施",
+   "part": 3
+  },
+  {
+   "start": 66.873,
+   "end": 75.097,
+   "show": "裁判、国産モデル、AI音声の悪用",
+   "part": 4
+  },
+  {
+   "start": 75.347,
+   "end": 79.027,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.583
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.583,
+   "end": 24.87
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.87,
+   "end": 44.015
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 44.015,
+   "end": 66.873
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 66.873,
+   "end": 80.03
+  }
+ ],
+ "made_at": "2026-11-29T14:19:36"
 }
