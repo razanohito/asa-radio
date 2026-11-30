@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "ja",
+ "title": "ZOZOTOWN、最大594万人分漏えいか",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十一月三十日月曜日、おはようございます。",
+   "show": "あさテックラジオです。11月30日月曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ZOZOTOWNに不正アクセス",
+   "points": [
+    "最大約594万人分の注文情報",
+    "開発環境の過去データ",
+    "氏名や連絡先は含まず"
+   ],
+   "details": [
+    "ZOZOは11月27日、ZOZOTOWNの開発環境が不正アクセスを受け、最大約594万人分の注文内容などが漏えいしたおそれがあると発表しました。",
+    "開発環境に複製していた過去の本番データで、注文内容や金額、ポイント履歴、郵便番号、靴のサイズなどが対象です。",
+    "氏名、住所、電話番号、メールアドレス、クレジットカード情報、パスワードは含まれていないとしています。"
+   ],
+   "lines": [
+    {
+     "say": "まずは、ゾゾタウンの開発環境への不正アクセスです。最大およそ594万人分の注文情報などが漏れたおそれがあります。",
+     "show": "ZOZOTOWN、最大約594万人分"
+    },
+    {
+     "say": "開発用にコピーしていた過去のデータで、注文内容やポイントの履歴、郵便番号などが対象です。",
+     "show": "過去の注文内容や郵便番号など"
+    },
+    {
+     "say": "氏名や連絡先、クレジットカードの情報、パスワードは含まれていないとのことです。",
+     "show": "氏名・連絡先・カード情報は対象外"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+    "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
+    "site": "ITmedia NEWS",
+    "description": "開発環境のデータベースにコピーしていた過去の時点の本番環境のデータ漏えいした可能性がある。さらに、開発環境の管理用ページからクラウド上の本番環境を経由し、ZOZOの自社サーバ上のデータベースの一部にも不正アクセスされた。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2611/30/2000003547/10013217/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "auのNetflix等値上げ",
+   "points": [
+    "2027年6月1日から改定",
+    "セットプランは月99円上げ",
+    "ベーシックは6月末で終了"
+   ],
+   "details": [
+    "KDDIと沖縄セルラーは、2027年6月1日からauとUQモバイルでNetflixとApple Musicの料金・サービス内容を改定します。",
+    "Netflixの「広告つきスタンダード」付きプランなどでは月額99円の値上げで、個別加入のNetflixは100円〜300円上がります。",
+    "受付を終えている「Netflix（ベーシック）」は2027年6月30日で提供を終え、契約中の人は自動的に退会扱いになります。"
+   ],
+   "lines": [
+    {
+     "say": "続いては、エーユーとユーキューモバイルの料金のお知らせです。2027年6月1日から、ネットフリックスとアップルミュージックの料金が変わります。",
+     "show": "au・UQのNetflix等が値上げ"
+    },
+    {
+     "say": "たとえば、ネットフリックスの広告つきスタンダードが付いたプランは、月99円の値上げです。",
+     "show": "セットプランは月99円上げ"
+    },
+    {
+     "say": "また、ネットフリックスのベーシックは、2027年6月30日で提供が終わります。",
+     "show": "ベーシックは27年6月末で終了"
+    }
+   ],
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2160418.html",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2160418.html",
+    "title": "auとUQモバイルがNetflix／Apple Musicを27年6月値上げ 月99円～　ベーシック終了も",
+    "site": "ケータイ Watch",
+    "description": "KDDIと沖縄セルラーは、2027年6月1日からauとUQモバイルでNetflix／Apple Musicの料金・サービス内容を改定する。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/418/auuq.png",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "Ladybirdがアルファ版",
+   "points": [
+    "ゼロから作るブラウザ",
+    "MacとLinuxで公開",
+    "Windows版も計画"
+   ],
+   "details": [
+    "非営利団体のLadybird Browser Initiativeが、ブラウザ「Ladybird」がアルファ版に到達したと発表しました。",
+    "ChromiumやWebKitのフォークではなく、レンダリングエンジンやJavaScriptエンジンをゼロから開発しています。",
+    "今回はmacOSとLinux向けで、一部のサイトでは正常に動かずクラッシュすることもあるとしています。Windows版も計画中です。"
+   ],
+   "lines": [
+    {
+     "say": "次は、ゼロから作られているウェブブラウザ、レディバードが、アルファ版になったお話です。",
+     "show": "Ladybirdがアルファ版に"
+    },
+    {
+     "say": "既存のブラウザを元にせず、表示の仕組みもジャバスクリプトの処理も、一から開発しています。",
+     "show": "エンジンからゼロから開発"
+    },
+    {
+     "say": "今回はマックとリナックス向けで、まだ一部のサイトでは動かないこともあるそうです。ウィンドウズ版も予定されています。",
+     "show": "Mac・Linux向け、Windows版も予定"
+    }
+   ],
+   "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+   "link": {
+    "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+    "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+    "site": "www.publickey1.jp",
+    "description": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ...",
+    "image": "https://www.publickey1.jp/2026/ladybird-alpha01.png",
+    "icon": "https://www.publickey1.jp/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ゾゾタウンの情報漏えい、エーユーの料金改定、そして新しいブラウザ、レディバードのお話でした。",
+   "show": "ZOZO漏えい、au改定、Ladybird"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
