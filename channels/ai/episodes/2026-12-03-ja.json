@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-03",
+ "lang": "ja",
+ "title": "グーグル、音声AI「Gemini 4 Live」発表",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月三日木曜日、おはようございます。",
+   "show": "あさAIラジオです。12月3日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Gemini 4 Live登場",
+   "points": [
+    "応答が3倍速く",
+    "カメラ映像を見守る",
+    "翻訳の待ち時間短縮"
+   ],
+   "details": [
+    "グーグルによると、新しい音声AIモデルは前の世代より3倍速く応答できる",
+    "開発者向けの「プロアクティブビデオ」は、カメラ映像や画面を分析し、変化があると知らせる。AI StudioとGemini Live APIで使える",
+    "Gemini 4 Live Translateは翻訳の待ち時間を3秒超から2秒に短縮。Geminiアプリと検索のSearch Liveで提供開始"
+   ],
+   "lines": [
+    {
+     "say": "グーグルが、音声エーアイの新しいモデル、ジェミニ フォー ライブを発表しました。前の世代より三倍速く応答できるそうです。",
+     "show": "グーグルが「Gemini 4 Live」発表、応答3倍速く"
+    },
+    {
+     "say": "開発者向けには、カメラの映像や画面を見守って、変化があると知らせる機能も出ています。",
+     "show": "映像の変化を知らせる機能も開発者向けに"
+    },
+    {
+     "say": "翻訳用のモデルも、待ち時間が三秒あまりから二秒に短くなりました。会話がもっと自然になりそうですね。",
+     "show": "翻訳の待ち時間は3秒超から2秒に"
+    }
+   ],
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "link": {
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "site": "The Verge",
+    "description": "Gemini 4 Live Translate is getting a speed boost, too.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "dotsがPlusでも",
+   "points": [
+    "常時稼働のエージェント",
+    "Plus全員が利用可能",
+    "欧州などでも提供"
+   ],
+   "details": [
+    "dotsは9月に発表された常時稼働型のエージェント機能。目標に応じてクラウドやローカルのコンピュータを操作し自律的に動く",
+    "12月2日（現地時間）、Plus、Pro、Business、Enterpriseの全ユーザーが利用可能に。11月にPlusの一部で提供を始めていた",
+    "発表当初は対象外だった欧州、スイス、英国でも提供を始めた"
+   ],
+   "lines": [
+    {
+     "say": "続いては、オープンエーアイです。常に動き続けるエージェント機能、ドッツが、プラスプランの全員で使えるようになりました。",
+     "show": "OpenAI「dots」がPlus全ユーザーに"
+    },
+    {
+     "say": "ドッツは、設定した目標に合わせて、クラウドや手元のコンピューターを操作して、自分で作業を進める機能です。",
+     "show": "目標に合わせてPCを操作し自律的に動く"
+    },
+    {
+     "say": "これまで対象外だったヨーロッパ、スイス、イギリスでも提供が始まったそうです。",
+     "show": "欧州・スイス・英国でも提供開始"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+    "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
+    "site": "ITmedia AI＋",
+    "description": "OpenAIは常時稼働エージェント機能「dots」を全ての「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。（1/2 ページ）",
+    "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/03/2000003671/10013591/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "リーマン予想の賞金は",
+   "points": [
+    "Claudeと証明を発表",
+    "賞金は協議を継続",
+    "ルールはAI以前のもの"
+   ],
+   "details": [
+    "アンソロピックのアルポゲ氏は11月20日、AIモデルのClaudeとともにリーマン予想を証明したと発表。証明はLeanで公開され、第三者の検証が続く",
+    "100万ドルの賞金をかけていたクレイ数学研究所のブリッドソン所長は、前例のない状況で協議を続けており、まだ決めていないと話した",
+    "所長は、ミレニアム懸賞問題のルールはAI以前の時代に作られたと説明。規定では通常、査読付きの専門誌への掲載が必要"
+   ],
+   "lines": [
+    {
+     "say": "次は研究の話題です。アンソロピックの研究者が、エーアイのクロードとともに、数学の難問、リーマン予想を証明したと発表しています。",
+     "show": "Claudeとリーマン予想を証明したと発表"
+    },
+    {
+     "say": "百万ドルの賞金をかけていたクレイ数学研究所は、前例のない状況なので、協議を続けていて、まだ決めていないそうです。",
+     "show": "クレイ数学研究所、賞金の授与はまだ協議中"
+    },
+    {
+     "say": "懸賞問題のルールは、エーアイ以前の時代に作られたものだと説明しています。どう決まるのか、気になりますね。",
+     "show": "ルールは「AI以前の時代」に作成"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261203-riemann-hypothesis-prize/",
+   "link": {
+    "url": "https://gigazine.net/news/20261203-riemann-hypothesis-prize/",
+    "title": "リーマン予想を解いた者に100万ドルを約束していたクレイ数学研究所はAnthropicのアルポゲ氏に賞金を授与するかどうか検討中",
+    "site": "GIGAZINE",
+    "description": "AI開発企業Anthropicの研究者であるレベント・アルポゲ氏は、AnthropicのAIモデルであるClaudeとともに数学の未解決問題であるリーマン予想を証明したと2026年11月20日に発表しました。「リーマン予想を証明したら100万ドル(約1億6000万円)」の賞金を約束していたクレイ数学研究所は、アルポゲ氏に賞金を授与するかどうかを決定しかねていると話しています。",
+    "image": "https://i.gzn.jp/img/2026/12/03/riemann-hypothesis-prize/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、速くなった音声エーアイ、広がるエージェント、そしてエーアイと数学のお話でした。",
+   "show": "音声AI、エージェント、AIと数学の話題でした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
