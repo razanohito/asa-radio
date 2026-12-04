@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 89.21,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.931,
+   "show": "あさAIラジオです。12月4日金曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.181,
+   "end": 7.282,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.082,
+   "end": 15.495,
+   "show": "富士通が国産LLM「Kozuchi PHOTON」を開発",
+   "part": 1
+  },
+  {
+   "start": 15.745,
+   "end": 21.793,
+   "show": "26種のテストのうち21種でGemma 4を上回る",
+   "part": 1
+  },
+  {
+   "start": 22.043,
+   "end": 29.969,
+   "show": "複数のAIを組み合わせる技術の実証も開始",
+   "part": 1
+  },
+  {
+   "start": 30.769,
+   "end": 37.105,
+   "show": "グーグルが医療特化AI「MedGemma 2」を公開",
+   "part": 2
+  },
+  {
+   "start": 37.355,
+   "end": 42.453,
+   "show": "電子カルテの参照や医学的な計算に対応",
+   "part": 2
+  },
+  {
+   "start": 42.703,
+   "end": 52.421,
+   "show": "軽量版はスマホでオフライン動作",
+   "part": 2
+  },
+  {
+   "start": 53.221,
+   "end": 63.706,
+   "show": "画像生成AI「FLUX 3.1 Image」が公開",
+   "part": 3
+  },
+  {
+   "start": 63.956,
+   "end": 70.548,
+   "show": "人による評価でNano Banana 2.1を上回る",
+   "part": 3
+  },
+  {
+   "start": 70.798,
+   "end": 76.035,
+   "show": "部分編集に強く、4K画像を13秒で生成",
+   "part": 3
+  },
+  {
+   "start": 76.835,
+   "end": 84.281,
+   "show": "国産LLM、医療AI、画像AIと新モデルが続々",
+   "part": 4
+  },
+  {
+   "start": 84.531,
+   "end": 88.211,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.082
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.082,
+   "end": 30.769
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.769,
+   "end": 53.221
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 53.221,
+   "end": 76.835
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 76.835,
+   "end": 89.21
+  }
+ ],
+ "made_at": "2026-12-04T14:20:42"
 }
