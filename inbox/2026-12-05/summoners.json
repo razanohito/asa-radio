@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-05",
+ "channel": "summoners",
+ "name": "サマナ朝通信",
+ "news": {
+  "topic": "スマホゲーム『サマナーズウォー: Sky Arena』（と関連タイトル）のアップデート、イベント、コラボ、eスポーツ大会（SWC）などの新しい話題",
+  "count": 3,
+  "min": 1,
+  "hours": 168,
+  "caster_name": "せんぱい",
+  "persona": "サマナーズウォーにくわしい、面倒見のいい先輩キャラの女の子（ゆっくり解説の解説役）",
+  "tone": "明るく、頼れる先輩らしく。事実はていねいに",
+  "farewell": "それでは今日も、よいサマナーライフを。",
+  "pick_rules": [
+   "新キャラ（新モンスター）、二次覚醒、バランス調整、イベント、コラボ、アップデート、SWCを優先する",
+   "公式の発表（お知らせ・パッチノート・運営の投稿）に加えて、海外コミュニティ（Reddit）、YouTube の攻略動画、海外の攻略サイト・ブログも選んでよい",
+   "公式でない情報は、出どころがはっきりしていて、中身が本文（動画なら概要欄）に書いてあるものだけ。データ解析のリーク、根拠のないうわさは選ばない",
+   "同じ新キャラの話題は、公式と攻略情報をまとめて1本にする"
+  ],
+  "write_rules": [
+   "英語や韓国語の記事・動画も、日本語で話す",
+   "公式でない情報は「海外のコミュニティでは」「攻略動画では」など、出どころを言ってから話す。評価は誰の意見かを言い、断定しない",
+   "ゲーム内の名前（モンスター名・コンテンツ名）は、日本版の正式な表記がわからなければ、記事の表記をカタカナにする",
+   "番組は非公式のファン番組なので、運営の代弁はしない"
+  ],
+  "web_search": {
+   "queries": [
+    "Summoners War new monster",
+    "Summoners War patch notes",
+    "Summoners War update",
+    "Summoners War collab",
+    "Summoners War reddit official announcement",
+    "Summoners War SWC",
+    "서머너즈 워 신규 몬스터",
+    "サマナーズウォー 新モンスター"
+   ]
+  }
+ },
+ "candidates": [
+  {
+   "title": "ランニングアクションからパズル、放置系まで！Com2uS Holdings、『NOM』をベースにした新作3タイトルを発表",
+   "url": "https://prtimes.jp/main/html/rd/p/000001045.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像: https://prtimes.jp/i/9066/1045/resize/d9066-1045-d4a89fa1c0986c34d20f-0.png ]\n株式会社Com2uS Japanは、Com2uS Holdingsの代表的IPの『NOM』に斬新なアイデアを組み合わせた新作ゲーム3タイトルを発...",
+   "published": "2026-12-03T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001045.000009066.html",
+    "title": "ランニングアクションからパズル、放置系まで！Com2uS Holdings、『NOM』をベースにした新作3タイトルを発表",
+    "site": "プレスリリース・ニュースリリース配信\u0000\u0000シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月3日 14時28分）ランニングアクションからパズル、放置系まで！Com2uS Holdings、『NOM』をベースにした新作3タイトルを発表",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1045/9066-1045-d45a0627e13bd7d1858dcf49be34e3c1-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "株式会社Com2uS Japanは、Com2uS Holdingsの代表的IPの『NOM』に斬新なアイデアを組み合わせた新作ゲーム3タイトルを発表したことをお知らせいたします。\n今回発表した『NOM: Reverse』、『Idle NOM』、『NOM: Beyond』は、2026年1月に開催されたゲーム公募企画「NOM Arena」の受賞作品です。\n原作となる『NOM』は、2003年にCom2uS Holdings（旧GAMEVIL）がリリースしたモバイルゲームです。\nフィーチャーフォン本体を実際に回転させながらプレイするという画期的なゲームシステムで、当時のモバイルゲーム市場にブームを巻き起こしました。\n韓国のモバイル技術大賞で情報通信部長官賞を受賞したほか、シリーズは6作品にわたって展開され、多くのファンを獲得しました。\nシンプルながらも個性的なキャラクターデザインや、画面を回転させるという斬新な発想は、今回発表した3タイトルにも受け継がれ、それぞれ異なるゲーム性に生かされています。\n『NOM: Reverse』と『Idle NOM』はPCゲームプラットフォーム「Steam」にて、『NOM: Beyond』はコミュニティプラットフォーム「PLAY3」にてリリースを予定しています。\n大賞を受賞した『NOM: Reverse』は、原作の特徴である「画面回転」のアイデアを現代風にアレンジした2Dパズルプラットフォーマーです。\n「NOM」が壁を伝って移動し、画面の向きを切り替えるたびに重力の方向も変化する仕組みを採用しています。\n空間を立体的に捉えながら道を切り開いていく、新感覚の爽快感をお楽しみいただけます。\n『Idle NOM』は、複雑な操作を必要とせず、原作ならではのスピード感あふれるアクションとキャラクターの成長を楽しめる放置系ゲームです。\n『NOM: Beyond』は、ランニングアクションにパズル要素を組み合わせたタイトルで、アクションの爽快感と謎解きの面白さを兼ね備えています。\n各タイトルの詳細なリリーススケジュールや情報は、順次公開を予定しております。\n□ Com2uS Holdings公式サイト\nhttps://holdings.com2us.com/ja\nぜひ、『NOM: Reverse』、『Idle NOM』、『NOM: Beyond』にご期待ください。\n今後とも「Com2uS Holdings」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "How To Summoners War Sky Arena tier list (December 2026) By Cristina Mesesan",
+   "url": "https://www.pocketgamer.com/summoners-war/tier-list/",
+   "summary": "",
+   "published": "2026-12-03T01:25:00+00:00",
+   "source": "www.pocketgamer.com",
+   "link": {
+    "url": "https://www.pocketgamer.com/summoners-war/tier-list/",
+    "title": "Summoners War Sky Arena tier list (December 2026)",
+    "site": "www.pocketgamer.com",
+    "description": "There are thousands of monsters to choose from across this deeply complex RPG, so why not let our Summoners War Sky Arena tier list guide you through the best ones?",
+    "image": "https://media.pocketgamer.com/artwork/na-28963-1764860847/summoners-war-sky-arena-tier-list-header.jpg",
+    "icon": "https://static.steelserve.com/static.pocketgamer.com/img/general/PocketGamer-PG-app-icon-256x.png"
+   },
+   "body": "There are thousands of monsters to choose from across this deeply complex RPG, so why not let our Summoners War Sky Arena tier list guide you through the best ones?\nUpdated on December 3rd, 2026 - Version: 9.4.1\nThere are plenty of heroes you'll get in Summoners War, but do you really know which are the best? I mean, really, really know - since there are thousands to choose from.\nIn a similar style we've had in SW Lost Centuria and Chronicles, these heroes can belong to different elements. It's a lot to take in, I know - even more so if you're new. That's why this Summoners War: Sky Arena tier list ranks every single hero of 6-star rarity.\nNow, should you focus on lower rarity heroes?\nThe short answer is no - I don't think you should.\nI already mentioned that there are THOUSANDS of monsters, and you will get them eventually. Upgrading all of them is virtually impossible, unless you have endless resources (redeem the latest Summoners War codes for some free summons!), so the next best thing is to focus on your strongest ones.\nSummoners War Sky Arena tier list - divided by element\nOn the following pages, you will find a complete tier list for all the 6-star monsters, divided by element. There are five elements, so feel free to check the following pages if you're looking for one in particular.\nThat's it for our Summoners War Sky Arena tier list for now - rest assured, we'll keep this updated regularly each time the meta changes. In the meantime, why not have a look at our Overfield tier list and Magic Journey: War of Heroes tier list too? Download now! Summoners War: Sky Arena"
+  },
+  {
+   "title": "Buff, Nerf, or Nothing: Ongyouki",
+   "url": "https://www.youtube.com/shorts/Q-1wcHWgo5I",
+   "summary": "Download #summonerswar for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire",
+   "published": "2026-12-04T15:30:17+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/Q-1wcHWgo5I",
+    "title": "Buff, Nerf, or Nothing: Ongyouki",
+    "site": "YouTube",
+    "description": "Download #summonerswar for free. Look out for more content from #SummonersWar on our social media accounts!Discord - https://discord.gg/an7KckMFacebook -  ht...",
+    "image": "https://i.ytimg.com/vi/Q-1wcHWgo5I/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLA06aGOAYL8uZKvwTe3SWWHdX2p5Q",
+    "icon": "https://www.youtube.com/s/desktop/f6267db2/img/favicon.ico"
+   },
+   "body": "Download #summonerswar for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire"
+  },
+  {
+   "title": "『ARES: THE IRON VANGUARD』、新エリア「ニューヘイヴン」や成長リセット機能を追加するアップデートを実施！",
+   "url": "https://prtimes.jp/main/html/rd/p/000001044.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像1: https://prtimes.jp/i/9066/1044/resize/d9066-1044-1cda0c687f4e3a55cb1a-0.png ]\nまずはゲームをダウンロード！\n▼App Store\nhttps://apps.apple.com/jp/app/ares-the-iron-vanguard/id6755576582\n▼Goog...",
+   "published": "2026-12-02T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001044.000009066.html",
+    "title": "『ARES: THE IRON VANGUARD』、新エリア「ニューヘイヴン」や成長リセット機能を追加するアップデートを実施！",
+    "site": "プレスリリース・ニュースリリース配\u0000信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月2日 17時54分）『ARES: THE IRON VANGUARD』、新エリア「ニューヘイヴン」や成長リセット機能を追加するアップデートを実施！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1044/9066-1044-4f50d04ca8b7bcbbf0dd6053da29c3ec-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://apps.apple.com/jp/app/ares-the-iron-vanguard/id6755576582\nhttps://play.google.com/store/apps/details?id=com.com2usholdings.agwiv.android.google.global.normal\nhttps://aresglobal.com2us.com/ja?r=p1\nhttps://store.steampowered.com/app/5366290/ARES_THE_IRON_VANGUARD/\n株式会社Com2uS Japanは、SECONDDIVEが開発し、Com2uS HoldingsがサービスするスタイリッシュアクションRPG『ARES: THE IRON VANGUARD』にて新エリア「ニューヘイヴン」を追加するアップデートを実施したことをお知らせいたします。\n「ニューヘイヴン」は、かつてバイオテロによって閉鎖された地球郊外の軍事基地と研究施設を舞台とする新エリアです。\nユーザーは傭兵団「ブラックヘイブン」と協力して敵を倒しながら、ベールに包まれていたガーディアン本部の過去と隠された秘密を明らかにしていく冒険を繰り広げます。\nさらに、スーツとオペレーターの成長リセット機能を追加いたしました。\nそれぞれに対応する「成長リセットチケット」を使用することで、レベルと突破段階が初期状態に戻り、スーツはスキルも同時にリセットされます。一方、スーツの特性とオペレーターの特化はそのまま維持されます。\n育成の負担を軽減することで、さまざまな育成方針や戦略を試しやすくなりました。\nそのほか、「惑星派遣」の段階も拡張するなど、さまざまなアップデートを実施いたしました。\n今回のアップデートを記念して「ニューヘイヴンログイン」と「ニューヘイヴンミッション」を12月23日まで開催いたします。\n「ニューヘイヴンログイン」では、ログイン初日に「スーツ成長リセットチケット」1枚を、7日目と14日目には「スーツ召喚チケット」を各日5枚プレゼントいたします。\nそのほか、ログイン日数に応じてスーツの育成素材も獲得できます。\n「ニューヘイヴンミッション」では、スーツの育成や各種コンテンツへの参加などのミッションをご用意しています。すべてのミッションをクリアすると、報酬として「ダイヤ」1,000個が手に入ります。\n今回のアップデートに関する詳細は、公式サイトや公式Discordでご確認いただけます。\n□『ARES: THE IRON VANGUARD』公式サイト\nhttps://aresglobal.com2us.com/\n□『ARES: THE IRON VANGUARD』公式Discord\nhttps://discord.gg/yHUYPKRFU4\n□『ARES: THE IRON VANGUARD』公式Facebook\nhttps://www.facebook.com/ARES.OFFICIAL.EN\n□ Com2uS Holdings公式サイト\nhttps://holdings.com2us.com/ja\n■『ARES: THE IRON VANGUARD』とは\n『ARES: THE IRON VANGUARD』は、リアルタイムでスーツを切り替える「スーツチェンジ」システムと華やかなメカニックアクションが特徴のスタイリッシュアクションRPGです。\n『ARES: THE IRON VANGUARD』 iOS版\n権利表記：(C) Com2uS Holdings Corporation\nhttps://apps.apple.com/jp/app/ares-the-iron-vanguard/id6755576582\n『ARES: THE IRON VANGUARD』 Android版\n対応OS： Android OS 8.0 以降\n権利表記：(C) Com2uS Holdings Corporation\nhttps://play.google.com/store/apps/details?id=com.com2usholdings.agwiv.android.google.global.normal\n※Apple、Apple ロゴ、iPhone、およびiPod touch は米国その他の国で登録された Apple Inc. の商標です。App StoreはApple Inc. のサービスマークです。\n※Google Play および Google Play ロゴは、Google LLCの商標です。\nぜひ、『ARES: THE IRON VANGUARD』をプレイしてください。\n今後とも「Com2uS Holdings」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "『サマナーズウォー: Sky Arena』、2026年を締めくくる「さよなら2026！」イベントを開催！",
+   "url": "https://prtimes.jp/main/html/rd/p/000001043.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像1: https://prtimes.jp/i/9066/1043/resize/d9066-1043-91e767d674ee45c7af75-0.jpg ]\nまずはゲームをダウンロード！\n▼AppStore\nhttps://itunes.apple.com/jp/app/samanazuu-o-sky-arena/id852912420\n▼Googl...",
+   "published": "2026-12-02T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001043.000009066.html",
+    "title": "『サマナーズウォー: Sky Arena』、2026年を締めくくる「さよなら2026！」イベントを開催！",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月2日 16時18分）『サマナーズウォー: Sky Arena』、2026年を締めくくる「さよなら2026！」イベントを開催！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1043/9066-1043-3f7cc90eb2097f674b5fb791b865eed3-800x450.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://itunes.apple.com/jp/app/samanazuu-o-sky-arena/id852912420\nhttps://play.google.com/store/apps/details?id=com.com2us.smon.normal.freefull.google.kr.android.common&hl=ja\n株式会社Com2uS Japanは、iOS/Android/Steamで大好評配信中の本格RPG『サマナーズウォー: Sky Arena』（以下、サマナーズウォー）にて年末に合わせて「さよなら2026！」イベント2種を開催することをお知らせいたします。\n12月27日まで開催する今回のイベントでは、純正★5モンスターを召喚するチャンスに加え、特別な召喚書「さよなら2026召喚書」など、さまざまな報酬をご用意しています。\n「さよなら2026召喚書」は、火/水/風/光/闇属性の純正★3～5モンスターを召喚できる特別な召喚書で、12月31日までの期間限定で使用できます。\n「毎日純正★5を発見！＆年末特別プレゼントイベント」では、「エネルギー」や「次元ホールエネルギー」を使用することでポイントが貯まります。\n毎日1,000ポイントを獲得すると純正★5モンスターを1体発見でき、イベント期間中に発見したモンスターの中から好きな1体を選んで召喚することができます。\nまた、累計獲得ポイントに応じて「伝説の全属性召喚書」や「さよなら2026召喚書」などを獲得でき、一定のポイントに到達した後も引き続きポイントを集めることで「さよなら2026召喚書」が追加で手に入ります。\n「さよなら2026召喚書をGET！アリーナ＆ギルドミッションイベント」は、「アリーナ」「ワールドアリーナ」「占領戦」などのPvPコンテンツをプレイしてポイントを集めるイベントです。\n累計獲得ポイントに応じて最大100枚の「さよなら2026召喚書」のほか、「光と闇の召喚書」や「伝説の全属性召喚書」など、さまざまな召喚書を獲得できます。\nさらに、イベント期間中は100ポイントを獲得するたびに「マナストーン」も追加で手に入ります。\n今回のイベントに関する詳細は、ゲーム内のお知らせや公式Xをご確認ください。\n□『サマナーズウォー: Sky Arena』公式サイト\nhttps://summonerswar.com/ja/skyarena\n□『サマナーズウォー: Sky Arena』公式X\nhttps://x.com/summoners_STAFF\n□『サマナーズウォー: Sky Arena』公式Facebook\nhttps://www.facebook.com/JPSummonersWar/\n□ Com2uS Japan公式YouTubeチャンネル\nhttps://youtube.com/@com2usjapan\n□『サマナーズウォー』公式eスポーツチャンネル\nhttps://www.youtube.com/c/SummonersWarEsports/\n■『サマナーズウォー: Sky Arena』とは\n『サマナーズウォー』は、さまざまな属性のモンスターを収集・育成し、組み合わせて繰り広げる戦略バトルをお楽しみいただけるRPGで、世界中で長く愛され続けているCom2uSを代表するグローバルヒット作です。\n2026年でサービス12周年を迎え、年間を通じて多彩なイベントやプロモーションを開催しています。\n『サマナーズウォー: Sky Arena』 iOS版\nサービス開始日：2014年6月12日(木)\n権利表記：(C) 2014-2026 Com2uS Corp.\nhttps://itunes.apple.com/jp/app/samanazuu-o-sky-arena/id852912420\n『サマナーズウォー: Sky Arena』 Android版\nサービス開始日：2014年6月12日(木)\n対応OS： Android OS 6.0 以降\n権利表記：(C) 2014-2026 Com2uS Corp.\nhttps://play.google.com/store/apps/details?id=com.com2us.smon.normal.freefull.google.kr.android.common&hl=ja\n※Apple、Apple ロゴ、iPhone、およびiPod touch は米国その他の国で登録された Apple Inc. の商標です。App StoreはApple Inc. のサービスマークです。\n※Google Play および Google Play ロゴは、Google LLCの商標です。\nぜひ、『サマナーズウォー: Sky Arena』をプレイしてください。\n今後とも「Com2uS」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "『桃源暗鬼 Crimson Inferno』、12月15日にリリース決定！App Store／Google Playなど5つのプラットフォームで事前登録受付中",
+   "url": "https://prtimes.jp/main/html/rd/p/000001042.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像: https://prtimes.jp/i/9066/1042/resize/d9066-1042-72bd98d6b9c1a09e01d8-0.jpg ]\n事前登録はコチラ！\n□公式事前登録サイト\nhttps://tougenanki-crimsoninferno.com/pre-register\n□App Store\nhttps://app...",
+   "published": "2026-12-01T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001042.000009066.html",
+    "title": "『桃源暗鬼 Crimson Inferno』、12月15日にリリース決定！App Store／Google Playなど5つのプラットフォームで事前登録受付中",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月1日 14時39分）『桃源暗鬼 Crimson Inferno』、12月15日にリリース決定！App Store／Google Playなど5つのプラットフォームで事前登録受付中",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1042/9066-1042-9f5cee008cc9a6908b9e429b0dd3cc08-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://tougenanki-crimsoninferno.com/pre-register\nhttps://apps.apple.com/jp/app/tougenanki/id6476490037\nhttps://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\n□PC版Google Play Games\nhttps://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\nhttps://tougenanki-crimsoninferno.com/dmg\n□animate Games Online\nhttps://animate-go.com/game/detail/tougenanki\n株式会社Com2uS Japanは、新作ターン制RPG『桃源暗鬼 Crimson Inferno』のリリース日が12月15日に決定したことをお知らせいたします。\n『桃源暗鬼 Crimson Inferno』はTVアニメ『桃源暗鬼』を基に開発した新作ゲームです。\n鬼と桃太郎の対立を軸に描かれる世界観や、3Dグラフィックで再現された個性豊かなキャラクター、さらに各キャラクターの戦闘スタイルを生かした演出などを通して、TVアニメ『桃源暗鬼』の魅力をゲームでもお楽しみいただけます。\n12月15日より、App Store、Google Play、PC版Google Play Games、DMM GAMES、animate Games Onlineの5つのプラットフォームで同時にサービスを開始いたします。\nモバイルとPCの両方に対応し、プレイスタイルや環境に合わせてお楽しみいただけます。\nリリースに先駆け、現在各プラットフォームにて事前登録を受付中です。\n10月に開始した事前登録にはすでに40万人以上が参加しており、リリースに向けて安定したサービスを提供する準備を進めています。\n事前登録にご参加いただくと、「事前登録SSR選択チケット」をはじめ、累計事前登録者数に応じた追加報酬を獲得できます。\n事前登録者数が50万人を突破するとゲーム内通貨「コイン」20万個、60万人を突破すると「ピックアップ募集チケット」10枚など、達成人数に応じてさまざまな報酬をご用意しています。\n今後も公式サイトやSNSを通じて、ゲームに関するさまざまな情報を順次公開してまいります。\n『桃源暗鬼 Crimson Inferno』の事前登録は、公式事前登録サイトおよび各プラットフォームからご参加いただけます。\n詳細は、公式サイトやSNSにてご確認ください。\n□『桃源暗鬼 Crimson Inferno』公式サイト\nhttps://tougenanki-crimsoninferno.com\n□『桃源暗鬼 Crimson Inferno』公式X\nhttps://x.com/tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』公式YouTubeチャンネル\nhttps://www.youtube.com/@TougenAnkiGame\n□『桃源暗鬼 Crimson Inferno』TikTok\nhttps://www.tiktok.com/@tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』 公式LINE\nhttps://page.line.me/tougenanki_ci\n「週刊少年チャンピオン」（秋田書店）で人気連載中の漆原侑来による漫画作品。日本人なら誰もが知っている昔話「桃太郎」を題材に、鬼の血を引く者たちと桃太郎の血を引く者たちの争いを描く。コミックス累計部数は650万部突破 、2023年6月に「『桃源暗鬼』プロジェクト」が始動。第一弾として舞台『桃源暗鬼』、第二弾としてTVアニメ『桃源暗鬼』、第三弾としてゲーム化が発表されている。\nぜひ、『桃源暗鬼 Crimson Inferno』の事前登録にご参加ください。\n今後とも「Com2uS」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-05",
+ "channel": "tech",
+ "name": "あさテックラジオ",
+ "news": {
+  "topic": "スマホ・PC・半導体・ネットサービス・セキュリティ・宇宙などのテクノロジーの新しい発表や出来事（AIが主役の話題は別番組なので控えめに）",
+  "count": 3,
+  "min": 2,
+  "hours": 36,
+  "caster_name": "ミライ",
+  "persona": "知的で落ち着いた、めがねの女の子",
+  "tone": "落ち着いていて、わかりやすく",
+  "pick_rules": [
+   "AIが主役の記事は、とても大きな話題のとき1本までにする",
+   "新製品、サービスの変更、セキュリティ事故、業界の大きな動きなど、話題がかたよらないように",
+   "単なるセール情報・レビュー・コラムは選ばない"
+  ],
+  "write_rules": [
+   "製品の値段や発売日は、本文にあるときだけ言う"
+  ]
+ },
+ "candidates": [
+  {
+   "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+   "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+   "summary": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
+   "published": "2026-12-05T09:29:59+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+    "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+    "site": "ITmedia NEWS",
+    "description": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/05/2000003748/10013853/2048",
+    "icon": null
+   },
+   "body": "米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信を禁止するものではなく、収益分配やおすすめ表示などで扱いを分ける。\n収益分配については、完全AI生成の楽曲を対象から外すことで、ユーザーが支払うサブスクリプション料金のうち、人間のアーティストに還元される分を増やすとしている。この変更は既に段階的に導入しているというが、具体的なスケジュールや対象地域は明らかにしていない。\n歌声の検出ツールは、取り組みに参加するアーティストとその代理人向けに提供する。YouTube上のコンテンツを自動的にスキャンし、アーティストの歌声をAIで模倣したコンテンツを検出する。該当するものが見つかった場合、アーティストは削除を申請するか、そのまま残すかを選べる。アーティストの顔を使ったAI生成動画を検出する既存の「肖像検出」ツールの仕組みを歌声にも広げるもので、YouTubeは、歌声を対象とする検出技術は業界初だとしている。\nおすすめ表示でも、人間のアーティストによる質の高い楽曲を優先し、低品質なAI生成楽曲の拡散を抑える。ニール・モーハンCEOが2026年初めに低品質なAIコンテンツへの対策を最優先課題の1つに掲げたことを受け、既存のスパム対策の仕組みを音楽のおすすめ表示にも活用する。また、AIが制作で大きな役割を果たした楽曲には、YouTubeとYouTube Musicでラベルを表示するようになった。YouTube Musicでは10月からラベル表示を始めていた。\n米Universal Music Groupのマイケル・ナッシュCDO（最高デジタル責任者）は、完全AI生成楽曲をサブスクリプション収益の分配対象から外す措置を「非常に意味のある一歩」と評価した。\n一方、親会社のGoogleは、音楽生成AI「Lyria」を提供している。2月には「Lyria 3」を「Gemini」アプリに搭載し、YouTubeのショート動画向けにBGMを生成する「Dream Track」でも使えるようにした。3月には最長3分の楽曲を生成できる「Lyria 3 Pro」を発表している。今回の発表では、LyriaやDream Trackには触れていない。\n競合する音楽配信サービスもAI生成楽曲への対応を進めている。スウェーデンSpotifyは2025年9月、アーティストの歌声などをAIで無断で複製した楽曲への対策を強化し、過去12カ月間に7500万曲以上のスパム楽曲を削除したと発表した。2026年4月には、実在する人間のアーティストであることを示す認証バッジ「Verified by Spotify」を導入し、AIで生成された架空のアーティストなどを主体とするプロフィールは認証の対象外としている。\nさらに踏み込んだのが米TIDALだ。6月に完全AI生成の楽曲にラベルを付け、収益分配の対象から外す方針を導入していたが、11月には、12月9日から完全AI生成と判断した楽曲の受け付けを停止し、配信済みの楽曲も削除すると発表した。AIを補助的に使った楽曲は引き続き配信できる。同社によると、過去90日間に同サービスに納品された楽曲の43％が完全AI生成と判定された。SpotifyやYouTubeがラベル表示やおすすめ表示、収益化の制限などで対応しているのに対し、TIDALは完全AI生成楽曲そのものを配信対象から外す。\n音楽サービスのTIDAL、AI生成楽曲を削除・受付停止へ 直近90日の配信楽曲の43％がAI生成\n「YouTube Music」、生成AIで作られた楽曲にラベル表示\nJASRAC、「AI作曲・人間作詞」の曲は管理します――「人間の創作的寄与の有無」で線引き\nGoogle I/O基調講演まとめ 「Gemini」で体験をさらにパーソナライズ\nSpotifyが人間アーティスト認証バッジ導入──AI生成コンテンツとの識別を強化\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nYouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nNTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n“新イギリス国旗”、2ちゃんねるデザインが人気\n「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」\n「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ\nスマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に"
+  },
+  {
+   "title": "300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162103.html",
+   "summary": "PFUは、同社が展開するHappy Hacking Keyboardシリーズの生誕30周年を記念したモデル「HHKB Professional Elite」の一般販売を、直販サイトにて12月7日11時に開始する。直販価格は33万円。",
+   "published": "2026-12-04T17:02:54+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162103.html",
+    "title": "300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売",
+    "site": "PC Watch",
+    "description": "PFUは、同社が展開するHappy Hacking Keyboardシリーズの生誕30周年を記念したモデル「HHKB Professional Elite」の一般販売を、直販サイトにて12月7日11時に開始する。直販価格は33万円。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2162/103/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "PFUは、同社が展開するHappy Hacking Keyboardシリーズの生誕30周年を記念したモデル「HHKB Professional Elite」の一般販売を、直販サイトにて12月7日11時に開始する。直販価格は33万円。\nHHKB Professional Eliteは、アルミ削り出し筐体を採用した300台限定/受注生産のプレミアムモデルとして10月に発表されたキーボード。現在、先行オーダー権の当選者を対象に先行販売を実施している。\n今回の一般販売では、48台および先行販売の未購入分を合わせた台数が先着順で販売される。前回の抽選に外れた人でも購入できる。また、同日より相模原市ふるさと納税返礼品として楽天ふるさと納税を通じて申し込める。なお、最終注文期限は2027年6月30日。\n主な仕様として、キースイッチが静電容量無接点方式の静音モデルの「Type-S」、配列が英語配列、キーの押下圧が45g、ストロークが3.8mm。キートップの色は墨、白、雪の3色。着脱式のチルト用のレッグパーツが2種類付属し、4段階の角度を選べる。\nインターフェイスはUSB Type-C。本体サイズは294×110×40mm、重量は970g。付属品はオーナーズカード、USB Type-Cケーブル(0.9m)、ロングレッグ、予備の六角ねじ2本、六角レンチ。\n「HHKB」関連アイテムAmazonで購入"
+  },
+  {
+   "title": "Apple Payで一部の「dカード」利用できない障害、12月4日",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162067.html",
+   "summary": "NTTドコモ・フィナンシャルグループは4日、クレジットカード「dカード」で、一部カードでApple Payの利用ができない障害が発生していると発表した。",
+   "published": "2026-12-04T15:51:18+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2162067.html",
+    "title": "Apple Payで一部の「dカード」利用できない障害、12月4日",
+    "site": "ケータイ Watch",
+    "description": "NTTドコモ・フィナンシャルグループは4日、クレジットカード「dカード」で、一部カードでApple Payの利用ができない障害が発生していると発表した。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/067/cont0.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "NTTドコモ・フィナンシャルグループは4日、クレジットカード「dカード」で、一部カードでApple Payの利用ができない障害が発生していると発表した。\n原因については現在調査中としている。現時点で利用できないユーザーには、Apple Payに設定しているdカードを一度削除し、再度設定することで利用できるようになる場合があると案内している。\nApple Payのカード削除は、Walletアプリで当該カードを選択後、右上にある「i」のアイコンをタップし、表示されたメニューの下にある「カードを削除」からできる。再設定はWalletアプリまたはdカードアプリからできる。"
+  },
+  {
+   "title": "楽天証券、不正アクセスで第3報。原因はWAFの設定不備とデータの管理不備　金銭的被害発生の際には補償を検討",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2162186.html",
+   "summary": "楽天証券株式会社は12月4日、不正アクセスに関する第3報を発表した。情報漏えいに関しては第2報時点から更新はなく、本件の原因や経緯について詳細が説明されている。",
+   "published": "2026-12-04T19:05:14+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2162186.html",
+    "title": "楽天証券、不正アクセスで第3報。原因はWAFの設定不備とデータの管理不備　金銭的被害発生の際には補償を検討",
+    "site": "INTERNET Watch",
+    "description": "楽天証券株式会社は12月4日、不正アクセスに関する第3報を発表した。情報漏えいに関しては第2報時点から更新はなく、本件の原因や経緯について詳細が説明されている。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2162/186/01.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "楽天証券株式会社は12月4日、不正アクセスに関する第3報を発表した。情報漏えいに関しては第2報時点から更新はなく、本件の原因や経緯について詳細が説明されている。\n説明によると、同社では広域被災対応（BCP対策）強化を目的に、基幹データベースの更新に向けた試験のため、マスキング処理をしていない本番データ（氏名を架空の文字列に置き換えるなどしていない本番データそのもの）を検証環境（ステージング環境）に保存していた。そのとき、攻撃者がステージング環境の脆弱性を突いて侵入し、情報を持ち出されたという。\n10月27日に、ステージング環境にある外部事業者提供のAPIに対する不正アクセスが開始され、11月8日にステージング環境に侵入が行われ、11月11日、および15日・16日に利用者のデータが持ち出されたことが確認されたという。16日時点で同社のシステム担当者が不正アクセスに気付き、ステージング環境の全サーバーを停止したうえで、攻撃元からのアクセス遮断などの対処をした。\n同社内では16日中に緊急対策本部を設置し、17日に第1報を発表。24日に第2報を発表した。なお、第3報時点でも調査は完了しておらず、全容解明を進めているとしている。\n不正アクセスの原因は、ステージング環境の脆弱性と、本番データの利用および管理不備の2点であると説明している。前者については、具体的にはWAF（Web Application Firewall）の設定漏れで、一部でWAFを経由しないアクセスを遮断する設定が漏れていたものを突かれ、SQLインジェクションにより不正なプログラムを埋め込まれたという。セキュリティ対策が本番環境と同等の水準でなかったことが原因の1つであるとしている。\n後者については、同社ではテスト環境では原則としてダミーまたはマスキング処理済のデータを利用するが、当該のテストにおいては、データベース更新前後で結果および性能を一致させるために、マスキングしていない本番と同じデータが必要であるとの判断のもと、例外的に本番データを使用した。本番データを試験に使用する場合は、事前に例外手続（異例申請）を行い、保全措置をとるよう社内規定で定めているが、本件では通常の申請のみで異例申請が行われていなかったという。\n利用者への対応については、コンタクトセンターの増員などに加え、金銭的被害に対しては「本事案に起因してお客様の預り資産に被害が発生した場合には、お客様ごとの事情に応じた被害補償を真摯に検討いたします」としている。\n楽天証券、不正アクセスで続報。約441万口座で氏名、住所、電話番号など含む漏えい確認部店・お客様コードなどに限る約1198万口座を含め、計1639万口座が漏えい\n楽天証券に不正アクセス、最大約1125万口座のログインIDなどが漏えいの可能性氏名・住所・金融資産などの情報最大約447万口座分も"
+  },
+  {
+   "title": "「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた",
+   "url": "https://gigazine.net/news/20261205-desktop-mate-one/",
+   "summary": "キャラクターの3DモデルをPCの画面上に表示できる「Desktop Mate」から、1st PLACEのバーチャルアーティスト「OИE(オネ)」のDLCが2026年11月26日に登場しました。10月にDesktop Mateで登場した「IA(イア)」の妹分であり、両方持っているとマルチキャラクター機能により並べて表示する事もできます。   続きを読む...",
+   "published": "2026-12-05T12:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261205-desktop-mate-one/",
+    "title": "「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた",
+    "site": "GIGAZINE",
+    "description": "キャラクターの3DモデルをPCの画面上に表示できる「Desktop Mate」から、1st PLACEのバーチャルアーティスト「OИE(オネ)」のDLCが2026年11月26日に登場しました。10月にDesktop Mateで登場した「IA(イア)」の妹分であり、両方持っているとマルチキャラクター機能により並べて表示する事もできます。",
+    "image": "https://i.gzn.jp/img/2026/12/05/desktop-mate-one/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "キャラクターの3DモデルをPCの画面上に表示できる「Desktop Mate」から、1st PLACEのバーチャルアーティスト「OИE(オネ)」のDLCが2026年11月26日に登場しました。10月にDesktop Mateで登場した「IA(イア)」の妹分であり、両方持っているとマルチキャラクター機能により並べて表示する事もできます。 Steam：Desktop Mate OИE DLC https://store.steampowered.com/app/5520700/ Desktop Mate OИE DLCの動作やボイスなどは以下から見ることができます。 バーチャルアーティスト「OИE」がPC画面に登場【Desktop Mate】 - YouTube\n「Desktop Mate OИE DLC」を起動すると、OИEがPC画面上に登場しました。\n立ち姿はこんな感じ。放っておくと、ゆらゆら揺れたりぐっと伸びをしたりと動き続けます。\nまた、ときおりクルッと回って「おねがいダーリン」とおねだりするようなポーズをとることも。\nクリックするとセリフを聞くことができます。\nドラッグすることでつまむように持ち上げて移動させることができます。\nまた、ウィンドウの上に乗せることもできます。\nデスクトップの端に移動させると画面の外からちょこんと顔を出すように隠れます。\nDesktop Mateは右クリックメニューからサイズを調整可能。最小の「1」だと画面全体で以下のような感じ。\n最大のサイズ「100」だと以下のような画面占有率になりました。\nまた、右クリックメニューからは時刻を選択してアラームを設定することも可能です。 OИEが時間をお知らせ【Desktop Mate】 - YouTube\n「IA DLC」も所有していると、姉妹をデスクトップ上に並べることもできます。\nDesktop Mate本体は無料で、「Desktop Mate OИE DLC」は税込2200円です。\nバーチャルアーティスト「IA」がPC画面に登場するDesktop Mateの新DLCを使ってみた\nデスクトップにバーチャル・シンガーのMEIKOとKAITOが登場して大人の魅力を振りまくDesktop Mateの「MEIKO DLC」「KAITO DLC」レビュー\nハイパー埼玉ギャル・春日部つむぎがデスクトップを盛り上げてくれる「Desktop Mate DLC『春日部つむぎ』」レビュー\nハローキティやクロミなどサンリオの人気キャラクターをPC画面に表示できる「Desktop Mate」のDLCレビュー\nホロライブの人気VTuber「森カリオペ」がPC画面で動き回って録り下ろしボイスをしゃべる「Desktop Mate」新DLCを使ってみた\nしゃべる「霧雨魔理沙」と「ゆっくり魔理沙」をデスクトップに呼び出せるDesktop MateのDLCが出たので触ってみた、金澤まい録り下ろしボイス＆ゆっくりボイス\n花隈千冬をデスクトップに呼び出して応援してもらえる「Desktop Mate 花隈千冬 DLC」レビュー\nPCの中に初音ミクなどのキャラクターを召喚できるアプリ「Desktop Mate」レビュー、タスクバーに寝転がったりマウスポインタとじゃれ合ったり多彩な動きがグッド\nYou can read the machine translated English article I tried out Desktop Mate's new DLC '…."
+  },
+  {
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+   "published": "2026-12-04T18:32:35-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "site": "The Verge",
+    "description": "It may even train AI on your video.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "A ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start.\nA ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start.\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\nChamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees.\nOn January 6th, 2027, it’s overhauling its Terms of Service to give itself full, unfettered, permanent access to any data — including video — that its MyQ smart home devices touch.\nWhat’s more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that “uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.”\nI am not a lawyer, so I can’t say for sure — and the company has yet to clarify to The Verge — but on its face, this is one of the most consumer-unfriendly ToS documents I’ve ever had the displeasure of reading. Let’s highlight a few choice passages so you can read for yourself.\nHere’s the part where you seemingly give Chamberlain a forever license to do whatever it wants with your content, including selling your intellectual property to other people, it sounds like! I’m bolding the bits that made me internally scream:\nBy accessing or using the myQ Offerings, you hereby authorize and grant, and agree to grant, to CG a non-exclusive, worldwide, royalty-free, perpetual, irrevocable, freely sublicensable, and freely transferable right and license to store, process, and use, including, without limitation, to modify, reproduce, distribute, prepare derivative works of, reformat, translate, display, and perform, all Content (including, without limitation, all related intellectual property rights and other proprietary rights) for any purpose and in any and all media now known or hereafter developed without any further obligation to you, including, without limitation, to operate, provide, and improve the myQ Offerings and CG’s other products and services, for analysis, and to create new products and services.\nHere’s the bit where Chamberlain says it might, out of the goodness of its heart, let you opt-out of training AI on your home video, but maybe not, we’ll see:\nFrom time to time, CG may provide you with the ability from within the myQ App or CG Website to choose whether or not you would like CG to use certain of your video Content to train certain artificial intelligence models; any such option shall be subject to the terms and limitations presented or otherwise made available to you (including, for example, by linked disclosures) in connection with any such option.\nOh and by the way, that doesn’t keep Chamberlain from keeping its rights to your data even if you turn off the AI features later:\nWhile you may disable certain AI Processing Features at any time in your myQ App’s account settings as described above, you understand and agree that disabling AI Processing Features will not revoke or otherwise impact the licenses you have granted hereunder.\nAnd here’s the bit where Chamberlain describes those new AI services — which, admittedly, sound as useful as they sound creepy. (Video descriptions and anomaly detections can be handy.)\nThe Video Search feature helps facilitate users searching motion events for specific activity or objects captured in video by their myQ device(s). The Descriptive Notifications feature provides AI-generated annotations, notifications, and captions for users’ video captured from their myQ devices. The Anomaly Detection feature uses AI and machine learning to attempt to recognize patterns in when a user and members of their household arrive and leave home.\nIsn’t Chamberlain just giving itself these rights because it needs them to do things to your data that you have asked it to do? Maybe that’s the intent, but it shouldn’t need a perpetual license to do that. And when Chamberlain defines the “Content” that it’s able to access, it’s certainly not just “data that you provide or make available”:\n“Content” means all information, content, materials, and data you provide or make available to CG and/or the myQ Offerings and all video, audio, images, text, and other information, content, materials, and data captured, stored, managed, accessed, retrieved, or processed on, by, or through your myQ Products and/or your use of the myQ Offerings.\nI will not buy a camera from a company that believes it has a perpetual right to anything that camera sees.\nI will also be removing my Chamberlain garage door opener from my home network; I would remove it from my entire house if it weren’t an earlier model that, I hope and believe, can still be plugged into a third-party connected garage door opener. Chamberlain blocked third-party openers with its newer hardware last year.\nChamberlain blocks smart home integrations with its garage door openers — again\nI haven’t even described all the consumer-unfriendly changes in the ToS. Among other things, the company has:\nDecided it no longer has to give you 30 days’ notice when it increases its subscription rates, only whatever is required “in accordance with applicable law”\nBanned using MyQ devices “with equipment or hardware other than equipment and hardware that is expressly designated by CG in writing”\nBanned “scripts, bots, spiders or other automated mechanisms to collect information or data from the myQ Offerings or otherwise interact with the myQ Offerings without CG’s prior written consent”\nBanned attempts to “incorporate the myQ Offerings or any portion of the myQ Offerings as part of any other mobile application, website, or service”\nAnd not only does Chamberlain require binding arbitration (no class action lawsuits) if you have a problem, those arbitration proceed"
+  },
+  {
+   "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+   "published": "2026-12-04T22:52:03+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "site": "Ars Technica",
+    "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day.\nThe new law, which only applies to large companies—defined as those that take in at least $500 million in annual revenue—allows residents of the Golden State to bypass AI-only chatbots.\nAdditionally, the law says businesses operating in California may not “represent that a customer service chatbot is a human,” and chatbots must provide “a clear and conspicuous disclosure that the customer service chatbot is artificially generated.”\nThe bill, which was signed into law in late September by outgoing Gov. Gavin Newsom, was authored by Assemblymember Rick Chavez Zbur. The legislator represents a swath of western Los Angeles County that extends from Santa Monica to Hollywood.\nWhen Ars asked Zbur why a law like this is necessary, he had a quick answer.\n“Because people are not able to get to human beings when they need it!” he said.\n“I gotta tell you, this is probably the most popular bill that I had last cycle! All you have to do is talk about customer service platforms, any workplace, any party—and everyone will have complaints about the inability to have simple needs resolved through customer service platforms.”\nThe Right to Human Customer Service Act, formally known as Assembly Bill 1609, also authorizes local prosecutors to enforce the law by imposing a penalty of up to $5,000 for an initial violation and $10,000 more for each subsequent violation.\nEarlier this year, while the bill was being deliberated, it faced opposition from numerous tech lobbying entities and trade groups representing firms like rental car companies and banks. In early September, the California Chamber of Commerce and others urged the governor to veto the bill.\n“Rather than mandate human initiation of every customer service interaction under arbitrarily rigid timeframes, we believe it critical that the law should preserve human escalation when needed and otherwise preserve the flexibility businesses need to use the tools and service channels that best meet the varying needs and challenges they face in any number of scenarios,” the Chamber wrote in a September 4 letter.\nZbur said he is unaware of any other US state that has required humans to respond so promptly, but he noted that Maine and Utah already have laws requiring disclosure when consumers interact with an AI bot.\nWhile AI-fueled chatbots and voice agents are certainly targets of the bill, Zbur said that his frustrations go back several years. He relayed to Ars an anecdote about how during the COVID-19 pandemic he was trying to help his elderly mother fulfill prescriptions by phone.\n“I was put on hold by a drugstore for over four hours,” he said, “and I took my phone and drove to the drugstore, and showed them that they were not even trying to answer the phones!”\n1. Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity\n2. Chrome will stop trusting popular HTTPS certificates in March\n3. The NSA's six steps to prepare for post-quantum cryptography\n4. “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing\n5. Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
+  },
+  {
+   "title": "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+   "summary": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。",
+   "published": "2026-12-04T20:17:16+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+    "title": "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+    "site": "ITmedia NEWS",
+    "description": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003745/10013844/2048",
+    "icon": null
+   },
+   "body": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員の情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。\n新たに漏えいした情報は、取引先の会社名もしくは屋号、住所、電話番号、ファクス番号など3324社分。このうち1506社は、金融機関コードや口座番号、口座名義といったZOZOからの支払先情報も含まれる。漏えいした可能性がある情報は取引先最大2万8000人分の氏名と、従業員最大3万8000人の氏名、社員番号。\n同社が問題を検知したのは10月21日。セキュリティ監視システムが異常を検知したため調査したところ、ZOZOTOWNの開発環境と本番環境、ファッションサイト「WEAR by ZOZO」の検証環境に対する不正アクセスを確認した。\nZOZOTOWNについては、攻撃者が開発環境にあったシステムの脆弱性を悪用。データベース上の情報を閲覧・取得した他、管理用ページにもアクセスし、本番環境で利用しているクラウドサービスの認証情報を手に入れていた。さらに、本番環境で使っているデータベースにもアクセスし、情報を窃取していたという。WEAR by ZOZOについては、攻撃者が検証環境に不正にアクセスし、会員情報を閲覧・取得していた。\n今回新たに漏えいやその可能性が判明した情報はいずれもZOZOTOWNの開発環境のデータベースで保存していたもの。ITmedia NEWS編集部がZOZOに確認したところ、開発環境のデータベースでは、過去の本番環境のデータを複製してシステム開発に活用しており、顧客の氏名や連絡先についてはマスキングしていたが、取引先や従業員情報は対象外だったという。\n同社は11月27日の発表で、対策として開発・検証環境におけるデータの取り扱いを見直す方針を示していたが、今後は顧客だけでなく取引先や従業員情報も対象にし、再発防止を目指す。\n止まらないKARTE漏えい 契約終了後「削除されたはず」のデータ流出相次ぐ 「人的オペレーションと管理の不備」\n老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出\n「サツドラ」顧客情報22万件流出 委託先サイバーエージェントがデータ誤公開、1年以上気づかず\nM&A検討資料など最大数千社分漏えいか ミロク情報子会社に不正アクセス 役職員の認証情報取得される\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nYouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nNTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n“新イギリス国旗”、2ちゃんねるデザインが人気\n「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」\n「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ\nスマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に"
+  },
+  {
+   "title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162097.html",
+   "summary": "昔のCD/DVD書き込みソフトを入れたままにしているPCは要注意だ。Microsoftは12月2日(米国時間)、10月28日以降に配信されたWindows 11の更新プログラムを適用すると、一部の環境でWindowsが起動しなくなる問題が起きているとして、Windows release healthで告知した。",
+   "published": "2026-12-04T16:50:45+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162097.html",
+    "title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
+    "site": "PC Watch",
+    "description": "昔のCD/DVD書き込みソフトを入れたままにしているPCは要注意だ。Microsoftは12月2日(米国時間)、10月28日以降に配信されたWindows 11の更新プログラムを適用すると、一部の環境でWindowsが起動しなくなる問題が起きているとして、Windows release healthで告知した。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2162/097/1.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "昔のCD/DVD書き込みソフトを入れたままにしているPCは要注意だ。Microsoftは12月2日(米国時間)、10月28日以降に配信されたWindows 11の更新プログラムを適用すると、一部の環境でWindowsが起動しなくなる問題が起きているとして、Windows release healthで告知した。\n影響を受けるのはWindows 11 26H2/26H1/25H2/24H2で、10月28日に配信されたKB5127936以降の更新プログラムを適用した環境。更新後に再起動すると、再起動を繰り返したり、Windowsロゴのまま応答しなくなったり、自動修復やWindows回復環境(WinRE)の画面が表示されたりするという。\n原因は、「Adobe Photoshop Elements 9」以前や、Roxio/Corel/Sonic製の古いディスク書き込みソフトをインストールすると同時に導入される、(バージョン3.1.16以前の)光学ディスク書き込み用ドライバ「PxHlpa64.sys」だ。仮想化ベースのセキュリティ(VBS)が有効になっていると、Windowsが起動時にこのドライバを読み込めず、上記の症状が発生する。なお、バージョン3.1.17以降は影響を受けない。\nMicrosoftは現在修正に取り組んでおり、数日中にリリースする予定。更新プログラムをまだ適用していない場合は、C:WindowsSystem32driversにあるPxHlpa64.sysのバージョンを確認し、3.1.16以前なら関連ソフトを更新して互換性のあるドライバに入れ替えるよう案内している。ソフトをすでに使っていない場合は、「設定」→「アプリ」→「インストールされているアプリ」からアンインストールして再起動すればよい。\nすでにアップデートを適用し、起動できなくなっている場合は、WinREで「トラブルシューティング」→「詳細オプション」→「コマンドプロンプト」を開き、以下のコマンドを実行する。このコマンドはファイルを変更せず、PxHlpa64.sysが見つかったドライブごとにリネーム用のコマンドを表示するので、表示されたコマンドを実行してドライバのファイルをリネームする。その後、「exit」で抜けて「続行」を選ぶと起動できるようになる。"
+  },
+  {
+   "title": "モバイルバッテリー、2026年12月時点のリコール・回収対象の製品まとめ",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162042.html",
+   "summary": "スマートフォンなどの充電に利用できるモバイルバッテリーの発熱や発火事故をうけ、リチウム電池を内蔵するモバイルバッテリーのリコールが報告されている。",
+   "published": "2026-12-04T15:44:13+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2162042.html",
+    "title": "モバイルバッテリー、2026年12月時点のリコール・回収対象の製品まとめ",
+    "site": "ケータイ Watch",
+    "description": "スマートフォンなどの充電に利用できるモバイルバッテリーの発熱や発火事故をうけ、リチウム電池を内蔵するモバイルバッテリーのリコールが報告されている。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/042/main.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "スマートフォンなどの充電に利用できるモバイルバッテリーの発熱や発火事故をうけ、リチウム電池を内蔵するモバイルバッテリーのリコールが報告されている。\n本稿では、2026年12月時点で回収や返金・交換の対象となっているモバイルバッテリーの情報をまとめた。\n2026年下半期には、新たにSACDOTNETのモバイルバッテリーが「重大製品事故契機リコール」の対象製品に指定されたほか、複数のモバイルバッテリーがリコール対象となっている。\nモバイルバッテリーは、航空機内での利用が禁止されるほか、鉄道各社もモバイルバッテリーの持ち込みや利用に関する注意喚起を行うなど、発火事故増加を受けた対応が広がっている。\nこれまでに不具合があり、回収（リコール）対象となった製品は各メーカーや経済産業省・消費者庁から発表され、経済産業省や消費者庁のWebサイトで詳細が公開されている。\n通販サイトで購入した製品がリコール対象となった場合には、サイト側からのメールで通知されることもあるが、自身が使用している製品や過去に使用していた製品がリコール対象となっていないか、定期的にチェックすることをオススメしたい。\nドコモ純正 準固体モバイルバッテリー01M\nAnker Nano Power Bank (MagGo, Plus)"
+  },
+  {
+   "title": "TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2161985.html",
+   "summary": "TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性（CVE-2026-85785）があるとして、脆弱性対策情報ポータルサイト「JVN」（Japan Vulnerability Notes）が情報を公開した。最新版のファームウェアへアップデートすることで対策できる。",
+   "published": "2026-12-04T13:01:01+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2161985.html",
+    "title": "TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を",
+    "site": "INTERNET Watch",
+    "description": "TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性（CVE-2026-85785）があるとして、脆弱性対策情報ポータルサイト「JVN」（Japan Vulnerability Notes）が情報を公開した。最新版のファームウェアへアップデートすることで対策できる。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2161/985/1.jpg",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性（CVE-2026-85785）があるとして、脆弱性対策情報ポータルサイト「JVN」（Japan Vulnerability Notes）が情報を公開した。最新版のファームウェアへアップデートすることで対策できる。\n影響を受けるのは、Deco BE68 v1の1.3.11 Build 26110312より前のファームウェア。当該機器にSSHログインしたユーザーが、細工したデータを送信することで任意のOSコマンドを実行する可能性がある。CVSS 4.0のスコアは8.5、CVSS 3.1のスコアは6.8。"
+  },
+  {
+   "title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
+   "url": "https://gigazine.net/news/20261205-amazon-lay-off-goodreads/",
+   "summary": "Amazonが、傘下の読書記録・書評コミュニティサイト「Goodreads」を含む複数部門で人員削減を実施しました。AmazonはGoodreadsのエンジニア全員を解雇したとのウワサも流れていましたが、Amazonはこれを正式に否定しています。   続きを読む...",
+   "published": "2026-12-05T09:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261205-amazon-lay-off-goodreads/",
+    "title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
+    "site": "GIGAZINE",
+    "description": "Amazonが、傘下の読書記録・書評コミュニティサイト「Goodreads」を含む複数部門で人員削減を実施しました。AmazonはGoodreadsのエンジニア全員を解雇したとのウワサも流れていましたが、Amazonはこれを正式に否定しています。",
+    "image": "https://i.gzn.jp/img/2026/12/05/amazon-lay-off-goodreads/00_m.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "Amazonが、傘下の読書記録・書評コミュニティサイト「Goodreads」を含む複数部門で人員削減を実施しました。AmazonはGoodreadsのエンジニア全員を解雇したとのウワサも流れていましたが、Amazonはこれを正式に否定しています。 No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them) | TechCrunch https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/\n現地時間の2026年12月1日、Amazonが書籍・Kindle・Amazon Business・人事など幅広い部門で人員削減を行ったことが報じられました。情報筋によると、今回の人員削減は1000人未満の従業員に影響を与えたそうです。Amazonは人員削減を認めており、ロイターに「特に事業部門において、チームの一部を調整しました。この組織構造によって、当社の優先事項をより効果的に達成できると確信しているからです」「比較的少数の役職を削減するという難しい決断を下しました」というコメントを寄せています。 Amazon cuts white-collar jobs across units as company hosts flashy AWS show | Reuters https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/\nその後、Goodreadsでソフトウェアエンジニアリングマネージャーとして働くステファニー・フレイ氏が、LinkedInで今回の人員削減について「今朝、シアトルに拠点を置くGoodreadsのエンジニアリングチームがリストラの影響を受けました。私のチームが影響を受けたことを非常に残念に思いますが、本当に素晴らしいエンジニアたちが新しい役割を探しています！このチームが成し遂げたことには本当に感銘を受けており、その間ずっと彼らのマネージャーでいられたことを誇りに思います。もし空いているポジションがあればぜひ紹介したいです。あらゆるレベルのエンジニアがいますが、彼らは何度も基準を引き上げてくれた真のパフォーマーです。もし空いているポジションがあれば、ぜひご連絡ください！」と投稿しました。 この投稿は瞬く間にインターネット上で拡散され、RedditやGood e-Readerでは「エンジニアリングチーム全員が解雇された」と報じられ話題となりました。\nこれが話題となった理由は「AmazonがいずれGoodreadsを見捨てるのではないかという長年の不安を煽る報道だったから」とテクノロジーメディアのTechCrunchは報じています。なお、2013年にAmazonがGoodreadsを買収して以来、Goodreadsに実質的なアップデートはほとんど行われていないとTechCrunchは指摘しており、実際、2026年にGoodreadsアプリで行われた最大のアップデートは「星半分の評価に対応したこと」です。 TechCrunchがAmazonにGoodreadsのエンジニアチームを全員解雇したのか問い合わせたところ、解雇は行われたものの、インターネット上で流れているウワサほど大規模なものではなかったことが明らかになっています。Amazonは、Goodreadsで職種が削減され、Amazon社内で他の職を見つけられなかった従業員は、退職金・再就職支援サービス・健康保険給付などを受けることができるとコメントしました。\n自動化されていくAmazonの中で今もアナログを貫く「書籍エディターチーム」とは？\nAmazonがクラウドサービス「AWS」の実店舗やマーケティング部門で数百人の従業員を解雇\nMetaが3度目の人員削減を実施し約4000人の従業員を解雇するとの報道\nAmazonが官僚主義排除のためさらに1万6000人のレイオフを敢行\nMetaが従業員の10％に当たる約8000人を削減へ\nDiscordが全従業員の17％となる170人を解雇\n「ナチス」の語をSlackで使ったユダヤ人従業員を解雇した件でGitHubが謝罪\nPayPalが全従業員の9％に相当する約2500人を解雇\nYou can read the machine translated English article Amazon has implemented layoffs across mu…."
+  },
+  {
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+   "published": "2026-12-04T17:57:28-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "site": "The Verge",
+    "description": "TSMC’s second Arizona plant is set to open next year.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "President Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix.\nPresident Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix.\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix.\nThe groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US. “We’re proud to be TSMC Arizona’s first and largest customer,” Cook said following the ceremony, adding that the company’s US facilities will produce over 100 million chips for Apple devices this year. Meanwhile, Qualcomm plans to use TSMC’s US-produced chips for its Snapdragon X series processor that Anduril will use in its BlueChip laptops, Amon said. TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July.\nArizona’s lifeline for chip manufacturing is drying up\nTSMC’s first fabrication plant in Arizona came online in 2024, but now the company is preparing to manufacture 3nm chips outside of Taiwan. During an earnings call in April, TSMC CEO C.C. Wei confirmed the company’s second Arizona factory will use 3nm technologies, with production slated to begin in the second half of 2027, earlier than its previous 2028 timeline.\nThe Kindle is finally a great gadget\nSilicon Valley, is this your king?\nSony is offering preorders for refurbished PS5s — this is where we’re at\nAI video can now reframe reality, making it harder than ever to tell what’s real\nBackbone’s PlayStation-friendly mobile controller now looks more like a DualShock\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+   "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+   "summary": "LA used 100+ people and 2 helicopters in search for man.",
+   "published": "2026-12-04T22:14:15+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+    "site": "Ars Technica",
+    "description": "LA used 100+ people and 2 helicopters in search for man.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "The Los Angeles Fire Department does not typically trash social media creators in public, but after this week’s massive flooding, the LAFD made an exception for Jacob Hillhouse. Hillhouse is a Canadian influencer who suggests that followers “r3tardmaxx your life.” When rains overwhelmed Los Angeles this week, Hillhouse did what he does best—he put on a cap reading “I AM RETARDED,” jumped into a raft, and filmed himself shooting down the roiling LA River.\nSpoiler alert: He fell out of, and then lost, the raft.\nThe fire department was furious once Hillhouse posted the resulting video online and began racking up massive views.\n“Do the LAFD a favor,” it wrote on its Facebook page. “Don’t like his video, don’t share it, don’t repost it. Every view tells the next person this is worth trying. Share this instead.”\nThen, more ominously, it added: “We are working with the City Attorney’s Office to explore recovering the costs of this response.”\nAccording to the department, Hillhouse’s “adventure” used up serious resources that included “100+ personnel from LAFD and LA County Fire, 2 helicopters, [and] 68 minutes searching fast-moving, debris-filled water… Every one of those responders put themselves at risk. And every minute they spent in that channel was a minute they weren’t available for YOUR emergency.”\nAfterward, despite nearly perishing in the river, Hillhouse appeared nonchalant. In a video posted after he returned home, he appears to be sitting on a roof, where he praises his philosophy of idiocy as “the art of never thinking.” Instead, he says, you should be “taking action, you’re entering flow state.”\nIn another video, he says that he has no “dream job” and that his only wish is to have “no job.”\nHis wish appears to have been granted, because on December 3, ICE agents showed up at his house in the Hollywood Hills and took him into custody. ICE’s detainee locator tool shows that Hillhouse is currently being held at the Adelanto ICE Processing Center in California.\nThe US government told the CBC that Hillhouse had lawfully entered the US in January 2026 on a visa, but it added that “he overstayed his visa in violation of our nation’s laws” and is now facing removal proceedings.\nIf true, staging social media stunts during a major local emergency was certainly a “bold choice,” as the LAFD post put it.\nBut Hillhouse’s disruptive antics are common among online influencers, who sometimes seem to think the Jackass show and movies are a kind of “life lessons” manual. In New York City, where people have died while trying to film videos of themselves “surfing” the subway, the Metropolitan Transit Agency today rolled out a new promotional campaign to discourage the practice.\nThe MTA says that it works with Instagram, X, YouTube, and TikTok to “remove videos of people riding outside of trains” and that “in Q3 2026, MTA professionals monitoring social media content reported the fewest subway surfing videos ever.” These sorts of dangerous stunts are surprisingly common, though; in 2026, the NYPD has already made “193 subway surfing saves, 93 of which were facilitated by drones.”\n1. Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity\n2. Chrome will stop trusting popular HTTPS certificates in March\n3. The NSA's six steps to prepare for post-quantum cryptography\n4. Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing\n5. “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing"
+  },
+  {
+   "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+   "summary": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
+   "published": "2026-12-04T18:48:16+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+    "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+    "site": "ITmedia NEWS",
+    "description": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003742/10013837/2048",
+    "icon": null
+   },
+   "body": "楽天証券は12月4日、11月17日に発表した顧客情報の漏えいを巡り、補償の方針を明らかにした。漏えいに起因して預り資産に被害が出た場合は、「お客様ごとの事情に応じた被害補償」を検討するとした。\nただし、補償の具体的な金額や上限は明らかにしていない。これらについて楽天証券に問い合わせたところ、個別のケースに応じて対応していくと説明するにとどめた。3000円の見舞金を出すタイムズカーのように一律で見舞金などを支払う予定があるかも尋ねたが、現時点では決まっていないとした。\n楽天証券は11月24日の第2報で、氏名や住所などを含む個人情報の漏えいが約441万件あったと発表していた。口座への不正アクセスや不正取引は、4日の発表時点で確認していない。\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nタイムズカー免許画像漏えいの見舞金、「現金かカーシェアeチケット3000円分」 12月1日から案内\n楽天証券、金融資産情報など約441万件の漏えい確認 ログインIDなど約1198万口座分も\n楽天証券に不正アクセス、最大1125万口座のIDなど漏えいか 「テスト環境」の一部情報が流出のおそれ\nGMO、不正取引の被害額を補償へ 見舞金5000円も 「お名前.com」FX用VPSへのサイバー攻撃で\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nYouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nNTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n“新イギリス国旗”、2ちゃんねるデザインが人気\n「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」\n「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ\nスマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に"
+  },
+  {
+   "title": "NVIDIA RTX Spark搭載のミニPCがMSIから登場",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162041.html",
+   "summary": "MSIは、NVIDIA RTX Sparkを搭載したミニPC「EdgeMesa N AI+ X-017JP」、「EdgeMesa N AI+ X-018JP」を12月11日に発売する。価格はオープンプライス。",
+   "published": "2026-12-04T16:47:21+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162041.html",
+    "title": "NVIDIA RTX Spark搭載のミニPCがMSIから登場",
+    "site": "PC Watch",
+    "description": "MSIは、NVIDIA RTX Sparkを搭載したミニPC「EdgeMesa N AI+ X-017JP」、「EdgeMesa N AI+ X-018JP」を12月11日に発売する。価格はオープンプライス。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2162/041/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "MSIは、NVIDIA RTX Sparkを搭載したミニPC「EdgeMesa N AI+ X-017JP」、「EdgeMesa N AI+ X-018JP」を12月11日に発売する。価格はオープンプライス。\nEdgeMesa N AI+ X-017JP/EdgeMesa N AI+ X-018JPは、メモリに128GB/64GB LPDDR5X、ストレージに4TB/1TB SSDを搭載したウルトラコンパクトPC。大容量のメモリにより、大規模言語モデルや生成AIをローカル環境で運用、開発できる性能を有している。\n本体サイズが152×147×53mmのコンパクトな筐体を採用し、オフィスや研究室など限られたスペースにも設置できる。GPUにはNVIDIA Blackwell RTX GPUを採用し、ローカルAIやゲームに加え、動画編集、3Dデザイン、映像コンテンツ制作などのクリエイティブ用途にも対応するほか、最大4画面出力もできる。\n主な仕様は、CPUがNVIDIA RTX Spark(20コア)、GPUがNVIDIA Blackwell RTX GPU(6,144コア)、OSがWindows 11 Pro。インターフェイスは、USB 3.2 Gen 2x2 Type-C 4基(うち3基はDisplayPort Alt Mode対応)、10Gigabit Ethernet、HDMI 2.1、Wi-Fi 7、Bluetooth 5.4などを備える。\n重量は約1.4kg、3年間のメーカー保証が付属する。\n「MSI ゲーミングマウス」関連アイテムAmazonで購入"
+  },
+  {
+   "title": "povo、月1GBあたり520円の1年間トッピングを発売　12GBで6240円",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162048.html",
+   "summary": "KDDI、沖縄セルラー、KDDI Digital Lifeは3日、オンライン専用料金プラン「povo2.0」で、「データ追加12GB（365日間）」の提供を開始した。料金は6240円で、販売期間は12月17日9時30分まで。",
+   "published": "2026-12-04T15:33:59+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2162048.html",
+    "title": "povo、月1GBあたり520円の1年間トッピングを発売　12GBで6240円",
+    "site": "ケータイ Watch",
+    "description": "KDDI、沖縄セルラー、KDDI Digital Lifeは3日、オンライン専用料金プラン「povo2.0」で、「データ追加12GB（365日間）」の提供を開始した。料金は6240円で、販売期間は12月17日9時30分まで。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/048/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "KDDI、沖縄セルラー、KDDI Digital Lifeは3日、オンライン専用料金プラン「povo2.0」で、「データ追加12GB（365日間）」の提供を開始した。料金は6240円で、販売期間は12月17日9時30分まで。\n365日間にわたって12GBのデータ通信を利用できるトッピング。1カ月あたりに換算すると、1GBを520円で利用できる。\npovo2.0アプリから購入でき、購入後すぐにデータ容量が追加される。データ容量を使い切った場合、通信速度は送受信最大128kbpsとなる。\n次回の販売期間は2027年1月7日～21日を予定している。それ以降の販売期間は、公式サイトで随時案内される。"
+  },
+  {
+   "title": "物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】",
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161915.html",
+   "summary": "米国の家電量販店Best Buyが、いったんは取り扱いを終了したBlu-rayソフトを販売再開したことが明らかになり、界隈で話題になっている。",
+   "published": "2026-12-04T12:02:12+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161915.html",
+    "title": "物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】",
+    "site": "INTERNET Watch",
+    "description": "米国の家電量販店Best Buyが、いったんは取り扱いを終了したBlu-rayソフトを販売再開したことが明らかになり、界隈で話題になっている。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2161/915/yajiuma-watch_1.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "米国の家電量販店Best Buyが、いったんは取り扱いを終了したBlu-rayソフトを販売再開したことが明らかになり、界隈で話題になっている。\n昨今はストリーミングサービスの普及もあり、物理メディアは世界的に姿を消しつつある。世界最大の家電量販店である米Best Buyも例に漏れず、2024年にBlu-rayとDVDの取り扱いを終了していたのだが、翌2025年にはオンラインマーケットプレイス経由でパートナー企業からの販売を再開。さらに先月になって、Best Buy自身もECサイトで「オデュッセイア」「プロジェクト・ヘイル・メアリー」といった新作のほか、「ゴッドファーザー」「プライベート・ライアン」などの旧作まで、Blu-rayソフト15タイトルの販売を開始し、店舗への再入荷も各地で目撃されているという。\n海外メディア「Ars Technica」によると、Best BuyのCEOが投資家との会合で、多くの店舗で4K UHDの新作映画の販売を再開したことを明らかにしており、Blu-rayの取り扱い終了の決定を事実上撤回したことになる。Ars Technicaはこうした物理メディアの復権について「映像や音声の愛好家や、ライセンス契約やデジタルストアの閉鎖によってデジタルコンテンツへのアクセスを失うことを懸念する人々にとって、（物理メディアは）依然として重要な存在であり続けている」と、市場の支持が後押しになったと分析している。\nBest Buy sells Blu-rays online and in-store again（Ars Technica）https://arstechnica.com/gadgets/2026/11/best-buy-sells-blu-rays-again-after-quitting-the-business-in-2024/\nBest Buy confirms Blu-ray discs are returning to most of its stores（Ars Technica）https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
+  },
+  {
+   "title": "「幽霊学生」を入学させて奨学金を受け取る詐欺が発生",
+   "url": "https://gigazine.net/news/20261205-ghost-student-scheme/",
+   "summary": "盗んだ個人情報を使って大学に偽の学生を入学させ、奨学金を不正に受け取るという詐欺事件がアメリカで発生したことが分かりました。   続きを読む...",
+   "published": "2026-12-05T08:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261205-ghost-student-scheme/",
+    "title": "「幽霊学生」を入学させて奨学金を受け取る詐欺が発生",
+    "site": "GIGAZINE",
+    "description": "盗んだ個人情報を使って大学に偽の学生を入学させ、奨学金を不正に受け取るという詐欺事件がアメリカで発生したことが分かりました。",
+    "image": "https://i.gzn.jp/img/2026/12/05/ghost-student-scheme/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "盗んだ個人情報を使って大学に偽の学生を入学させ、奨学金を不正に受け取るという詐欺事件がアメリカで発生したことが分かりました。 \"Ghost students\" stole millions in federal aid until data patterns gave them away - TechSpot https://www.techspot.com/news/114399-fake-students-used-ai-attend-class-government-cost.html 大学に偽の学生を入学させる詐欺で使われるのは、高校を卒業してそのまま就職した人々の情報です。こうした人たちは大学への在籍記録がないため、当局には申請内容と照合できる情報がありません。そのため大学へ書類を提出しても見破られないことがあるそうです。\n詐欺師は場合によってはAIを活用して出願書類を偽造します。入学後は課題をこなしたり、オンライン授業に出席するよう見せかけたりすることもあります。 そして、情報を使われた被害者は当局から返済を求められて初めて被害に気づくことになります。その頃にはすでに信用情報が傷ついている可能性もあり、被害は拡大します。\n今回の事件は、奨学金を支給する教育省の調査により発覚しました。その後、FBIがアメリカ国内外の銀行口座や仮想通貨ウォレットに流れる資金を追跡。ケニア国籍の人物が関与する犯罪ネットワークを特定し75万ドル(約1億2100万円)以上の仮想通貨を押収することに成功しました。最終的に、司法省は5人を起訴しています。 司法省によると、被告の1人は複数の金融機関の口座を使って700件を超える奨学金を受け取っていたとのこと。その総額は約144万ドル(約2億3100万円)に上りました。司法省は、この詐欺計画が少なくとも2021年から続いており、AIの進歩でさらに巧妙化していると考えています。 教育省の当局者は「アメリカ国民の個人情報を使用して作成された情報を83万件以上特定した」と述べており、損失額が約1億3000万ドル(約208億9800万円)に達すると推定しています。\nこうした詐欺被害を防ぐため、教育省は2026年から「政府発行の身分証明書をリアルタイムでカメラに向ける」という判定方法を導入しているそうです。その後、各申請者にはリスク評価が付与され、「高リスク」と判定された人は申請を却下されるとのこと。この申請が本物だったかどうかを確認する責任は大学側に委ねられます。 このシステムについて全米大学進学ネットワークのシニアコンサルタントであるモラリー・ケラー氏は「経済的に恵まれない子どもたちの多くは、運転免許証などの書類を取得していない可能性があります。誤って申請を却下されると、資金の受け取りが遅れる恐れがあります」と懸念を示しています。\n留学志望の中国人学生を助けるカンニングサービスは一大ビジネスと化している\n大学で中国人留学生の替え玉受験から論文代行まで請け負う業者の存在\n論文執筆代行業を営むゴーストライターが実情を告白\n大学の入学者数を増やすためのアルゴリズムが高等教育の危機を招いているという指摘\nChatGPTがでっちあげた存在しない過去の判例をそのまま採用した弁護士に5000ドルの支払いが命じられる\nHuaweiが「アメリカ企業から情報を盗もうとした」「制裁対象のイランに監視機器を販売した」などの疑いで裁判を受けなければならないとアメリカの判事が決定\nディープフェイク上司の指示に従い38億円を詐欺師に送金してしまう事態が発生、ディープフェイクを見分ける方法はあるのか？\n欧米人が中国へ出稼ぎに行く一方、中国人の億万長者たちは国外へ脱出したがっている\nYou can read the machine translated English article A scam has emerged where individuals are…."
+  },
+  {
+   "title": "Drugs aren’t good for everyone",
+   "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+   "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+   "published": "2026-12-04T17:57:14-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+    "title": "Drugs aren’t good for everyone",
+    "site": "The Verge",
+    "description": "Do you think you’re surrounded by NPCs? That may be the Turbo Hitler Syndrome talking.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0%2C10.736168191329%2C100%2C78.527663617341&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "Do you think you’re surrounded by NPCs? That may be the Turbo Hitler Syndrome talking.\nDo you think you’re surrounded by NPCs? That may be the Turbo Hitler Syndrome talking.\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\nYou know, I had been hoping that someone else would write this, but it’s been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs.\nSerious practitioners will tell you about “set and setting” — for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It’s often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It’s also not a secret that for some people, drugs can lead to psychotic breaks or other mental health issues; addiction is another hazard. But there is one key risk that is often under-discussed, and it is that if you have the wrong kind of personality and you do psychedelic or dissociative drugs, you can wind up with what I call Turbo Hitler Syndrome.\nYou were on drugs, hello!\nThis isn’t like a psychiatric diagnosis or anything. It’s just one extremely specific kind of asshole whose personality got a lot worse after they did hallucinogens. And from the name alone, you can get the sense of what I’m describing, but let me get into more detail. One of the things about psychedelics is that they often lead to feelings of personal revelation. But just because you thought you talked to God doesn’t mean you actually had a conversation with the Great Almighty — you were on drugs, hello!\nMost experienced heads know that. But some, those prone to Turbo Hitler Syndrome, take their conversation with God (or whoever) very seriously. So seriously indeed that they start to think of themselves as a chosen one for God’s specific message. The Martin Luther King Jr. of making sure pedestrian crossings are properly marked, say. A kind of messiah. Maybe so important that they need to write a whole book about their trip(s). Maybe the only real person in a world populated by non-playable characters. Maybe even the only person smart enough to see that life itself is a dream — or a simulation — and behave accordingly.\nA person in the grips of Turbo Hitler Syndrome cannot bear any kind of disagreement, even from friends or loved ones. They become rigid, unable to accept others’ points of view and hostile to anyone who isn’t a sycophant.\nThose of us who live in the Bay Area get pretty good at spotting Turbo Hitler Syndrome\nRisk factors for Turbo Hitler Syndrome include: Thinking drugs will make you cool. Already being bigoted. Being wealthy and/or powerful. Burning Man. A tendency toward grandiosity and/or narcissism. Romanticizing mental illness. Thinking you’re smarter than everyone around you. Recreational stimulant use. Thinking of your own body as a system to be hacked. Doing drugs for the first time after the age of 25. An unsustainably stressful lifestyle.\nThose of us who live in the Bay Area get pretty good at spotting Turbo Hitler Syndrome, if only to avoid unpleasant interactions.\nI was thinking of this because I recently saw an interview Elon Musk gave to Tablet magazine. “A lot of people seem like NPCs, or at least their dialogue is quite limited,” he said. “They’re, you know, they’re definitely human but they just have NPC level dialogue trees.” According to Musk, this is 80 percent of people. Despite his own propensity for having a limited dialogue tree on X, it seems clear from the context that Musk does not include himself in this 80 percent.\nHe goes on to say that artificial intelligence is capable of better conversation “than almost all of humans, at this point.” You hear this stuff and you begin to wonder, is this why all the deaths associated with his shredding of USAID don’t bother him? If people matter so little — if they are just limited dialogue trees who can’t compare to the scintillating conversation made by machines — then who cares about all the 6-year-old AIDS patients who can’t receive medication anymore? If life is a simulation, they aren’t real anyway. Is that why he feels justified insisting “zero point zero” people died as a result of his destruction of the program?\nIt is no secret that Silicon Valley loves drugs. It’s been part of the culture since the Whole Earth Catalog days. Hippies are often stereotyped as liberal, but people forget there’s a libertarian subculture among them as well, which is why so many yoga classes end with the instructor trying to sell you something. Steve Jobs, famously, called dropping acid one of the most important things he’d ever done, and tried to get Bill Gates to do it as well. Jobs told Gates it would make his products better. (Gates declined.) Sam Altman has touted his Burning Man psychedelic trips as curing his anxiety. Musk, another Burning Man attendee, reportedly took so much ketamine it started affecting his bladder; the same article notes use of psychedelic mushrooms and a treasure box of pills. Even Peter Thiel has gotten in on it — as an investor, at least.\nThere are upsides to psychedelics, obviously — which is why they’ve been explored for use in PTSD patients. LSD’s initial use case was therapy; Cary Grant was among its early proponents. Ketamine in particular quickly produces remission from some mental illnesses. Also, if we’re all being honest here, drugs are often fun, and who am I to begrudge anyone a little fun before they die.\nBut drugs aren’t for everyone. At this point, I think no one should sling any fun drugs — legal or otherwise — to a single computer programmer until Burning Man is ended for good and we have developed a cure for Turbo Hitler Syndrome. As for Musk, he might want to consider a lifestyle of sobriety and contemplation, ideally very far away from the internet. Just a thought.\nThe Kindle is finally a great gadget"
+  },
+  {
+   "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+   "published": "2026-12-04T21:12:07+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "site": "Ars Technica",
+    "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "It has not been the easiest week for Nvidia CEO Jensen Huang, whom senators accused of contradicting himself on the stand over a three-hour hearing before the Senate Banking, Housing, and Urban Affairs Committee yesterday.\nAs Huang defended his return as Nvidia’s CEO, he insisted that his leadership poses no risk to US national security despite emerging evidence of chip smuggling into China on his watch and US suspicions that he had an affair with a Chinese spy intent on funneling chips into China.\nSenators did not seem persuaded, repeatedly reminding Huang that he could be prosecuted for lying on the stand. Ars reviewed a lightly edited transcript from the hearing provided by Tech Policy Press and found that at least 10 times, Huang seemed to stumble when responding to senators’ most stinging questions.\n1. Huang stops denying chip smuggling\nThe most shocking moment in Huang’s testimony came in response to the very first question raised by the Senate committee’s chair, Tim Scott (R-S.C.).\nThe Nvidia chief had long maintained that his firm had found no evidence of chip diversion, even holding that line through the House hearings earlier this week. But when Scott asked Huang if he still did not “believe that Megaspeed” or “someone else” was “diverting chips to China”—despite recent reports finding Nvidia chips in China making it “apparent to most of us that it is true”—Huang changed his tune. He testified:\n“Regretfully, I do believe that computers are being smuggled with our chips in it. The important thing is to realize that the supply chain is very complicated. We sell chips to computer companies who assemble chips from our company among other companies, which is then sold to data centers or clouds. That supply chain is complicated and vast. Along the path, there are sources of leakages. It is my understanding now that even though we can fully comply with export control laws, it is important for us to partner with the US government so that we can help the US government achieve your goals, which is ultimately protecting our national security across the entire supply chain of many companies that all have to comply with export control laws.”\n2. “No red flags” from Megaspeed\nAs Huang explained, Nvidia only investigated Megaspeed for potential diversion and placed the company on a no-sell list after finding suspicious unopened boxes during a Megaspeed site visit. Huang said that Megaspeed oddly did not want his investigators to check those boxes, and that sketchy interaction was all it took to stop selling to them.\n“It was my understanding that we sent people to their data centers, and in one particular case, they did not want us to investigate the boxes,” Huang said. “We don’t really know still why.”\nThroughout his testimony, Huang maintained that other than that one incident, “no red flags from our work with Megaspeed” were “ever raised to me.”\nAlarming senators, Huang confirmed that Nvidia’s investigation stopped there, and the company never probed if Megaspeed’s affiliates were potentially smuggling chips. Supposedly, Nvidia is only now learning about these bad actors affiliated with Megaspeed “in real time” from media reports, Huang claimed.\nHuang had no immediate answers for senators wondering how Nvidia planned to stop the smuggling.\nAmong lawmakers challenging Huang’s responses was Sen. Elizabeth Warren (D-Mass.), who accused Huang of lying to Nvidia investors, the American public, and potentially the US government.\nTo appease senators demanding that Nvidia do more to know the end destinations of chips deemed vital to US national security, Huang promised that “we have a large team of people studying it and we will get to the bottom of it and we will share what we learned with the US government.” He also confirmed that Nvidia is looking into reports of Blackwell chips smuggled into China.\nWarren warned Huang that if it turned out that he lied about what Nvidia knew and when, that would violate several export control, criminal fraud, and securities laws.\n“If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law,” Warren said.\n3. A glaring Huang omission?\nEarly on in the hearing, Sen. Mark Warner (D-Va.) called out Huang for a curious omission in the Nvidia chief’s opening statement. Compared to Huang’s opening statement to the House committees, it seemed odd that Huang removed a claim that “Nvidia complied with all US export controls,” Warner said.\n“You left that out today,” Warner said. “Are you now willing to acknowledge that Nvidia had violated those laws?”\nHuang, however, insisted that the change in his statement was not meaningful. Responding “absolutely not,” he claimed that he only changed his statement because he was “given two opportunities to give opening statements” and “thought it was a good opportunity to add more content.”\nFor his part, Warner didn’t seem to buy the explanation but moved on.\n4. “Leakages” still happening\nHuang told Senators that the only instance that he knew where Nvidia chips were illegally diverted to China occurred when a partner’s employees diverted “some computer systems with our chips in it to China.” A senior Nvidia manager was reportedly tied to the scheme. Nvidia helped Taiwanese law enforcement indict those employees, Huang testified.\nSeemingly downplaying the incident, he insisted that the global computing supply chain is so “large and complex” that there can be “leakages”—particularly when Nvidia doesn’t know its customers’ customers.\n“Increasingly, we are vetting also our customers’ customers,” Huang said.\nNvidia is only now realizing the extent of the issue, he claimed, and working on solutions that admittedly still don’t solve the problem. Among those solutions, Nvidia is now requiring chip-tracking software called Fleet Intelligence and tightening policies to better know its customers’ customers, he said. Nvidia also expanded its own intellige"
+  },
+  {
+   "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
+   "summary": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。",
+   "published": "2026-12-04T18:41:36+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
+    "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+    "site": "ITmedia NEWS",
+    "description": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003741/10013836/2048",
+    "icon": null
+   },
+   "body": "映画館チェーン「109シネマズ」を運営する東急レクリエーションは12月4日、公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館すると発表した。\n109シネマズ二子玉川、川崎、名古屋、大阪エキスポシティ、広島など全国の15劇場で一斉に休館する。\n109シネマズ佐野、四日市、箕面、佐賀の4劇場では、すでにチケットを販売していた「Yuzuru Hanyu “REALIVE” an ICE STORY project」佐賀公演のディレイ・ビューイングだけを予定通り上映する。劇場での新規チケット販売はない。\n12月8日以降のチケット販売と営業については、方針が決まり次第改めて告知する。\n同社は12月1日夕、公式Webサイトへの不正アクセスでオンラインチケット販売を停止。2日には最大9万1364件の個人情報が漏えいした可能性があると発表した。\n2日と3日は、当日上映分のチケットを劇場窓口と自動券売機で販売していたが、4日～6日上映分は、すべての窓口で新規チケット販売を停止していた。\n「109シネマズ」に不正アクセス、個人情報9万件漏えいか チケットWeb販売いまだ停止、窓口か券売機のみに\nドコモ傘下の電子チケット「teket」不正アクセス、全会員の氏名やメアド流出 サービス停止\nチケット販売サイト「イープラス」に不正アクセス、個人情報1463件漏えい 口座情報や住所なども一部流出\n「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ 認証情報悪用されたか\n「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで\n「京成スカイライナー」予約システム不正アクセス、最大約337万件の顧客情報漏えいか\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nYouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nNTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n“新イギリス国旗”、2ちゃんねるデザインが人気\n「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」\n「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ\nスマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に"
+  },
+  {
+   "title": "8型の「GPD WIN Mini Ultra」、日本では来年2月発売",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162061.html",
+   "summary": "性能も画面もインターフェイスも大きく進化した「GPD WIN Mini」が、いよいよ日本にも上陸する。天空は12月4日、GPD製のクラムシェル型ポータブルゲーミングPC「GPD WIN Mini Ultra」を2月5日に発売すると発表した。価格は、32GBメモリと1TB SSD搭載モデルで31万8,000円。",
+   "published": "2026-12-04T15:56:13+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162061.html",
+    "title": "8型の「GPD WIN Mini Ultra」、日本では来年2月発売",
+    "site": "PC Watch",
+    "description": "性能も画面もインターフェイスも大きく進化した「GPD WIN Mini」が、いよいよ日本にも上陸する。天空は12月4日、GPD製のクラムシェル型ポータブルゲーミングPC「GPD WIN Mini Ultra」を2月5日に発売すると発表した。価格は、32GBメモリと1TB SSD搭載モデルで31万8,000円。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2162/061/20.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "性能も画面もインターフェイスも大きく進化した「GPD WIN Mini」が、いよいよ日本にも上陸する。天空は12月4日、GPD製のクラムシェル型ポータブルゲーミングPC「GPD WIN Mini Ultra」を2月5日に発売すると発表した。価格は、32GBメモリと1TB SSD搭載モデルで31万8,000円。\nGPD WIN Mini Ultraは、GPD WIN Miniシリーズの最新モデルで、現在はIndiegogoで出資を募っている(税別で約27万円強)。プロセッサにはArc G3 Extremeを採用し、従来の「GPD WIN Mini 2025」から性能が約1.5倍向上。また、液晶が7型から8型へと大型化した。冷却機構には2基のファンと4本のヒートパイプからなる「FrostWind」を採用し、TDPを15～45Wで設定できる。\nさらに、新たにUSB4 Version 2.0を2基備えており、eGPUドック「GPD G2」と80Gbpsで接続できる。ビデオカードを別途用意すれば、グラフィックス性能を大幅に高められるのも特徴となっている。\nGPD WIN Miniシリーズのアイデンティティであるバックライト付きQWERTYキーボード、タッチパッドは継承する。また、静電容量式ジョイスティック、ゲームパッド、256段階のリニアホール式トリガー、L4/R4ボタンを備える。\nなお、GPD WIN Mini UltraはGPD WIN Mini 2025の置き換えではなく、追加モデルだと明言されており、両製品ともに併売される予定。\n主な仕様は、プロセッサがIntel Arc G3 Extreme、メモリが32GB、ストレージが1TB、液晶が1,920×1,200ドット/120Hz表示対応の8型LTPS+IPS液晶(VRR 48～120Hz、10点タッチ対応)、OSがWindows 11 Home。\nインターフェイスはUSB4 Version 2.0 2基、USB 3.2 Gen 2、microSD Expressカードスロット、Wi-Fi 6E、Bluetooth 5.4、電源ボタン一体型の指紋認証センサー、音声入出力などを備える。\nバッテリ容量は56.01Whで、100Wの急速充電に対応。本体サイズは約182.5×133×30mm、重量は約845g。\n【16時30分記事修正】初出時、1月発売予定/価格と構成は未定と記載しておりましたが、発売日および価格の情報がアナウンスされたため、タイトルおよび本文の一部を加筆/修正しました。"
+  },
+  {
+   "title": "「パスキー」導入企業・サービスが120を突破、フィッシング詐欺抑止に証券会社から注目",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2161994.html",
+   "summary": "FIDOアライアンスとFIDO Japan WGは4日、国内でパスキーを導入する企業・サービスが前年の2倍以上となる120を超えたと発表した。",
+   "published": "2026-12-04T15:08:48+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2161994.html",
+    "title": "「パスキー」導入企業・サービスが120を突破、フィッシング詐欺抑止に証券会社から注目",
+    "site": "ケータイ Watch",
+    "description": "FIDOアライアンスとFIDO Japan WGは4日、国内でパスキーを導入する企業・サービスが前年の2倍以上となる120を超えたと発表した。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/994/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "FIDOアライアンスとFIDO Japan WGは4日、国内でパスキーを導入する企業・サービスが前年の2倍以上となる120を超えたと発表した。\n国内ではフィッシングによる不正アクセス被害の抑止に向けて、証券会社を中心にパスキーの導入や必須化が進んだ。日本証券業協会や先行する証券会社の取り組みもあり、導入する企業・サービスは証券会社以外にも広がっている。\nデジタルクレデンシャルの取り組みでは、W3Cが策定するDC API（Digital Credentials API）とFIDOアライアンスが策定するPXP（Proximity Exchange Protocol）を組み合わせる。これにより、スマートフォンに搭載されたデジタルクレデンシャルを、そのスマートフォンのブラウザからだけでなく、近接するパソコンなど別デバイスのブラウザからも利用できる。メルカリが、この仕組みを活用した「スマートフォンのマイナンバーカード」による本人確認サービスの提供を開始している。\nまた、W3CおよびFIDOアライアンスの活動に参画するフェリカネットワークスも、デジタル学生証プラットフォーム「Diginin」で同様の仕組みを展開する。スマートフォン上のデジタル学生証による資格確認を、スマートフォンや近接するパソコンなどのブラウザからも2027年度上半期中に利用できるようになる見込み。\nこのほかFIDOアライアンスは同日、SMS OTPの代替手段として、プライバシーに配慮しながら利用者の電話番号の所持を検証する技術「Phone Number Possession Verification」（PNPV）への取り組みも発表している。"
+  },
+  {
+   "title": "Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に【やじうまWatch】",
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161893.html",
+   "summary": "Windowsに搭載されているIEEE 1394ドライバーが非推奨となったことが明らかになった。",
+   "published": "2026-12-04T12:01:56+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161893.html",
+    "title": "Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に【やじうまWatch】",
+    "site": "INTERNET Watch",
+    "description": "Windowsに搭載されているIEEE 1394ドライバーが非推奨となったことが明らかになった。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2161/893/yajiuma-watch_4.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "Windowsに搭載されているIEEE 1394ドライバーが非推奨となったことが明らかになった。\nIEEE 1394は、Appleでは「FireWire」、ソニーでは「i.LINK」という名称で呼ばれたかつての高速データ転送規格で、1990年代後半に登場し、USB 2.0と当時は覇権争いを繰り広げた。WindowsではWindows 98から正式サポートされたが、今回、Microsoftが12月1日に発表したWindowsの非推奨機能リストにIEEE 1394のドライバースタックが追加された。Microsoftでは「この発表は、ドライバーを削除したり、既存のIEEE 1394デバイスを無効にしたりするものではありません」としているが、同リストは先日、Telnetクライアントの廃止を決めたのと同じリストであり、IEEE 1394ドライバーについても将来的にWindowsから削除される可能性もある。\nすでに代替インターフェースは多数存在しており、実用レベルでの問題はなさそうだが、高速データ転送規格として注目を集めた2000年前後を知るユーザーからすると、ひとつの時代の終わりを感じさせる。\nDeprecated features in the Windows client（Microsoft Learn）https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features\nMicrosoft、Windowsに搭載されているTelnetクライアント（telnet.exe）の廃止を決定（やじうまWatch）https://internet.watch.impress.co.jp/docs/yajiuma/2159849.html"
+  },
+  {
+   "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+   "url": "https://gigazine.net/news/20261204-winhance/",
+   "summary": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。   続きを読む...",
+   "published": "2026-12-04T23:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261204-winhance/",
+    "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+    "site": "GIGAZINE",
+    "description": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。",
+    "image": "https://i.gzn.jp/img/2026/12/04/winhance/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。 Winhance - Windows Enhancement Utility https://winhance.net/\nGitHub - memstechtips/Winhance: Application designed to optimize, customize and enhance your Windows experience. https://github.com/memstechtips/Winhance ◆目次 ・Winhanceの主な機能と5つの設定カテゴリ ・Winhanceによる設定の5ステップ ・別PCへ繰り返し適用する仕組み ・導入方法・対応環境・ライセンスと利用時の注意点 ・Winhanceの評価 ◆Winhanceの主な機能と5つの設定カテゴリ WinhanceはWindows 11およびWindows 10向けにC#で開発されたユーティリティで、標準アプリの削除・外部ソフトの導入・システム最適化・外観のカスタマイズ・カスタムインストールメディアの作成までを1つの画面で扱える設計です。公式サイトのトップページには、実際の設定一覧をもとにPCへ一切変更を加えずブラウザ上で操作感を試せるデモ画面も組み込まれています。\n公式サイトおよび公式ドキュメントによると、Winhanceの機能は以下の5つのカテゴリに分かれています。\nリリースノートによるとMicrosoft Edgeを削除する際にWebView2を残して更新を維持するか併せて削除するか選べる仕組みも備えています。変更履歴は「ChangeHistory.txt」へ自動記録され、2026年11月公開のRelease 28からはタスクトレイでゲーミング・録画向けの「Winhance Focus」や、Focusで変更した項目を標準へ戻す「Winhance Everyday」などの名前付きプロファイルを切り替える機能も追加されました。また、OptimizeやCustomizeなどの各設定カードでは変更対象となるレジストリ値・サービス・スケジュール済みタスクの詳細を確認でき、Winhanceの推奨値とWindows標準値が併記されるため、ほとんどの設定はワンクリックで標準状態へ戻せると案内されています。\n◆Winhanceによる設定の5ステップ 公式サイトの「What's in the app」では初期状態のWindowsからWinhance適用後までの変化を5つのステップに分けて視覚的に確認できます。 1：Software & Appsで不要アプリを削除し必要なソフトを導入 Copilot・OneDrive・Microsoft Edgeなど標準搭載の75項目から不要なものを選んで削除し、Brave・7-Zip・OBS Studioなど新しいPCへ入れたい203種類の外部プログラムをチェックして一括導入。\n2：Optimizeでプライバシーやパフォーマンスを最適化 プライバシーとセキュリティ・電源プラン・ゲームとパフォーマンス・Windows Update・通知・サウンドの306項目から必要な設定を選ぶか、Winhanceの推奨セットを一括適用できます。\n3：Customizeでダークモードやタスクバー・地域設定を調整 ダークモード・タスクバー・スタートメニュー・エクスプローラーに加え、タイムゾーン・地域・キーボードの187項目を好みに合わせて調整。タスクバーの検索ボックス非表示や左揃えなどの変更内容も一目で把握できます。\n4：Unattendで応答ファイル「autounattend.xml」を生成 アカウントやスキップしたいセットアップ画面など46項目の専用設定に加え、Windowsインストール後に適用するアプリや設定も組み込んだ応答ファイル「autounattend.xml」を生成。セットアップ時のエディション選択などを自動応答できます。\n5：WIMUtilでカスタムISOまたは起動用USBメモリを作成 標準のWindows ISOへ作成した応答ファイルとドライバを組み込み、新しいISOファイルとして保存するかUSBメモリへ直接書き込みます。Unattendと組み合わせることで、複数台のPCを同じ構成で繰り返しセットアップ可能。\nポータブル版はUSBメモリなど任意のフォルダーからインストール不要で実行できますが、サインイン時のタスクトレイ起動やプロファイル自動再適用は通常インストール版のみの機能です。\nライセンスはPolyForm Shield License 1.0.0を採用しており、ソースコードをGitHub上で公開しています。個人・教育・法人のいずれでも無料で利用でき、ITコンサルティングや修理といった顧客向けサービスでの使用も可能です。ただし、フォークやリブランドを行って競合製品として再配布することは無料・有料を問わず禁止されています。 開発途上のユーティリティでありOS設定を広範囲に書き換えるため、利用時はいくつかの注意点があります。公式FAQやドキュメントによると、一部のWindowsアプリは一度削除すると再インストールできず、アプリ内で「Permanent」と明示されます。また「autounattend.xml」にアカウントのパスワードを含めるとファイル内に保存されるため秘密情報として管理する必要があり、難読化オプションを有効にしてもBase64変換にすぎず解読可能と注意喚起されています。WIMUtilでUSBドライブへ書き込む際はドライブ内の既存データがすべて消去されるほか、オフラインイメージへ更新プログラムを組み込んだうえで古いコンポーネントを削除すると、その更新を後からアンインストールできなくなる点にも留意が必要です。 ◆Winhanceの評価 ソーシャル系ニュースサイトのHacker Newsでは、Windowsの不要機能削除ツールをめぐる議論の中で「O&O ShutUp10の方が使いやすく理解しやすい」という意見がある一方、MicrosoftによるOneDriveなどのストレージ課金誘導を議論する別スレッドでは「OneDriveなどを削除し将来のWindows Updateが再インストールを試みても削除されたまま維持でき、設定を保存してクリーンインストール時に簡単に復元できる」という評価も投稿されています。\nWindows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」\nMac OS Xの不必要な言語リソースを削除するフリーソフト「Monolingual」\nWindows 11で「ファイルや設定を維持したままWindows Update経由でできる再インストール機能」がテスト中\n拡張子のカラムをエクスプローラに追加するフリーソフト「Windows Explorer filename extension column」\nWindows 11のスタートメニューにMicrosoft製品をオススメしてくる広告が追加されることが判明\n仮想Blu-ray/HD-DVD/DVD/CD/ドライブを最大15台作成できるフリーソフト「Virtual CloneDrive」\nMicrosoftがWindows 10の拡張セキュリティアップデートをさらに1年間延長\nWindowsのエクスプローラーでフォルダサイズを表示する方法\nYou can read the machine translated English article Winhance allows you to selectively remov…."
+  },
+  {
+   "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+   "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+   "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+   "published": "2026-12-04T16:42:36-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+    "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+    "site": "The Verge",
+    "description": "The wheel was apparently worth more than $40K.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=4.4744326461446%2C24.198623360893%2C93.546874606132%2C73.468217016769&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "A NASA employee found the missing Moon rover wheel listed on Facebook Marketplace for $2,000.﻿\nA NASA employee found the missing Moon rover wheel listed on Facebook Marketplace for $2,000.﻿\nFormer NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney’s Office for the Southern District of Texas. The wheel Garcia stole was from NASA’s Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon’s South Pole region.\nIts press release says Garcia tried to sell the wheel on Facebook Marketplace for $2,000 in June 2025. He ended up deleting the listing, but not before a NASA employee reported it to the Johnson Space Center. Law enforcement then identified Garcia as the would-be seller. According to the Houston Chronicle, Garcia worked in a vacuum chamber where NASA was testing the rover, and NASA’s Office of Inspector General investigated the theft after the wheel disappeared. The Chronicle also notes that Assistant US Attorney Liesel Roscher said Garcia returned the treads from the wheel, although other parts are still missing.\nGarcia’s sentencing for the theft is scheduled for February 25th, 2027, and he faces up to 10 years in federal prison and a fine of up to $250,000.\nThe VIPER project was already having a bumpy ride even before the theft — it missed a planned 2023 launch window, and NASA canceled it in 2024. The agency then revived VIPER last year, and it’s now slated to land on the Moon in late 2027 onboard Blue Origin’s Blue Moon Mark 1 (MK1) lander.\nThe Kindle is finally a great gadget\nSilicon Valley, is this your king?\nSony is offering preorders for refurbished PS5s — this is where we’re at\nAI video can now reframe reality, making it harder than ever to tell what’s real\nBackbone’s PlayStation-friendly mobile controller now looks more like a DualShock\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "published": "2026-12-04T20:37:49+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+    "site": "Ars Technica",
+    "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”...",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO’s luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields.\nFoundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC. Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025.\nLeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan.\nA third co-founder, Arjun Sethi, has also departed Foundation despite his venture capital firm Tribe Capital being the startup’s lead investor, according to CNBC.\nThe leadership brawl follows Foundation’s failure to pay employees for the payroll period ending on October 30, CNBC previously reported. Since that time, Foundation reportedly missed another payroll period on November 30, despite paying a month’s worth of back wages to employees. CNBC also reported that Foundation employees’ health coverage had been terminated.\nFoundation’s leadership and investors, including LeBlanc and Eric Trump, have previously made unsupported statements about the company’s humanoid robot deployments and supposed contracts with the US military. The son of President Donald Trump serves as Foundation’s chief strategy adviser along with being an investor.\nSome of the latest claims had focused on the notion that Foundation’s Phantom MK-1 robots were being tested by Ukraine and Israel for military purposes—although LeBlanc was compelled to walk back claims about testing in Ukraine.\nIn October 2026, Foundation posted a YouTube video that appears to show representatives of the Ukrainian military visiting the company’s office in Los Angeles. One of the Ukrainian officers suggests that humanoid robots could be used for “humanitarian demining” or for “rebuilding destroyed buildings” after the end of the war.\nThere has still been no documented deployment of humanoid robots in actual military operations anywhere in the world, and Foundation has provided barely any public evidence about its Phantom MK-1 robots’ hardware and software capabilities aside from short sizzle-reel videos.\nMilitary tests and battlefield reality\nHowever, major military powers have shown clear interest in testing humanoid robots for battlefield use. The US Army recently named five winners for its xTechHumanoid competition on September 11, 2026, including a humanoid robot nicknamed “Alex” made by the nonprofit research institute IHMC Robotics affiliated with the Florida University System.\nFoundation’s Phantom MK-1 humanoid robot is actually based on an earlier version of IHMC Robotics’ Alex robot. That connection comes from Foundation’s prior acquisition of an IHMC Robotics spinoff company called Boardwalk Robotics.\nBut given Foundation’s cash crunch and leadership crisis, it’s unclear if the company will be a humanoid robotics player for much longer. The company is betting on a possible $150 million lifeline from South Korean company Base Group, which has a history of financial agreements with the Trump Organization, according to Reuters reporting.\nMeanwhile, China’s Global Times touted the demonstration of a humanoid robot soldier during the 16th China International Aviation and Aerospace Exhibition held in early December. Video footage from China’s national TV broadcaster shows the robot crawling on its arms and knees to place an explosive demolition tube—but a Chinese military expert also noted that the robot still requires remote control by human operators to navigate obstacles.\nIn any case, real-world battlefields are primarily dominated by flying drones and ground robots that resemble vehicles with wheels or tracks rather than humanoids. Ukraine’s military has reported using such robots in a record number of battlefield missions this year.\n1. Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity\n2. Chrome will stop trusting popular HTTPS certificates in March\n3. The NSA's six steps to prepare for post-quantum cryptography\n4. “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing\n5. Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
+  },
+  {
+   "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+   "summary": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
+   "published": "2026-12-04T18:19:48+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+    "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+    "site": "ITmedia NEWS",
+    "description": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003740/10012892/2048",
+    "icon": null
+   },
+   "body": "楽天証券は12月4日、顧客情報の漏えいについて第3報を発表した。システム公開前の最終確認に使う「ステージング環境」で、不正な通信を遮断する仕組みの設定が一部漏れていたことが、攻撃者の侵入につながったという。\n同社によると、攻撃者は10月27日、ステージング環境にある外部の業者が提供するAPIへの不正アクセスを始めた。11月8日には環境の内部に侵入。11日と、15日から16日にかけて顧客情報を外部に持ち出した。楽天証券のシステム担当者は、攻撃開始から約3週間後の16日に不正アクセスに気付き、ステージング環境の全サーバを止め、攻撃元のIPアドレスを遮断するなどの対応を取った。\nWAFに設定漏れ、監視も本番環境と同じ水準でなく\n楽天証券はステージング環境に、Webサイトに届く通信を監視して不正な通信を遮断する仕組み「WAF」（Web Application Firewall）を導入していた。しかし環境の一部で、WAFを経由しないアクセスを遮断する設定が漏れていた。その結果、攻撃者はAPIの脆弱性を突き、Webサイトの入力欄などに不正な命令を紛れ込ませてシステムを不正に操作する「SQLインジェクション」という手口で、不正なプログラムを埋め込んだ。\n楽天証券は、ステージング環境で監視の頻度やファイアウォールの設定などが本番環境と同じ水準でなかったことも、原因の一つに挙げた。\nマスキングなしの本番データ、社内規定の「異例申請」せず\nステージング環境に本番データがあったのは、顧客情報などを保管する基幹データベースの更新に向けて試験をしていたためだという。更新の前後で処理の結果と性能が変わらないことを確かめるには本番と同じ内容のデータが必要と判断し、氏名などを別の値に置き換えるマスキングをしないまま保存していた。\n楽天証券は原則として、テスト環境ではダミーかマスキング済みのデータを使っているという。マスキングしない本番データを試験に使う場合は、事前に例外手続き（異例申請）をして保全措置を取るよう社内規定で定めているが、今回は通常の申請しか出しておらず、適切な報告と管理ができていなかった。同社は11月18日、ITmedia NEWSの取材に対し、「一人の担当者が独断で動かしたわけではなく、社内の正式な手続きを経ていた」と説明していた。\n全容の解明に向けて、楽天証券は11月20日、親会社の楽天銀行と楽天グループを中心に、みずほフィナンシャルグループや外部の専門家も加わる調査チームを設置した。侵入の痕跡を詳しく調べるフォレンジック調査にも着手したほか、ステージング環境を含む全環境へのリアルタイム監視の導入を急ぐ。不正アクセスやフィッシング詐欺に強いパスキー認証でのログインの必須化も進める。\n楽天証券は11月17日に漏えいの可能性を公表。24日の第2報では、氏名や住所などを含む個人情報の漏えいが約441万件、部店・お客さまコードとログインIDだけの漏えいが約1198万口座分あったと発表していた。ログインパスワードや取引暗証番号の漏えいと、口座への不正アクセスや不正取引は、第3報の時点で確認していないという。\n楽天証券、金融資産情報など約441万件の漏えい確認 ログインIDなど約1198万口座分も\n片山財務相、楽天証券は「顧客の不安解消に、できること全部していただきたい」\n楽天証券漏えい、“テスト環境に顧客情報”のマズさ 識者「一般的でない」\n楽天証券の大規模漏えい、なぜテスト環境に顧客情報が？ 「本番データでの確認が必要だった」\n楽天証券に不正アクセス、最大1125万口座のIDなど漏えいか 「テスト環境」の一部情報が流出のおそれ\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nYouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nNTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい\n楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず\nZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外\n楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定\n「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末\n109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で\n“新イギリス国旗”、2ちゃんねるデザインが人気\n「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」\n「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ\nスマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に"
+  },
+  {
+   "title": "音声モデル「Gemini 4 Live」登場。音声出力も翻訳も待ち時間が短縮",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
+   "summary": "Googleは、従来モデルからレイテンシを低減したリアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表した。前者はAntigravityおよびGeminiアプリで利用可能となっているほか、Google検索に順次展開中。後者はGoogle翻訳およびGoogle Meet(対象のGoogle AIサブスクリプション加入者向け)に順次展開されている。そのほか、Google AI Studioでも利用できる。",
+   "published": "2026-12-04T15:54:06+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
+    "title": "音声モデル「Gemini 4 Live」登場。音声出力も翻訳も待ち時間が短縮",
+    "site": "PC Watch",
+    "description": "Googleは、従来モデルからレイテンシを低減したリアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表した。前者はAntigravityおよびGeminiアプリで利用可能となっているほか、Google検索に順次展開中。後者はGoogle翻訳およびGoogle Meet(対象のGoogle AIサブスクリプション加入者向け)に順次展開されている。そのほか、Google AI Studioでも利用できる。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2162/008/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "Googleは、従来モデルからレイテンシを低減したリアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表した。前者はAntigravityおよびGeminiアプリで利用可能となっているほか、Google検索に順次展開中。後者はGoogle翻訳およびGoogle Meet(対象のGoogle AIサブスクリプション加入者向け)に順次展開されている。そのほか、Google AI Studioでも利用できる。\nGemini 4 Liveは、スピードと強力な推論性能、タスク処理能力を兼ね備えたモデル。従来モデルのGemini 3.8 Liveと比べて、初回音声出力までの時間を1秒超から0.39秒へと3倍以上高速化した。また、高思考レベルを利用した場合の多段階の推論能力も向上しており、タスク完了の信頼性を高めた。ベンチマークのTau Voice v2では、従来モデルの65.1%から79.6%へスコアが引き上がった。\nこのほか、開発者が状況に応じて思考レベルを調整可能となった。多段階のツール呼び出しが必要な場合でも、ユーザーに応答しながら作業を並行して進めることで、より自然に会話を継続できる。カメラや画面を分析し、シーンが変化したときに音声で通知するプロアクティブなビデオ機能、Search Live向けのリアルタイムのビジュアルレスポンスといった機能も加わった。\nGemini 4 Live Translateは、従来モデルのGemini 3.5 Live Translateと比べて、翻訳開始までのレイテンシを3秒超から2秒未満へほぼ半分に短縮。これにより、聞き手が話し手のペースについていきやすくなった。\n加えて、音声の自然さや話し手との類似度、音声出力の一貫性も実現。英語とヒンディー語など、文構造が大きく異なる言語の組み合わせでの翻訳精度も高めた。\n「Gemini」関連書籍Amazonで購入"
+  }
+ ]
+}
