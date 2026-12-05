@@ -1,0 +1,101 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-05",
+ "lang": "ja",
+ "title": "共有ドライブのフォームでファイル受付",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月五日土曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月5日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は二本のニュースをお届けします。",
+   "show": "今日は2本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "フォームでファイル受付",
+   "points": [
+    "共有ドライブでも使える",
+    "回答用フォルダを自動作成",
+    "管理者の設定は不要"
+   ],
+   "details": [
+    "Googleフォームのファイルアップロードの質問が、共有ドライブに置いたフォームでも使えるようになった。これまではマイドライブのみ",
+    "アップロードされたファイルはフォームと同じ共有ドライブに保存され、質問ごとのサブフォルダも自動で作られる",
+    "管理者・利用者の設定はなし。即時リリースは12月2日から、計画的リリースは2027年1月6日から段階的に展開（最大15日）"
+   ],
+   "lines": [
+    {
+     "say": "グーグルフォームの、ファイルを受け付ける質問が、共有ドライブに置いたフォームでも使えるようになりました。",
+     "show": "共有ドライブのフォームでもファイル受付が可能に"
+    },
+    {
+     "say": "届いたファイルは同じ共有ドライブに保存されるので、担当の人が替わっても、チームで見続けられます。",
+     "show": "ファイルはチームの共有ドライブに保存"
+    },
+    {
+     "say": "管理者の設定はいりません。申請書や請求書の受付に、さっそく使えそうですね。",
+     "show": "管理者の設定は不要"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html",
+    "title": "Google Workspace Updates: Use file upload questions in Google Forms stored in shared drives",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkAkhwO4FldouPjW-2ZrZsRYxXyjFeDm_yuaWyoUsCaHdPRFLZ-kQ6TvMO85YjkLw0EwWP4_145CgvuXRJjjy2vn2J2JlovHNeH2zxqydB4x1eLTZ4mRH5-HKEhHh2dPDQ_q6NuE5vD1FzfeMGi1phjusbypinxOHn7ycWVUc2Pj6WMlGgZJQzUJqrGCw/w1200-h630-p-k-no-nu/Use%20file%20upload%20questions%20in%20Google%20Forms%20stored%20in%20shared%20drives%20-%207001.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "暗号化パワポを直接編集",
+   "points": [
+    "スライドで直接開いて編集",
+    "ベータ版プログラムで提供",
+    "対象は上位エディション"
+   ],
+   "details": [
+    "クライアントサイド暗号化（CSE）したPowerPointファイルを、形式を保ったままGoogleスライドで開き、編集・保存できるベータ版",
+    "提供はCSE Office Interopベータプログラムを通じて。対象の管理者は申し込みでき、参加済みの組織では既定でオン",
+    "対象はEnterprise Plus、Education Standard・Plus、Frontline Plus、Assured Controls、Assured Controls Plus"
+   ],
+   "lines": [
+    {
+     "say": "続いては管理者向けです。利用者側で暗号化したパワーポイントのファイルを、グーグルスライドで直接編集できるベータ版が始まりました。",
+     "show": "暗号化したPowerPointをスライドで直接編集（ベータ）"
+    },
+    {
+     "say": "パワーポイントの形式のまま、開いて編集して保存できます。",
+     "show": "PowerPoint形式のまま保存できる"
+    },
+    {
+     "say": "使うには、管理者がベータ版のプログラムに申し込む必要があります。対象はエンタープライズプラスなど、上位のエディションです。",
+     "show": "管理者の申し込みが必要。上位エディション向け"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
+    "title": "Google Workspace Updates: Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTXFTJVkHBs1N6-CJCq-aJnH39EGnKqeIb_4Qxk_UxH2O6UHlxslgoH6pDcXZmNZcUUyfv7d8tdhzTXtJG-fIwRkQfZ4TXn3jpesdMs38hPbX8roC2JEoUra5Ut0NhY-cSm4ogYyESQFujNdKbYHrhkzyJ-AjB3CYWp_28ptH7e8fC-G4t_h7igr-V-AI/w1200-h630-p-k-no-nu/Now%20in%20beta%20-%20Directly%20edit%20client-side%20encrypted%20(CSE)%20Microsoft%20PowerPoint%20files%20in%20Google%20Slides%20-%207418.jpeg",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、フォームでのファイル受付と、暗号化したパワーポイントの編集という、書類まわりのお知らせでした。",
+   "show": "フォームのファイル受付と、暗号化PowerPointの編集"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0
+}
