@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-06",
+ "lang": "ja",
+ "title": "Chrome、P-256の認証局を3月に不信任へ",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月六日日曜日、おはようございます。",
+   "show": "あさテックラジオです。12月6日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "クロームが証明書を変更",
+   "points": [
+    "P-256の認証局を不信任",
+    "2027年3月15日から",
+    "期限後は全画面で警告"
+   ],
+   "details": [
+    "GoogleはChromeで、ECDSA P-256を使う認証局の鍵を信頼しなくなると発表。CNSA 1.0準拠の鍵への移行を勧める",
+    "期限は2027年3月15日。11月に発行された新しいTLS証明書の27.5%が、P-256の鍵で直接署名されていたという",
+    "期限後もP-256の認証局を含む証明書を使うサイトでは、Chromeが全画面の警告を出す"
+   ],
+   "lines": [
+    {
+     "say": "グーグルは、クロームで、ピー二五六という方式の鍵を使う認証局を、信頼しなくすると発表しました。",
+     "show": "ChromeがP-256の認証局を信頼しなくなる"
+    },
+    {
+     "say": "期限は二〇二七年三月十五日です。その後も対応していないサイトでは、画面いっぱいに警告が出ます。",
+     "show": "2027年3月15日以降は全画面で警告"
+    },
+    {
+     "say": "十一月に出た新しい証明書の、二十七点五パーセントが、この鍵で署名されていたそうで、大きな作業になりそうです。",
+     "show": "11月の新規証明書の27.5%が該当"
+    }
+   ],
+   "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+   "link": {
+    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+    "title": "Chrome will stop trusting popular HTTPS certificates in March",
+    "site": "Ars Technica",
+    "description": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  },
+  {
+   "label": "中国が宇宙で迎撃試験",
+   "points": [
+    "衛星から兵器を発射",
+    "飛行中のミサイルを迎撃",
+    "成否は明かされず"
+   ],
+   "details": [
+    "ロイターによると、中国の衛星「実験33号」が10月、低軌道から兵器を発射し、地上から撃たれたミサイルの迎撃を試みた",
+    "米太平洋軍のパパロ司令官が、宇宙からの兵器の使用は初めてだとして、試験を公に認めた",
+    "米当局は迎撃が成功したかは明かしていない。中国外務省は宇宙の兵器化に反対していると述べた"
+   ],
+   "lines": [
+    {
+     "say": "続いては宇宙の話題です。中国の衛星が、十月に宇宙からミサイルの迎撃を試みたと、アメリカ軍の幹部が認めました。",
+     "show": "中国の衛星が宇宙からミサイル迎撃を試験"
+    },
+    {
+     "say": "宇宙からの迎撃の試験が公に知られたのは、これが初めてだそうです。",
+     "show": "公に知られた初の宇宙配備迎撃の試験"
+    },
+    {
+     "say": "成功したかどうかは明かされていません。中国は、宇宙の兵器化に反対していると述べています。",
+     "show": "成否は不明、中国は兵器化に反対と表明"
+    }
+   ],
+   "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+   "link": {
+    "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "title": "US official: China tested a new kind of space weapon nobody else has",
+    "site": "Ars Technica",
+    "description": "China appears to have done something the United States has not done.\"",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  },
+  {
+   "label": "PC起動の時間も賃金",
+   "points": [
+    "メイヨークリニックが和解",
+    "約1.5億円を補償",
+    "起動用に有給5分"
+   ],
+   "details": [
+    "勤務開始前にPCを起動しソフトにログインさせていた時間が無給だったとして、職員が訴えていた",
+    "対象の1021人に、1シフトあたり約5分半分の賃金を支払う。総額は90万6000ドル（約1億4600万円）",
+    "今後は毎日の始業時に、コンピューターを起動するための有給時間が5分間与えられる"
+   ],
+   "lines": [
+    {
+     "say": "次は、パソコンの起動にかかる時間のお話です。",
+     "show": "PCの起動時間をめぐる和解"
+    },
+    {
+     "say": "アメリカの病院、メイヨークリニックが、始業前のパソコン起動やログインの時間が無給だったとして、職員に約一億四千六百万円を払うことになりました。",
+     "show": "メイヨークリニックが約1億4600万円を補償"
+    },
+    {
+     "say": "これからは、始業時に起動のための有給の時間が五分もらえるそうです。",
+     "show": "始業時に有給5分の起動時間"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261206-mayo-clinic-pay-unpaid/",
+   "link": {
+    "url": "https://gigazine.net/news/20261206-mayo-clinic-pay-unpaid/",
+    "title": "病院がPCの起動やログインに費やされた職員の未払賃金約1.5億円を補償",
+    "site": "GIGAZINE",
+    "description": "業務時間外に行われたPCの起動処理について賃金が未払いだったとして、アメリカの総合病院メイヨークリニックが90万6000ドル(約1億4600万円)を補償することを約束しました。",
+    "image": "https://i.gzn.jp/img/2026/12/06/mayo-clinic-pay-unpaid/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、クロームの証明書の変更、中国の宇宙での迎撃試験、そしてパソコン起動の時間の賃金をお伝えしました。",
+   "show": "Chromeの証明書、宇宙の迎撃、PC起動の賃金"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0
+}

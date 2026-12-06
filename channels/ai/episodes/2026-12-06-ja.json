@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-06",
+ "lang": "ja",
+ "title": "アンソロピックとオープンAI、暗号の弱点で共同声明",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月六日日曜日、おはようございます。",
+   "show": "あさAIラジオです。12月6日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "暗号の弱点で共同声明",
+   "points": [
+    "未公開モデルで弱点を発見",
+    "差し迫った脅威ではない",
+    "耐量子暗号へ前倒し移行"
+   ],
+   "details": [
+    "両社の研究者が未公開のAIモデルのテスト中に、それぞれ独立して暗号の数学的な仕組みにある弱点を見つけた",
+    "NIST策定の耐量子暗号は別の原理のため影響を受けず、一般の人に差し迫った脅威ではないと説明",
+    "自社システムの耐量子暗号への移行完了を2027年前半に前倒し。手法や発見時期は公開しない方針"
+   ],
+   "lines": [
+    {
+     "say": "アンソロピックとオープンエーアイが、十二月五日に共同声明を出しました。",
+     "show": "AnthropicとOpenAIが12月5日に共同声明"
+    },
+    {
+     "say": "未公開のエーアイモデルを試す中で、ネットを守る暗号の仕組みに弱点を見つけたそうです。",
+     "show": "未公開モデルで暗号の弱点を発見"
+    },
+    {
+     "say": "ただ、一般の人への差し迫った脅威ではないとして、自社の耐量子暗号への移行を、二〇二七年前半に前倒しするとのことです。",
+     "show": "耐量子暗号への移行を2027年前半に前倒し"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+   "link": {
+    "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+    "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+    "site": "GIGAZINE",
+    "description": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。",
+    "image": "https://i.gzn.jp/img/2026/12/06/anthropic-openai-statement-on-cryptography/00_m.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "イーベイがAIおもちゃ禁止",
+   "points": [
+    "子ども向けAIおもちゃ",
+    "全世界で出品を禁止",
+    "会話しないAIは対象外"
+   ],
+   "details": [
+    "対話相手となるAIチャットボットに接続する、子ども向けに設計・宣伝された玩具が対象",
+    "eBayは全世界で販売を禁止し、出品の取り下げを販売業者に通知し始めている模様",
+    "従来型のインタラクティブな玩具や、会話を伴わないAI機能の製品は引き続き販売を認める"
+   ],
+   "lines": [
+    {
+     "say": "続いては、イーベイが、エーアイのチャットボットとつながる子ども向けのおもちゃの販売を、全世界で禁止したニュースです。",
+     "show": "eBayが子ども向けAIおもちゃを禁止"
+    },
+    {
+     "say": "子ども向けのエーアイおもちゃが、危ないことを教えたという報告書を受けた動きです。",
+     "show": "危険な内容を教えたとの報告が背景"
+    },
+    {
+     "say": "会話をしないエーアイ機能のおもちゃは、これまでどおり売れるそうです。",
+     "show": "会話しないAI製品は引き続き販売可"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+   "link": {
+    "url": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+    "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+    "site": "GIGAZINE",
+    "description": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。",
+    "image": "https://i.gzn.jp/img/2026/12/06/ebay-removes-ai-chatbot-toys/00_m.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "衝突を数秒で予測",
+   "points": [
+    "ミストラルの新モデル",
+    "車の衝突を数秒で計算",
+    "来年1月に公開予定"
+   ],
+   "details": [
+    "フランスのMistralが、車両衝突シミュレーション用の基盤モデル「Crashtral」を発表した",
+    "従来は1回24時間かかることもあったシミュレーションを、ミリメートル単位で数秒で完了できる",
+    "2027年1月にオープンウェイトモデルとして公開する予定。技術レポートも公開済み"
+   ],
+   "lines": [
+    {
+     "say": "次は、フランスのミストラルが、車の衝突をシミュレーションするエーアイ、クラッシュトラルを発表したニュースです。",
+     "show": "Mistralが衝突シミュレーションAIを発表"
+    },
+    {
+     "say": "これまで一回に二十四時間かかることもあった計算を、数秒で終えられるそうです。",
+     "show": "24時間かかる計算を数秒で"
+    },
+    {
+     "say": "二〇二七年一月に、オープンウェイトで公開する予定です。車づくりが速くなりそうですね。",
+     "show": "2027年1月にオープンウェイト公開予定"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+   "link": {
+    "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+    "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+    "site": "GIGAZINE",
+    "description": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。",
+    "image": "https://i.gzn.jp/img/2026/12/05/crashtral-mistral-crash-dynamics/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、暗号の弱点をめぐる共同声明、イーベイのおもちゃ禁止、そして衝突を予測するエーアイをお伝えしました。",
+   "show": "暗号の共同声明、eBay、Crashtral"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
