@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-07",
+ "lang": "ja",
+ "title": "アンソロピック、歴代モデルの学習指標を公開",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月七日月曜日、おはようございます。",
+   "show": "あさAIラジオです。12月7日月曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "歴代モデルの指標を公開",
+   "points": [
+    "未公開モデルも含めて公開",
+    "指標の欠点を3つ指摘",
+    "総合的な評価が必要と主張"
+   ],
+   "details": [
+    "12月4日、クロード1から未公開モデルまでのパープレキシティの推移を公開。9月と11月に社内リリースのモデルはフェイブル5.2より低い値",
+    "事前学習済みモデルだけが対象、意図的に高く保ちやすい、共通指標にすると強化学習に偏り安全対策がおろそかになる懸念",
+    "ECIなど強化学習後のモデルも含めた評価や、監視を回避できるかを測る指標も必要と主張。オープンAIのアルトマン氏は感謝を表明"
+   ],
+   "lines": [
+    {
+     "say": "アンソロピックが、クロード1から未公開のモデルまで、パープレキシティという指標の推移を公開しました。",
+     "show": "Anthropicが歴代モデルの指標を公開"
+    },
+    {
+     "say": "これは、オープンエーアイが他社にも公開を求めていた、エーアイの開発速度を測る指標です。",
+     "show": "OpenAIが公開を求めていた指標"
+    },
+    {
+     "say": "ただアンソロピックは、この指標だけでは不十分だとして、三つの欠点も指摘しています。",
+     "show": "指標の欠点も3つ指摘"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261207-anthropic-perplexity-pretraining-loss/",
+   "link": {
+    "url": "https://gigazine.net/news/20261207-anthropic-perplexity-pretraining-loss/",
+    "title": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘",
+    "site": "GIGAZINE",
+    "description": "OpenAIは業界全体のAI開発速度を制御するための指標として「パープレキシティ」を提案しており、他社にもパープレキシティの公開を求めています。新たにAnthropicがClaude 1から未公開モデルに至るまでのパープレキシティの推移を2026年12月4日に公開しました。同時に、パープレキシティを指標として用いることの問題点も指摘しています。",
+    "image": "https://i.gzn.jp/img/2026/12/07/anthropic-perplexity-pretraining-loss/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "完全AI曲は分配対象外",
+   "points": [
+    "サブスク収益の分配から除外",
+    "広告収益には触れず",
+    "歌声のなりすまし検出も"
+   ],
+   "details": [
+    "ユーチューブは、完全にAIで作られた音楽を、サブスクリプション収益をアーティストに分配する対象から外すと発表",
+    "発表は広告収益の停止には触れていない。AI生成の音楽をサービスから削除するわけではない",
+    "アーティストが、自分の声をAIでまねたらしい曲を探して削除を求められるツールも導入する"
+   ],
+   "lines": [
+    {
+     "say": "続いては、ユーチューブの発表です。",
+     "show": "続いてはYouTubeの発表"
+    },
+    {
+     "say": "完全にエーアイで作られた音楽を、サブスクの収益をアーティストに分ける対象から外すそうです。",
+     "show": "完全AIの曲はサブスク分配の対象外"
+    },
+    {
+     "say": "自分の歌声をまねた曲を見つけて、削除を求められるツールも導入するとのことです。",
+     "show": "歌声のなりすましを探すツールも"
+    }
+   ],
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "link": {
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts | TechCrunch",
+    "site": "TechCrunch",
+    "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+    "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180"
+   }
+  },
+  {
+   "label": "開発ツール週500万人",
+   "points": [
+    "週の利用者が500万人に",
+    "ジェミニの利用枠をリセット",
+    "クラウドのエージェント強化"
+   ],
+   "details": [
+    "グーグルは、開発ツールのアンチグラビティの週間アクティブユーザーが500万人に達したと発表",
+    "発表にあわせて、全員のジェミニの利用枠をリセットした",
+    "クラウドで動くエージェントで、並列で作業を分けるスウォームや、ターミナル、定期実行などが使えるようになった"
+   ],
+   "lines": [
+    {
+     "say": "次は、グーグルの開発ツール、アンチグラビティの話題です。",
+     "show": "次はGoogleのAntigravity"
+    },
+    {
+     "say": "週に使う人が五百万人に達したと発表し、あわせてみんなのジェミニの利用枠をリセットしました。",
+     "show": "週500万人、Geminiの利用枠をリセット"
+    },
+    {
+     "say": "クラウドで動くエージェントも強化され、決まった時間に作業させることもできるそうです。",
+     "show": "クラウドのエージェントも強化"
+    }
+   ],
+   "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+   "link": {
+    "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+    "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+    "site": "9to5Google",
+    "description": "After sharing the latest Gemini 4 Neon metrics, Google on Saturday touted that Antigravity has reached 5 million weekly active users.",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-winter-theme.jpg?quality=82&strip=all&resize=1200,628",
+    "icon": "https://9to5google.com/wp-content/uploads/sites/4/2017/03/favicon-bg-none-face-white.png?w=180"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、エーアイの進み方の測り方、音楽とエーアイ、開発ツールの話題でした。",
+   "show": "AIの測り方、音楽、開発ツールの話題でした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
