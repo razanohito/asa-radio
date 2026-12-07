@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 68.68,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.931,
+   "show": "あさAIラジオです。12月7日月曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.181,
+   "end": 7.282,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.082,
+   "end": 14.546,
+   "show": "Anthropicが歴代モデルの指標を公開",
+   "part": 1
+  },
+  {
+   "start": 14.796,
+   "end": 20.535,
+   "show": "OpenAIが公開を求めていた指標",
+   "part": 1
+  },
+  {
+   "start": 20.785,
+   "end": 26.267,
+   "show": "指標の欠点も3つ指摘",
+   "part": 1
+  },
+  {
+   "start": 27.067,
+   "end": 29.414,
+   "show": "続いてはYouTubeの発表",
+   "part": 2
+  },
+  {
+   "start": 29.664,
+   "end": 35.413,
+   "show": "完全AIの曲はサブスク分配の対象外",
+   "part": 2
+  },
+  {
+   "start": 35.663,
+   "end": 40.751,
+   "show": "歌声のなりすましを探すツールも",
+   "part": 2
+  },
+  {
+   "start": 41.551,
+   "end": 45.53,
+   "show": "次はGoogleのAntigravity",
+   "part": 3
+  },
+  {
+   "start": 45.78,
+   "end": 51.817,
+   "show": "週500万人、Geminiの利用枠をリセット",
+   "part": 3
+  },
+  {
+   "start": 52.067,
+   "end": 56.985,
+   "show": "クラウドのエージェントも強化",
+   "part": 3
+  },
+  {
+   "start": 57.785,
+   "end": 63.747,
+   "show": "AIの測り方、音楽、開発ツールの話題でした",
+   "part": 4
+  },
+  {
+   "start": 63.997,
+   "end": 67.677,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.082
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.082,
+   "end": 27.067
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.067,
+   "end": 41.551
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 41.551,
+   "end": 57.785
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 57.785,
+   "end": 68.68
+  }
+ ],
+ "made_at": "2026-12-07T14:18:53"
 }
