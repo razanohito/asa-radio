@@ -1,0 +1,101 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-08",
+ "lang": "ja",
+ "title": "スプレッドシートのキャンバス、日本語に対応",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月八日火曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月8日火曜日、おはようございます。"
+  },
+  {
+   "say": "今日は二本のニュースをお届けします。",
+   "show": "今日は2本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "キャンバスが日本語に",
+   "points": [
+    "28の言語を追加",
+    "日本語で指示できる",
+    "データは翻訳されない"
+   ],
+   "details": [
+    "データから対話型のミニアプリを作るSheets canvasが、英語に加えて日本語を含む28の言語に対応。12月2日から最大15日かけて段階的に展開",
+    "指示した言語で、題やラベル、操作部分が作られる。日付や数字、通貨はスプレッドシートの地域設定に従う",
+    "対象はBusiness Standard・Plus、Enterprise Standard・Plusなど。スプレッドシートのGeminiが有効なら既定で使え、スマート機能の有効化が必要"
+   ],
+   "lines": [
+    {
+     "say": "スプレッドシートのデータから、操作できる小さなアプリを作れるシーツキャンバスが、日本語を含む二十八の言語に対応しました。",
+     "show": "Sheets canvasが日本語などに対応"
+    },
+    {
+     "say": "たとえば、日本語で頼んでかんばんボードを作る、といった使い方ができます。表の中のデータは翻訳されず、そのまま使われます。",
+     "show": "日本語の指示でボードも作れる"
+    },
+    {
+     "say": "ビジネススタンダード以上などが対象で、管理者の設定がなくても、ジェミニが使える人には最初から有効になります。",
+     "show": "Business Standard以上などが対象"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+    "title": "Google Workspace Updates: Sheets canvas is now available in 28 additional languages",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidMtRyuEi2VksuydBsDeLLtMIFD0yrru2DdeewHJpqSxPP6B9n28NkdhtjMrxVJMREdvoVhbcW63HeCN5Ay-pjjSoNE0T_9eWPBa2D3BAF-aQ9I8tha2waxTmi1jTBJo0r3tMuXOSPytpqqNo_bPTPUGA1NACmVZWFeolNS5-u1gw05SYVOK5fHFcg1dw/w1200-h630-p-k-no-nu/Sheets%20canvas%20is%20now%20available%20in%2028%20additional%20languages%20-%207367.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "外部の成績も分析に",
+   "points": [
+    "クラスルームの分析機能",
+    "校務システムの成績を取込",
+    "まずは2つの連携先"
+   ],
+   "details": [
+    "Classroomの分析画面に、学校の校務システム（SIS）から課題名、分類、点数を自動で取り込めるようになった",
+    "紙のテストなど、Classroomの外で採点した課題も、Classroomのデータと並べて一か所で見られる",
+    "Infinite CampusとSkyward Qmlativ連携の学校から展開。対象はEducation Plusなど。連携済みなら既定でオン、新規は管理者の接続設定が必要"
+   ],
+   "lines": [
+    {
+     "say": "次は、教育向けのクラスルームの話題です。",
+     "show": "Google Classroomの新機能"
+    },
+    {
+     "say": "学校の校務システムにある課題の成績を、クラスルームの分析画面に自動で取り込めるようになりました。紙のテストの点数なども、一か所で見られます。",
+     "show": "校務システムの成績を取り込み"
+    },
+    {
+     "say": "対象はエデュケーションプラスなどで、まだ連携していない学校は、管理者の接続設定が必要です。",
+     "show": "新規の連携は管理者の設定が必要"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html",
+    "title": "Google Workspace Updates: View Student Information System assignment grades in Google Classroom analytics",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、スプレッドシートのキャンバスの日本語対応と、クラスルームの成績取り込みをお伝えしました。",
+   "show": "キャンバスの日本語対応と成績取り込み"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0
+}
