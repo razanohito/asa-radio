@@ -97,5 +97,95 @@
    "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 83.47,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.947,
+   "show": "あさワークスペース通信です。12月8日火曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.197,
+   "end": 9.586,
+   "show": "今日は2本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.386,
+   "end": 20.359,
+   "show": "Sheets canvasが日本語などに対応",
+   "part": 1
+  },
+  {
+   "start": 20.609,
+   "end": 32.791,
+   "show": "日本語の指示でボードも作れる",
+   "part": 1
+  },
+  {
+   "start": 33.041,
+   "end": 42.353,
+   "show": "Business Standard以上などが対象",
+   "part": 1
+  },
+  {
+   "start": 43.153,
+   "end": 46.747,
+   "show": "Google Classroomの新機能",
+   "part": 2
+  },
+  {
+   "start": 46.997,
+   "end": 59.125,
+   "show": "校務システムの成績を取り込み",
+   "part": 2
+  },
+  {
+   "start": 59.375,
+   "end": 67.813,
+   "show": "新規の連携は管理者の設定が必要",
+   "part": 2
+  },
+  {
+   "start": 68.613,
+   "end": 76.709,
+   "show": "キャンバスの日本語対応と成績取り込み",
+   "part": 3
+  },
+  {
+   "start": 76.959,
+   "end": 82.473,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 3
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.386
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.386,
+   "end": 43.153
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 43.153,
+   "end": 68.613
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 68.613,
+   "end": 83.47
+  }
+ ],
+ "made_at": "2026-12-08T14:20:01"
 }
