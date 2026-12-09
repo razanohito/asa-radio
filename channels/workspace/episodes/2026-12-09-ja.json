@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 93.2,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.192,
+   "show": "あさワークスペース通信です。12月9日水曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.442,
+   "end": 9.895,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.695,
+   "end": 17.053,
+   "show": "Meetの自動メモが25言語に",
+   "part": 1
+  },
+  {
+   "start": 17.303,
+   "end": 25.633,
+   "show": "中国語やタイ語なども追加",
+   "part": 1
+  },
+  {
+   "start": 25.883,
+   "end": 34.609,
+   "show": "12月8日から順次展開",
+   "part": 1
+  },
+  {
+   "start": 35.409,
+   "end": 42.47,
+   "show": "Google PicsがNano Banana 3に",
+   "part": 2
+  },
+  {
+   "start": 42.72,
+   "end": 49.12,
+   "show": "レイヤー編集と背景削除",
+   "part": 2
+  },
+  {
+   "start": 49.37,
+   "end": 56.762,
+   "show": "スライドやドキュメントでも",
+   "part": 2
+  },
+  {
+   "start": 57.562,
+   "end": 64.965,
+   "show": "Meet会議室端末でフルHD",
+   "part": 3
+  },
+  {
+   "start": 65.215,
+   "end": 73.769,
+   "show": "Android版Logitechの4機種",
+   "part": 3
+  },
+  {
+   "start": 74.019,
+   "end": 78.403,
+   "show": "12月10日から展開",
+   "part": 3
+  },
+  {
+   "start": 79.203,
+   "end": 86.435,
+   "show": "Meetの多言語化、画像編集、画質",
+   "part": 4
+  },
+  {
+   "start": 86.685,
+   "end": 92.2,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.695
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.695,
+   "end": 35.409
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.409,
+   "end": 57.562
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 57.562,
+   "end": 79.203
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 79.203,
+   "end": 93.2
+  }
+ ],
+ "made_at": "2026-12-09T14:20:12"
 }
