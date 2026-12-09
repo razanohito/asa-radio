@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-09",
+ "lang": "ja",
+ "title": "Meetの自動メモ、25言語に拡大",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月九日水曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月9日水曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "自動メモが25言語に",
+   "points": [
+    "8言語から25言語へ",
+    "1会議に1つの言語を選ぶ",
+    "管理者の新しい設定なし"
+   ],
+   "details": [
+    "「自動メモ（Take notes for me）」、文字起こし、録画の字幕の話し言葉が8言語から25言語に。ウェブ、モバイル、Meet端末で使える",
+    "追加の言語の会議では標準の長さのメモになる。短いメモのタブや長めのメモは、日本語を含む従来の8言語だけ",
+    "管理者の新しい設定はない。12月8日から段階的に展開（最大15日）。Business Standard・Plus、Enterprise Standard・Plusなどが対象"
+   ],
+   "lines": [
+    {
+     "say": "グーグルミートの自動メモと文字起こしが、対応する言語を八つから二十五に広げます。",
+     "show": "Meetの自動メモが25言語に"
+    },
+    {
+     "say": "アラビア語や中国語、タイ語、ベトナム語などが加わり、会議ごとに話す言語をひとつ選べます。",
+     "show": "中国語やタイ語なども追加"
+    },
+    {
+     "say": "管理者の新しい設定は要らず、いまの設定に沿って、十二月八日から順に使えるようになります。",
+     "show": "12月8日から順次展開"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+    "title": "Google Workspace Updates: “Take notes for me” and meeting transcripts in Google Meet expand to 25 languages",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "ピックスに新画像AI",
+   "points": [
+    "ナノバナナ3に更新",
+    "レイヤーで細かく編集",
+    "背景をワンクリック削除"
+   ],
+   "details": [
+    "Google PicsをNano Banana 3に更新。単体のアプリとドライブで使え、多くの編集機能はスライドとドキュメントでも使える",
+    "物体を独立したレイヤーに分けて動かしたり、ワンクリックで背景を消して透過画像にしたりできる。新機能はいまは英語のみ",
+    "管理者の設定はない。即時リリースは12月8日、計画的リリースは12月15日から。Business Standard・Plus、Enterprise Standard・Plusなどが対象"
+   ],
+   "lines": [
+    {
+     "say": "続いては、グーグルピックスが、新しい画像モデルのナノバナナ3に切りかわるニュースです。",
+     "show": "Google PicsがNano Banana 3に"
+    },
+    {
+     "say": "画像の中の物体をレイヤーに分けて動かしたり、ワンクリックで背景を消したりできます。",
+     "show": "レイヤー編集と背景削除"
+    },
+    {
+     "say": "スライドやドキュメントでも、多くの編集機能が使えるので、資料づくりがはかどりそうですね。",
+     "show": "スライドやドキュメントでも"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+    "title": "Google Workspace Updates: Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9XS4cEMmEYve3q5-D_cmxvx-eaARiVuA2ASAxUGZdIMYSt9FdWxI34og0XlYGNJlDjiJ-i3fGPzAinhPESppm7qKyp5h_ejn-5VYvAGQvu4bGwofQIn_dVUn4p4zYu61YKw9-y8uas7iZGnV5huIa3LQIQ1jkwfgPWXgWPNCVKWw2XnVv3XL4mJwnvNU/w1200-h630-p-k-no-nu/Google%20Pics%20upgrades%20to%20Nano%20Banana%203%20with%20layer%20editing,%20one-click%20image%20tools,%20and%20visual%20inspiration%20-%207122.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "会議室端末がフルＨＤ",
+   "points": [
+    "アンドロイド端末に拡大",
+    "ロジクールの4機種",
+    "必要なときだけ高画質"
+   ],
+   "details": [
+    "これまでChromeOSの会議室端末で使えたフルHD（1080p）の映像送信を、AndroidベースのLogitech端末に広げる",
+    "対象はRally Board 65、Rally Bar 2、Rally Bar Mini、Rally Bar Huddle。大画面での表示、固定表示、録画のときに使う",
+    "管理者・利用者の設定はない。12月10日から長めの期間で展開。Meet端末を持つすべてのWorkspaceのお客様が対象"
+   ],
+   "lines": [
+    {
+     "say": "次は、ミートの会議室端末で、フルエイチディーの映像を送れる機種が増えるニュースです。",
+     "show": "Meet会議室端末でフルHD"
+    },
+    {
+     "say": "アンドロイドで動くロジクールの四機種が対象で、大きな画面での表示や、録画のときに高画質になります。",
+     "show": "Android版Logitechの4機種"
+    },
+    {
+     "say": "設定は不要で、十二月十日から順に広がります。",
+     "show": "12月10日から展開"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html",
+    "title": "Google Workspace Updates: Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ミートの多言語対応と、画像編集、会議室の画質の話題でした。",
+   "show": "Meetの多言語化、画像編集、画質"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0
+}
