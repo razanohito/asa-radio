@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-10",
+ "lang": "ja",
+ "title": "グーグル、Geminiエージェントを世界展開",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月十日木曜日、おはようございます。",
+   "show": "あさAIラジオです。12月10日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ジェミニエージェント",
+   "points": [
+    "日本を含む世界に拡大",
+    "ＡＩ社員「minis」",
+    "クロードも選べる"
+   ],
+   "details": [
+    "米グーグルが12月9日（現地時間）に発表。10月から一部企業に先行提供していた業務向けＡＩエージェントを、企業の規模を問わず提供する",
+    "minisは、新入社員の受け入れ準備や毎週の営業報告書づくりなど、特定の業務を続けて担当するＡＩエージェント。プレビューで提供を始めた",
+    "管理者が有効にすれば、アンソロピックのClaude Opus 5.5とSonnet 5.5も使える。オープンエーアイのモデルも近くプレビューで追加予定"
+   ],
+   "lines": [
+    {
+     "say": "グーグルが、業務向けのエーアイエージェント、ジェミニエージェントを、日本を含む世界に広げると発表しました。",
+     "show": "「Geminiエージェント」世界展開"
+    },
+    {
+     "say": "細かな手順ではなく目標を伝えるだけで、調査や資料づくりなど、複数のアプリをまたぐ作業を進めてくれます。",
+     "show": "目標を伝えれば作業を進める"
+    },
+    {
+     "say": "特定の仕事を続けて担当する、ミニズというエーアイ社員も登場しました。職場の風景が変わりそうですね。",
+     "show": "AI社員「minis」も登場"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+    "site": "ITmedia NEWS",
+    "description": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003888/10014218/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "暴力の話に早めの介入",
+   "points": [
+    "会話を終了し警告",
+    "アカウントの一時停止",
+    "ムーンショットと協力"
+   ],
+   "details": [
+    "オープンエーアイは、暴力への執着が続くと見られる会話で、チャット内の警告や会話の終了、アカウントの一時停止を行う新しい安全策を説明した",
+    "テストでは、この保護を有効にしたアカウントで、他人に危害を加えるおそれを示すメッセージが43パーセント減ったとしている",
+    "ネットの安全問題に取り組む団体ムーンショットと共同で開発。10代には、親や先生など信頼できる大人への相談をすすめる"
+   ],
+   "lines": [
+    {
+     "say": "続いては、オープンエーアイが、チャットジーピーティーで暴力への関心が続く会話に、早めに介入する仕組みを発表したニュースです。",
+     "show": "ChatGPTに暴力への介入策"
+    },
+    {
+     "say": "会話を終わらせて理由を表示したり、アカウントの利用を一時止めたりします。",
+     "show": "会話終了やアカウント停止"
+    },
+    {
+     "say": "テストでは、危害のおそれを示すメッセージが、43パーセント減ったそうです。",
+     "show": "危険なメッセージが43％減"
+    }
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "link": {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "site": "The Verge",
+    "description": "The new warnings arrive four years after ChatGPT was released.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "創薬ＡＩに高い評価",
+   "points": [
+    "評価額15億ドル",
+    "調達総額は2.5億ドル超",
+    "製薬の事務を支援"
+   ],
+   "details": [
+    "29歳のビグネシュ・ラジェンドラン氏が率いる創業2年弱のバルカイが、シリーズＢの資金調達を発表。評価額は15億ドル",
+    "今回の調達額は明かしていないが、累計で2億5000万ドル以上を集めた。今回はインデックス・ベンチャーズが主導した",
+    "社内に散らばったデータを集め、治験の設計や証拠の文書化、規制当局への申請書づくりなどを手伝う"
+   ],
+   "lines": [
+    {
+     "say": "次は、創薬のエーアイを手がけるスタートアップ、バルカイが、評価額15億ドルで資金を集めたニュースです。",
+     "show": "創薬AIのValkai、評価額15億ドル"
+    },
+    {
+     "say": "治験の設計や、規制当局への申請書づくりなど、製薬会社の手間のかかる作業を手伝います。",
+     "show": "治験設計や申請書づくりを支援"
+    },
+    {
+     "say": "出資したインデックスは、薬を世に出すまでの時間を数か月早められると見ているそうです。",
+     "show": "出資元「数か月早められる」"
+    }
+   ],
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "link": {
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z | TechCrunch",
+    "site": "TechCrunch",
+    "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
+    "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、エーアイが仕事の相棒になる流れと、安全への取り組みが目立ちました。",
+   "show": "AIが仕事の相棒に、安全策も前進"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
