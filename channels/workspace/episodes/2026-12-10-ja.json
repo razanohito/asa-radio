@@ -169,5 +169,143 @@
    "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 114.4,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.032,
+   "show": "あさワークスペース通信です。12月10日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.282,
+   "end": 9.789,
+   "show": "今日は4本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.589,
+   "end": 17.949,
+   "show": "WorkspaceにGeminiエージェント",
+   "part": 1
+  },
+  {
+   "start": 18.199,
+   "end": 26.369,
+   "show": "目標を伝えると作業を進める",
+   "part": 1
+  },
+  {
+   "start": 26.619,
+   "end": 35.238,
+   "show": "AIの同僚「minis」も作れる",
+   "part": 1
+  },
+  {
+   "start": 36.038,
+   "end": 44.305,
+   "show": "Gemini Notebookの利用状況を確認",
+   "part": 2
+  },
+  {
+   "start": 44.555,
+   "end": 49.696,
+   "show": "組織単位とユーザー単位で表示",
+   "part": 2
+  },
+  {
+   "start": 49.946,
+   "end": 55.855,
+   "show": "研修が必要な人の把握にも",
+   "part": 2
+  },
+  {
+   "start": 56.655,
+   "end": 63.599,
+   "show": "他社カレンダーとの連携が改善",
+   "part": 3
+  },
+  {
+   "start": 63.849,
+   "end": 69.204,
+   "show": "ゲスト追加を主催者に自動通知",
+   "part": 3
+  },
+  {
+   "start": 69.454,
+   "end": 76.281,
+   "show": "変更連絡の取り漏れを防ぐ",
+   "part": 3
+  },
+  {
+   "start": 77.081,
+   "end": 85.347,
+   "show": "タイムゾーンにET・PTなどの略称",
+   "part": 4
+  },
+  {
+   "start": 85.597,
+   "end": 91.368,
+   "show": "「Find a time」の現地時刻にも",
+   "part": 4
+  },
+  {
+   "start": 91.618,
+   "end": 99.693,
+   "show": "Scheduled Releaseは今日から",
+   "part": 4
+  },
+  {
+   "start": 100.493,
+   "end": 107.639,
+   "show": "Geminiエージェントとカレンダー改善",
+   "part": 5
+  },
+  {
+   "start": 107.889,
+   "end": 113.404,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.589
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.589,
+   "end": 36.038
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.038,
+   "end": 56.655
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.655,
+   "end": 77.081
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 77.081,
+   "end": 100.493
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 100.493,
+   "end": 114.4
+  }
+ ],
+ "made_at": "2026-12-10T14:24:08"
 }
