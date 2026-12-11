@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "lang": "ja",
+ "title": "グーグル、文字起こしAI「Transcribe 1」発表",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月十一日金曜日、おはようございます。",
+   "show": "あさAIラジオです。12月11日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "文字起こしAIを発表",
+   "points": [
+    "録音用とリアルタイム用",
+    "日本語にも対応",
+    "料金を引き下げ"
+   ],
+   "details": [
+    "グーグルが12月10日、録音済み音声向けのGemini Transcribe 1と、リアルタイム向けのGemini Transcribe Live 1を発表した",
+    "Transcribe 1は日本語を含む93言語、最長8時間の音声に対応。Live 1は88言語に対応し、雑音や電話音声に強いという",
+    "API料金は従来より約38％と約29％安い。Geminiアプリやユーチューブの自動字幕にも同日から導入する"
+   ],
+   "lines": [
+    {
+     "say": "グーグルが、音声の文字起こしに特化した、新しいエーアイモデルを二つ発表しました。",
+     "show": "グーグルが文字起こしAIを2つ発表"
+    },
+    {
+     "say": "録音した音声用は、日本語を含む九十三の言語に対応していて、最長八時間の音声をまとめて処理できます。",
+     "show": "93言語、最長8時間に対応"
+    },
+    {
+     "say": "ユーチューブの自動字幕にも使われるそうです。字幕がもっと正確になるとうれしいですね。",
+     "show": "YouTubeの自動字幕にも導入"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+    "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+    "site": "ITmedia NEWS",
+    "description": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003953/10014461/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "ミューズがアドビと連携",
+   "points": [
+    "中小企業向け機能",
+    "フォトショップを呼び出し",
+    "まずは米国で提供"
+   ],
+   "details": [
+    "メタは12月10日、エーアイエージェントMuseの中小企業向け機能に、アドビなど7社のサービスとの連携機能を加えると発表した",
+    "Adobe Express、Photoshop、Lightroom、Acrobatの機能を呼び出せる。商品写真の色味をまとめて整えることなどができる",
+    "Adobe for Museはまず米国で始め、ほかの地域にも順次広げる。投稿や送信はユーザーの承認なしには行わないとしている"
+   ],
+   "lines": [
+    {
+     "say": "続いては、メタのエーアイエージェント、ミューズの話題です。",
+     "show": "メタのAIエージェント「Muse」"
+    },
+    {
+     "say": "中小企業向けの機能で、アドビのフォトショップやアクロバットの機能を呼び出せるようになります。",
+     "show": "PhotoshopやAcrobatと連携"
+    },
+    {
+     "say": "まずはアメリカで始まり、ほかの地域にも順に広げるそうです。",
+     "show": "まずは米国で提供"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+    "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+    "site": "ITmedia NEWS",
+    "description": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003946/10014442/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "浮いた時間は別の仕事",
+   "points": [
+    "デンマーク約2万5000人",
+    "84.7％が別の業務に",
+    "収入の変化はほぼなし"
+   ],
+   "details": [
+    "シカゴ大学とコペンハーゲン大学の研究者らが、エーアイチャットボットの影響を受けやすい11職種、約2万5000人を調べた",
+    "時間を節約できた利用者の84.7％は別の業務に充てると回答。休憩は7.2％、余暇は5.8％にとどまった",
+    "利用者と非利用者を比べても、収入や労働時間の変化はほぼゼロ。唯一の変化は職種を変える傾向だった"
+   ],
+   "lines": [
+    {
+     "say": "最後は、エーアイで浮いた時間の使い道を調べた研究です。",
+     "show": "AIで浮いた時間の使い道"
+    },
+    {
+     "say": "デンマークの約二万五千人を調べたところ、時間を節約できた人の八十四点七パーセントが、別の仕事に回すと答えました。",
+     "show": "84.7％が別の仕事に"
+    },
+    {
+     "say": "休憩に回す人は七点二パーセントでした。ちょっと考えさせられますね。",
+     "show": "休憩に回すのは7.2％"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+    "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
+    "site": "ITmedia NEWS",
+    "description": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003900/10014264/2048",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、グーグルの文字起こしエーアイを中心にお届けしました。",
+   "show": "今日はグーグルの文字起こしAIを中心に"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0
+}

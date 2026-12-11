@@ -1,0 +1,65 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "lang": "ja",
+ "title": "闇トゥームウォーデン、期間限定で登場",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月十一日金曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月11日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は一本のニュースをお届けします。",
+   "show": "今日は1本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "闇トゥームウォーデン",
+   "points": [
+    "ホール・オブ・ヒーローズ",
+    "星4の闇トゥームウォーデン",
+    "12月11日から13日"
+   ],
+   "details": [
+    "海外のファンサイト、スポックランドのイベント一覧に、12月のホール・オブ・ヒーローズが掲載された",
+    "今回は、闇属性の星4モンスター、トゥームウォーデンが待っているという",
+    "掲載されている期間は、12月11日12時から13日23時59分まで"
+   ],
+   "lines": [
+    {
+     "say": "海外のファンサイトのイベント一覧によると、十二月のホール・オブ・ヒーローズが始まります。",
+     "show": "12月のホール・オブ・ヒーローズ"
+    },
+    {
+     "say": "今回は、闇属性の星4モンスター、トゥームウォーデンが登場するそうです。",
+     "show": "闇の★4トゥームウォーデン"
+    },
+    {
+     "say": "期間は十二月十一日から十三日までと短めなので、週末に忘れずに挑戦してくださいね。",
+     "show": "期間は12月11日〜13日"
+    }
+   ],
+   "url": "https://summonerswar.spokland.com/game/event",
+   "link": {
+    "url": "https://summonerswar.spokland.com/game/event",
+    "title": "December Hall of Heroes - [4 Stars Dark Tomb Warden] Incoming",
+    "site": "Spokland",
+    "description": "December Hall of Heroes - [4 Stars Dark Tomb Warden] Incoming\nEvent period: 2026-12-11 12:00 ~ 2026-12-13 23:59\nIt's time for the Hall of Heroes! This time, the 4★ [Tomb Warden] with Dark Attribute wi",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、週末のホール・オブ・ヒーローズのお知らせでした。",
+   "show": "今日は週末のイベントのお知らせ"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0
+}

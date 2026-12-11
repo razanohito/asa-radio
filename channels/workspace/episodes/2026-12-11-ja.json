@@ -1,0 +1,173 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "lang": "ja",
+ "title": "共有ドライブ、上限が100万アイテムに",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月十一日金曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月11日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は四本のニュースをお届けします。",
+   "show": "今日は4本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "共有ドライブが倍に",
+   "points": [
+    "上限が100万アイテムに",
+    "ゴミ箱の分も含む",
+    "管理者の設定は不要"
+   ],
+   "details": [
+    "ドライブの共有ドライブに入れられるアイテム数の上限が、50万から100万に倍増した",
+    "上限にはファイル、フォルダ、ショートカット、ゴミ箱の中のアイテムも含まれる。件数は管理コンソールで確認できる",
+    "管理者・ユーザーの設定は不要。12月9日から全面展開。Business Starter以上、Enterprise、Educationなどが対象"
+   ],
+   "lines": [
+    {
+     "say": "ドライブの共有ドライブに入れられるアイテムの上限が、五十万から百万に倍増しました。",
+     "show": "共有ドライブの上限が100万に"
+    },
+    {
+     "say": "上限には、ゴミ箱の中のアイテムも含まれるので、管理者の方は覚えておくと安心です。",
+     "show": "ゴミ箱の中身も上限に含む"
+    },
+    {
+     "say": "設定は不要で、十二月九日から展開が始まっています。",
+     "show": "設定不要、12月9日から展開"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html",
+    "title": "Google Workspace Updates: Shared drives in Google Drive now support up to 1 million items",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "HTMLをプレビュー",
+   "points": [
+    "ドライブで表示できる",
+    "動くまま確認できる",
+    "1ファイルにまとめる"
+   ],
+   "details": [
+    "ドライブのウェブ版で、HTMLファイルを表示した状態でプレビューできるようになった。共有やコメントもできる",
+    "安全な隔離された環境で表示される。スタイルや画像などは1つのHTMLファイルに含める必要がある",
+    "管理者・ユーザーの設定は不要。12月8日から最大15日かけて段階的に展開。すべてのWorkspaceと個人アカウントが対象"
+   ],
+   "lines": [
+    {
+     "say": "次は、ドライブで、エイチティーエムエルのファイルを、そのままプレビューできるようになった話題です。",
+     "show": "ドライブでHTMLをプレビュー"
+    },
+    {
+     "say": "これまではコードが表示されるだけでしたが、ダッシュボードなどを、動く形で確認して、コメントもできます。",
+     "show": "動く形で確認・コメント可能"
+    },
+    {
+     "say": "画像などは、ひとつのファイルにまとめておく必要があるので、注意してくださいね。",
+     "show": "素材は1ファイルにまとめる"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+    "title": "Google Workspace Updates: Preview HTML files natively in Google Drive",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRAunNeqV6Fi3NDzZrMItOXzlsHY9CruaAGDKsz_8vew3vwXjPY09SJ6gWRhUbFwvpHAh6NnmlkfHuKdCCGCI4sMRpoWMuJka0uyNDkRJgkEsJei_OirBFsOY5kJfxsO0OH5Uh-Lj6b3qMGw7EW-9wS6aNAAQDVJfsyNDTSZtP924W8GxM_4TWDjz7ZpY/w1200-h630-p-k-no-nu/Preview%20HTML%20files%20natively%20in%20Google%20Drive%20-%207273.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "HTMLをサイトで編集",
+   "points": [
+    "ワンクリックで下書きに",
+    "そのまま公開できる",
+    "元のファイルは変わらない"
+   ],
+   "details": [
+    "ドライブのHTMLファイルを、Googleサイトで開けるようになった。新しい非公開の下書きとして追加される",
+    "ドライブで「Googleサイトで編集」を選ぶか、右クリックの「アプリで開く」から開く。元のファイルは変更されない",
+    "サイトの作成・編集が許可された人だけが使える。12月10日から最大15日かけて段階的に展開"
+   ],
+   "lines": [
+    {
+     "say": "続いても、エイチティーエムエルの話題です。ドライブのファイルを、グーグルサイトで開けるようになりました。",
+     "show": "HTMLをGoogleサイトで開ける"
+    },
+    {
+     "say": "ワンクリックで新しいサイトの下書きになり、内容を足して、そのまま公開できます。",
+     "show": "下書きにして、そのまま公開"
+    },
+    {
+     "say": "サイトの作成が許可されている人だけが使えるので、管理者の方は設定を確認してみてください。",
+     "show": "サイト作成の権限が必要"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+    "title": "Google Workspace Updates: Edit HTML files from Google Drive in Google Sites",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivNdR-uYoqFlg5PDvY7dc-h9miP9LIFawcp9EBtNTRCRSq84Nq04voYeyGAIi3yj_N0gluXMTSsGcyaO5fz6fMKZIDH9An70Fu_E6xUF3VDWmd3G5li9feVnJGe4bygo1OOwSwrVEpQC0LiYtkavNlBNvf6Prm2bW9gr15LKMJfmuJrlezKeAnx3tFKjU/w1200-h630-p-k-no-nu/Edit%20HTML%20files%20from%20Google%20Drive%20in%20Google%20Sites%20-%207368.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "ジェミニにプラグイン",
+   "points": [
+    "アプリとスキルのセット",
+    "最初は3種類",
+    "18歳以上が対象"
+   ],
+   "details": [
+    "Geminiアプリに、連携アプリとスキルをまとめたプラグインが登場した。会話の中で＠で呼び出せる",
+    "最初は、仕事の効率化、旅行の計画と予約、小規模事業向けの3つ。朝の予定のまとめや受信トレイの整理などができる",
+    "ユーザーが自分で有効にする。管理者の設定はなし。すべてのWorkspaceと個人アカウントの18歳以上が対象で、提供中"
+   ],
+   "lines": [
+    {
+     "say": "最後は、ジェミニアプリに、プラグインが登場した話題です。",
+     "show": "Geminiアプリにプラグイン"
+    },
+    {
+     "say": "朝の予定のまとめや、受信トレイの整理などをまとめた、仕事向けのプラグインなど、三種類が使えます。",
+     "show": "仕事向けなど3種類"
+    },
+    {
+     "say": "十八歳以上が対象で、自分で有効にして使います。",
+     "show": "18歳以上、自分で有効に"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+    "title": "Google Workspace Updates: Get more out of the Gemini app with new plugins",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZwIEwxs3pDQWpSOg70sc6x3oj9EZckG15Sh9V2bvvM082FlUgColR1Y6b0Hqzw6wLhUHkDlYsJbnKXLw40d5AyhiEavOyDngvGID-4WmXY-2c9facDC-itm0occ2JxMZz6SAxVq8qyEDle35NChD_-4gc9ScnnspK07dOVXo09t3SfdHXiPK6tOxznds/w1200-h630-p-k-no-nu/Get%20more%20out%20of%20the%20Gemini%20app%20with%20new%20plugins.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ドライブの大きな変更と、エイチティーエムエルの便利な新機能をお届けしました。",
+   "show": "今日はドライブの変更とHTMLの新機能"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0
+}
