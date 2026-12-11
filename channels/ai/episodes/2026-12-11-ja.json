@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 68.45,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.251,
+   "show": "あさAIラジオです。12月11日金曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.501,
+   "end": 7.602,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.402,
+   "end": 13.821,
+   "show": "グーグルが文字起こしAIを2つ発表",
+   "part": 1
+  },
+  {
+   "start": 14.071,
+   "end": 21.612,
+   "show": "93言語、最長8時間に対応",
+   "part": 1
+  },
+  {
+   "start": 21.862,
+   "end": 27.003,
+   "show": "YouTubeの自動字幕にも導入",
+   "part": 1
+  },
+  {
+   "start": 27.803,
+   "end": 31.505,
+   "show": "メタのAIエージェント「Muse」",
+   "part": 2
+  },
+  {
+   "start": 31.755,
+   "end": 37.12,
+   "show": "PhotoshopやAcrobatと連携",
+   "part": 2
+  },
+  {
+   "start": 37.37,
+   "end": 41.178,
+   "show": "まずは米国で提供",
+   "part": 2
+  },
+  {
+   "start": 41.978,
+   "end": 45.861,
+   "show": "AIで浮いた時間の使い道",
+   "part": 3
+  },
+  {
+   "start": 46.111,
+   "end": 54.303,
+   "show": "84.7％が別の仕事に",
+   "part": 3
+  },
+  {
+   "start": 54.553,
+   "end": 59.001,
+   "show": "休憩に回すのは7.2％",
+   "part": 3
+  },
+  {
+   "start": 59.801,
+   "end": 63.523,
+   "show": "今日はグーグルの文字起こしAIを中心に",
+   "part": 4
+  },
+  {
+   "start": 63.773,
+   "end": 67.453,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.402
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.402,
+   "end": 27.803
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.803,
+   "end": 41.978
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 41.978,
+   "end": 59.801
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 59.801,
+   "end": 68.45
+  }
+ ],
+ "made_at": "2026-12-11T14:19:21"
 }
