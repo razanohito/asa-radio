@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-02",
+ "lang": "ja",
+ "title": "インドのKindleストアが終了へ",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月二日水曜日、おはようございます。",
+   "show": "あさテックラジオです。12月2日水曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "インドKindleストア終了",
+   "points": [
+    "2027年2月26日で終了",
+    "読み放題も提供終了",
+    "購入済みは読める"
+   ],
+   "details": [
+    "インド向けAmazon.inでのKindle電子書籍の販売を2027年2月26日で終了。以降は米Amazon.comで購入する",
+    "Kindle UnlimitedとPrime Readingは1月27日まで利用でき、2月26日以降は借りた本も含め読めなくなる",
+    "購入済みの電子書籍はそのまま読める。米Amazon.comでは読み放題サービスは使えない"
+   ],
+   "lines": [
+    {
+     "say": "アマゾンが、インドでのキンドルストアの提供を終えると発表しました。",
+     "show": "Amazon、インドのKindleストアを終了へ"
+    },
+    {
+     "say": "二千二十七年二月二十六日で販売を終え、その後はアメリカのサイトで買う形になります。",
+     "show": "2027年2月26日で販売終了、米国サイトへ"
+    },
+    {
+     "say": "読み放題サービスも終わりますが、購入済みの本はそのまま読めるということです。",
+     "show": "読み放題も終了、購入済みの本は読める"
+    }
+   ],
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+    "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+    "site": "INTERNET Watch",
+    "description": "AmazonがインドでのKindleストアの提供を終了するという衝撃的な発表を行い、波紋が広がっている。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2161/098/yajiuma-watch_3.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "プリンターQRが不正転送",
+   "points": [
+    "英国のXerox製品で発生",
+    "失効したドメインが原因",
+    "ラベルを交換中"
+   ],
+   "details": [
+    "英国でXerox製の一部プリンターに貼られたサポート用QRコードから、中国のアダルトサイトに転送される事例が起きた",
+    "転送先は、Xeroxが2020年に買収した子会社のドメイン。更新されずに失効し、第三者に取得された",
+    "Xeroxは顧客にQRコードを使わないよう呼びかけ、サービスラベルの交換に乗り出している"
+   ],
+   "lines": [
+    {
+     "say": "続いては、セキュリティの話題です。イギリスで、ゼロックス製プリンターのサポート用キューアールコードが、アダルトサイトにつながる事例が起きました。",
+     "show": "英国でXeroxプリンターのQRが不正転送"
+    },
+    {
+     "say": "原因は、子会社のドメインが更新されずに失効し、第三者に取られたことでした。",
+     "show": "失効した子会社のドメインを第三者が取得"
+    },
+    {
+     "say": "ゼロックスは、コードを使わないよう呼びかけ、ラベルの交換を進めています。",
+     "show": "QRを使わないよう呼びかけ、ラベル交換へ"
+    }
+   ],
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161095.html",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161095.html",
+    "title": "プリンターに貼られているサポート用QRコードからアダルトサイトに転送される事例が英国で発生【やじうまWatch】",
+    "site": "INTERNET Watch",
+    "description": "プリンターに貼られているサポート用のQRコードを読み込むとアダルトサイトに転送される事例が英国で発生し、メーカーが対策に追われている。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2161/095/yajiuma-watch_4.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "欧州発の超大型ロケット",
+   "points": [
+    "Isarが開発を発表",
+    "低軌道に50トン",
+    "2031年末に試験飛行"
+   ],
+   "details": [
+    "ドイツのIsar Aerospaceが「Spectrum Super Heavy」の開発を発表。3カ月前に欧州初の完全商業の軌道打ち上げに成功した",
+    "低軌道へ50トンを運ぶ設計。高さ101メートル、直径7メートルで、1段目は再使用を前提にする",
+    "初の試験飛行は2031年末までを目指す。開発資金の計画は明らかにしていない"
+   ],
+   "lines": [
+    {
+     "say": "最後は宇宙です。ドイツのイサール エアロスペースが、超大型ロケットの開発を発表しました。",
+     "show": "独Isar Aerospaceが超大型ロケットを発表"
+    },
+    {
+     "say": "名前はスペクトラム スーパーヘビーで、低い軌道に五十トンを運べる設計です。",
+     "show": "Spectrum Super Heavy、低軌道に50トン"
+    },
+    {
+     "say": "一段目は再使用を前提とし、二千三十一年末までの試験飛行を目指すそうです。",
+     "show": "1段目は再使用、2031年末までに試験飛行"
+    }
+   ],
+   "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+   "link": {
+    "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+    "title": "German company sets its sights on super heavy rocket after historic launch",
+    "site": "Ars Technica",
+    "description": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、サービスの終了、古いドメインの落とし穴、そして欧州の宇宙への挑戦をお伝えしました。",
+   "show": "サービス終了、ドメインの落とし穴、欧州の挑戦"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 76.19,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.048,
+   "show": "あさテックラジオです。12月2日水曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.298,
+   "end": 7.442,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.242,
+   "end": 12.391,
+   "show": "Amazon、インドのKindleストアを終了へ",
+   "part": 1
+  },
+  {
+   "start": 12.641,
+   "end": 18.668,
+   "show": "2027年2月26日で販売終了、米国サイトへ",
+   "part": 1
+  },
+  {
+   "start": 18.918,
+   "end": 23.899,
+   "show": "読み放題も終了、購入済みの本は読める",
+   "part": 1
+  },
+  {
+   "start": 24.699,
+   "end": 34.097,
+   "show": "英国でXeroxプリンターのQRが不正転送",
+   "part": 2
+  },
+  {
+   "start": 34.347,
+   "end": 40.011,
+   "show": "失効した子会社のドメインを第三者が取得",
+   "part": 2
+  },
+  {
+   "start": 40.261,
+   "end": 45.125,
+   "show": "QRを使わないよう呼びかけ、ラベル交換へ",
+   "part": 2
+  },
+  {
+   "start": 45.925,
+   "end": 52.719,
+   "show": "独Isar Aerospaceが超大型ロケットを発表",
+   "part": 3
+  },
+  {
+   "start": 52.969,
+   "end": 58.292,
+   "show": "Spectrum Super Heavy、低軌道に50トン",
+   "part": 3
+  },
+  {
+   "start": 58.542,
+   "end": 64.227,
+   "show": "1段目は再使用、2031年末までに試験飛行",
+   "part": 3
+  },
+  {
+   "start": 65.027,
+   "end": 71.438,
+   "show": "サービス終了、ドメインの落とし穴、欧州の挑戦",
+   "part": 4
+  },
+  {
+   "start": 71.688,
+   "end": 75.187,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.242
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.242,
+   "end": 24.699
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.699,
+   "end": 45.925
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 45.925,
+   "end": 65.027
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 65.027,
+   "end": 76.19
+  }
+ ],
+ "made_at": "2026-12-02T14:19:31"
+}

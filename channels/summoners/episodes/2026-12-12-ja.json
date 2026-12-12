@@ -1,0 +1,131 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-12",
+ "lang": "ja",
+ "title": "新モンスター「スターシップ」2体を予告",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月十二日土曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月12日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は一本のニュースをお届けします。",
+   "show": "今日は1本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "新モンスター2体を予告",
+   "points": [
+    "星5スターシップコマンドー",
+    "星4スターシップオペレーター",
+    "アップデートは近日"
+   ],
+   "details": [
+    "公式ユーチューブが12月11日、新しい星5モンスター、スターシップコマンドーのスキル紹介動画を公開した",
+    "同じ日に、新しい星4モンスター、スターシップオペレーターのスキル紹介動画も公開された",
+    "どちらの動画の説明にも、新モンスターのアップデートが近日予定と書かれている"
+   ],
+   "lines": [
+    {
+     "say": "公式のユーチューブで、新しいモンスター二体のスキル紹介動画が公開されました。",
+     "show": "公式が新モンスター2体を紹介"
+    },
+    {
+     "say": "星5のスターシップコマンドーと、星4のスターシップオペレーターです。",
+     "show": "★5コマンドーと★4オペレーター"
+    },
+    {
+     "say": "新モンスターのアップデートは近日予定とのことなので、正式なお知らせを待ちましょう。",
+     "show": "アップデートは近日予定"
+    }
+   ],
+   "url": "https://www.youtube.com/shorts/layYdxOWIrw",
+   "link": {
+    "url": "https://www.youtube.com/shorts/layYdxOWIrw",
+    "title": "NEW 5★ - Starship Commando Skill Preview",
+    "site": "YouTube",
+    "description": "CHARGE THROUGHSTEEL AND FIREPOWER!NEW MONSTER UPDATE COMING SOON!▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798▶ [Summoners War: S...",
+    "image": "https://i.ytimg.com/vi/layYdxOWIrw/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBk6rzhrigLY_86cHc2VKtdXoBbcQ",
+    "icon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、近く登場する新モンスターの予告をお届けしました。",
+   "show": "今日は新モンスターの予告"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 33.13,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.037,
+   "show": "サマナ朝通信です。12月12日土曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.287,
+   "end": 7.431,
+   "show": "今日は1本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.231,
+   "end": 13.405,
+   "show": "公式が新モンスター2体を紹介",
+   "part": 1
+  },
+  {
+   "start": 13.655,
+   "end": 17.719,
+   "show": "★5コマンドーと★4オペレーター",
+   "part": 1
+  },
+  {
+   "start": 17.969,
+   "end": 23.195,
+   "show": "アップデートは近日予定",
+   "part": 1
+  },
+  {
+   "start": 23.995,
+   "end": 27.835,
+   "show": "今日は新モンスターの予告",
+   "part": 2
+  },
+  {
+   "start": 28.085,
+   "end": 32.128,
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "part": 2
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.231
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.231,
+   "end": 23.995
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 23.995,
+   "end": 33.13
+  }
+ ],
+ "made_at": "2026-12-12T14:20:46"
+}

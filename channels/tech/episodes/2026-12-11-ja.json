@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "lang": "ja",
+ "title": "全銀協に不正アクセス、約12万人分漏えいか",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月十一日金曜日、おはようございます。",
+   "show": "あさテックラジオです。12月11日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "全銀協に不正アクセス",
+   "points": [
+    "約12万4000人分の恐れ",
+    "勤務先なども対象",
+    "ネット受付を休止"
+   ],
+   "details": [
+    "全国銀行協会は12月10日、個人信用情報センターの本人申告・本人開示システムが不正アクセスを受けたと発表した",
+    "9月14日以降のネット申込者約12万4000人の氏名、住所、生年月日、電話番号、勤務先などが漏えいした可能性がある",
+    "12月9日に検知し、ネット受付を休止。関係先を装う不審なメールやSMS、電話に注意するよう呼びかけている"
+   ],
+   "lines": [
+    {
+     "say": "全国銀行協会は、個人の信用情報を本人が確認するためのシステムが、不正アクセスを受けたと発表しました。",
+     "show": "全銀協のシステムに不正アクセス"
+    },
+    {
+     "say": "約十二万四千人分の、氏名や住所、勤務先などが漏えいした可能性があるそうです。",
+     "show": "約12万4000人分が漏えいの恐れ"
+    },
+    {
+     "say": "関係先を装った、不審なメールや電話に気をつけてください。",
+     "show": "不審なメール・電話に注意"
+    }
+   ],
+   "url": "https://internet.watch.impress.co.jp/docs/news/2163944.html",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2163944.html",
+    "title": "全国銀行協会の本人申告・本人開示システムに不正アクセス、約12万4000人の個人情報が漏えいした可能性　約8000人は借入情報なども対象",
+    "site": "INTERNET Watch",
+    "description": "一般社団法人全国銀行協会（全銀協）は12月10日、全国銀行個人信用情報センター（個信センター）の「インターネット本人申告・本人開示システム」が不正アクセスを受け、利用者約12万4000人の個人情報の一部が外部に漏えいした可能性があると発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2163/944/1.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "ウィンドウズの脆弱性",
+   "points": [
+    "深刻度は9.8",
+    "修正直後から攻撃",
+    "3000台超に被害"
+   ],
+   "details": [
+    "マイクロソフトが月例更新で修正した、ASP.NETの脆弱性NemesIISが、多数の攻撃者に悪用されている",
+    "深刻度は10点中9.8。修正の公開から数時間で攻撃が始まり、公開された攻撃コードで第2波が広がった",
+    "セキュリティ企業ハントレスによると、木曜朝の時点で2724の顧客組織の3000台超のサーバーが被害を受けた"
+   ],
+   "lines": [
+    {
+     "say": "続いては、ウィンドウズのウェブサーバー機能に見つかった、深刻な脆弱性の話題です。",
+     "show": "ウィンドウズに深刻な脆弱性"
+    },
+    {
+     "say": "今週の月例更新で修正されましたが、その数時間後から、攻撃が始まったそうです。",
+     "show": "修正の数時間後に攻撃開始"
+    },
+    {
+     "say": "すでに三千台を超えるサーバーが被害を受けたとのことで、早めの更新が大切ですね。",
+     "show": "3000台超のサーバーに被害"
+    }
+   ],
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "link": {
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "site": "Ars Technica",
+    "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  },
+  {
+   "label": "フラッシュ価格が急落",
+   "points": [
+    "1週間で20.46％下落",
+    "需要の弱さが背景",
+    "供給不足は続く見方も"
+   ],
+   "details": [
+    "トレンドフォースによると、512ギガビットのTLC NANDのスポット価格は、1週間で20.46％下がった",
+    "消費者の需要が弱く、2027年の見通しも悲観的なため、売り手が在庫を売り払っているという",
+    "一方でカウンターポイント・リサーチは、供給不足は2027年まで続く見込みとしている"
+   ],
+   "lines": [
+    {
+     "say": "最後は、エスエスディーなどに使われる、フラッシュメモリの価格の話題です。",
+     "show": "フラッシュメモリの価格"
+    },
+    {
+     "say": "調査会社によると、取引の価格が、わずか一週間で二十パーセント以上下がったそうです。",
+     "show": "1週間で20％以上下落"
+    },
+    {
+     "say": "ただ、供給不足は2027年まで続くという見方もあり、今後の値段の動きが気になります。",
+     "show": "供給不足は続くとの見方も"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261211-nand-flash-memory-spot-price-down/",
+   "link": {
+    "url": "https://gigazine.net/news/20261211-nand-flash-memory-spot-price-down/",
+    "title": "NAND型メモリのスポット価格がわずか1週間で20％以上急落、在庫処分が行われるほどで2027年にSSD価格が下がるかも",
+    "site": "GIGAZINE",
+    "description": "調査会社の分析により、NAND型フラッシュメモリのスポット価格が大きく動いて価格の低下が見られていることが分かりました。資金繰りに迫られる売り手が在庫処分を余儀なくされているとも考えられています。",
+    "image": "https://i.gzn.jp/img/2026/12/11/nand-flash-memory-spot-price-down/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、個人情報の漏えいや脆弱性など、セキュリティの話題が目立ちました。",
+   "show": "今日はセキュリティの話題が目立ちました"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 74.29,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.283,
+   "show": "あさテックラジオです。12月11日金曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.533,
+   "end": 7.677,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.477,
+   "end": 16.093,
+   "show": "全銀協のシステムに不正アクセス",
+   "part": 1
+  },
+  {
+   "start": 16.343,
+   "end": 22.348,
+   "show": "約12万4000人分が漏えいの恐れ",
+   "part": 1
+  },
+  {
+   "start": 22.598,
+   "end": 26.598,
+   "show": "不審なメール・電話に注意",
+   "part": 1
+  },
+  {
+   "start": 27.398,
+   "end": 33.073,
+   "show": "ウィンドウズに深刻な脆弱性",
+   "part": 2
+  },
+  {
+   "start": 33.323,
+   "end": 39.36,
+   "show": "修正の数時間後に攻撃開始",
+   "part": 2
+  },
+  {
+   "start": 39.61,
+   "end": 45.082,
+   "show": "3000台超のサーバーに被害",
+   "part": 2
+  },
+  {
+   "start": 45.882,
+   "end": 50.554,
+   "show": "フラッシュメモリの価格",
+   "part": 3
+  },
+  {
+   "start": 50.804,
+   "end": 56.969,
+   "show": "1週間で20％以上下落",
+   "part": 3
+  },
+  {
+   "start": 57.219,
+   "end": 63.715,
+   "show": "供給不足は続くとの見方も",
+   "part": 3
+  },
+  {
+   "start": 64.515,
+   "end": 69.539,
+   "show": "今日はセキュリティの話題が目立ちました",
+   "part": 4
+  },
+  {
+   "start": 69.789,
+   "end": 73.288,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.477
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.477,
+   "end": 27.398
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.398,
+   "end": 45.882
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 45.882,
+   "end": 64.515
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 64.515,
+   "end": 74.29
+  }
+ ],
+ "made_at": "2026-12-11T14:19:45"
+}

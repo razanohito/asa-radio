@@ -1,0 +1,131 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-03",
+ "lang": "ja",
+ "title": "フランス公式で2対2の大会、参加受付中",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月三日木曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月3日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は一本のニュースをお届けします。",
+   "show": "今日は1本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "2対2の大会を募集",
+   "points": [
+    "フランス公式のお知らせ",
+    "11日に大会を開催",
+    "クリスタルなどの報酬"
+   ],
+   "details": [
+    "公式サイトのフランス語版が12月2日、「2vs2 Punisher Tournament」の参加登録を始めたと告知",
+    "登録の締め切りは12月11日金曜12時、大会は同日19時（いずれもパリ時間）。形式は2vs2バトルで、Bo3とBo5",
+    "参加者はクリスタルを獲得でき、Com2uSのチェスセットやiPadなどの追加報酬も。様子はTwitchで生配信される"
+   ],
+   "lines": [
+    {
+     "say": "公式サイトのフランス語版で、二対二で戦う大会、パニッシャー トーナメントの参加受付が始まりました。",
+     "show": "仏公式で「2vs2 Punisher Tournament」受付開始"
+    },
+    {
+     "say": "大会は十二月十一日金曜日の、パリ時間で十九時から。締め切りは同じ日のお昼十二時です。",
+     "show": "大会は12月11日19時、締切は同日12時（パリ時間）"
+    },
+    {
+     "say": "参加するとクリスタルがもらえて、チェスセットやアイパッドなどの報酬もあるそうです。様子はツイッチで生配信されますよ。",
+     "show": "クリスタルなどの報酬、Twitchで生配信"
+    }
+   ],
+   "url": "https://www.summonerswar.com/fr/skyarena/news/list/7182?category=others",
+   "link": {
+    "url": "https://www.summonerswar.com/fr/skyarena/news/list/7182?category=others",
+    "title": "2vs2 Punisher Tournament - Inscrivez-vous !",
+    "site": "summonerswar.com",
+    "description": "サマナーズウォー: Sky Arena 公式サイト（フランス語版）のお知らせ「2vs2 Punisher Tournament - Inscrivez-vous !」（2026年12月2日投稿）の内容：\n12月に開催される次回の「2vs2 Punisher Tournament」の参加登録が本日から始まりました。他のプレイヤーと実力を競い、報酬を獲得するチャンスです。\n参加登録は本日から受け付けて",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、フランスで開かれる二対二の大会のお知らせでした。",
+   "show": "フランスの2対2大会のお知らせでした"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 39.43,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.909,
+   "show": "サマナ朝通信です。12月3日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.159,
+   "end": 7.303,
+   "show": "今日は1本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.103,
+   "end": 15.271,
+   "show": "仏公式で「2vs2 Punisher Tournament」受付開始",
+   "part": 1
+  },
+  {
+   "start": 15.521,
+   "end": 22.188,
+   "show": "大会は12月11日19時、締切は同日12時（パリ時間）",
+   "part": 1
+  },
+  {
+   "start": 22.438,
+   "end": 29.755,
+   "show": "クリスタルなどの報酬、Twitchで生配信",
+   "part": 1
+  },
+  {
+   "start": 30.555,
+   "end": 34.139,
+   "show": "フランスの2対2大会のお知らせでした",
+   "part": 2
+  },
+  {
+   "start": 34.389,
+   "end": 38.432,
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "part": 2
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.103
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.103,
+   "end": 30.555
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 30.555,
+   "end": 39.43
+  }
+ ],
+ "made_at": "2026-12-03T14:22:02"
+}

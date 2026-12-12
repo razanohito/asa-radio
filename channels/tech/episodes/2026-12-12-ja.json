@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-12",
+ "lang": "ja",
+ "title": "楽天証券が会見、約271万件に2000円のお詫び",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月十二日土曜日、おはようございます。",
+   "show": "あさテックラジオです。12月12日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "楽天証券が会見",
+   "points": [
+    "約271万件に2000円",
+    "申請なしで本番データ",
+    "設定漏れで外部から侵入"
+   ],
+   "details": [
+    "楽天証券は12月11日に記者会見を開き、年収や資産の情報などが漏えいした約271万件の利用者に、お詫びとして2000円の現金相当を支払うとした",
+    "本番データを使うときに必要な「異例扱い申請」が出されず、マスキングされていない本番データがステージング環境に置かれていた",
+    "WAFとファイアウォールの設定不備で外部から侵入できる状態だった。同社は利用者にパスキーの設定を呼び掛けた"
+   ],
+   "lines": [
+    {
+     "say": "楽天証券が、不正アクセスと情報漏えいについて記者会見を開きました。",
+     "show": "楽天証券が漏えいで会見"
+    },
+    {
+     "say": "年収や資産の情報などがもれた、約二百七十一万件の利用者に、お詫びとして二千円相当を支払うとしています。",
+     "show": "約271万件に2000円相当"
+    },
+    {
+     "say": "テスト用の環境に、必要な申請がないまま本番のデータが置かれ、設定の漏れから外部に侵入されたと説明しました。",
+     "show": "申請なく本番データ、設定漏れで侵入"
+    }
+   ],
+   "url": "https://internet.watch.impress.co.jp/docs/news/2164133.html",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2164133.html",
+    "title": "楽天証券、不正アクセスに関して会見を実施。年収情報などが漏えいした約271万件に2000円相当のお詫び　なぜ本番データを使用したか、ステージング環境とは、など質疑応答の内容を追記",
+    "site": "INTERNET Watch",
+    "description": "楽天証券株式会社は12月11日、不正アクセスと情報漏えいに関する記者会見を行い、代表取締役社長の楠雄治氏らが経緯や補償について説明した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2164/133/01.jpg",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "ディスコードを刷新",
+   "points": [
+    "ラストで作り直し",
+    "起動が速く負荷も軽く",
+    "まずニトロ会員から"
+   ],
+   "details": [
+    "ディスコードが、Rustで作った新しいアプリDiscord Phoenixの早期提供を、Nitro会員向けに少しずつ始めた",
+    "起動の速さ、OSごとの差の縮小、メモリとCPU使用量の削減をうたう。Android版ではメモリ使用量が28％減ったとの報告もある",
+    "いずれは無料の更新で今のアプリを置き換える予定。Windows、macOS、iOS、Android、Linuxで試せ、一般提供の日付は未定"
+   ],
+   "lines": [
+    {
+     "say": "続いては、チャットアプリのディスコードが、アプリを新しい仕組みで作り直した話題です。",
+     "show": "Discordがアプリを刷新"
+    },
+    {
+     "say": "新しいアプリは、ラストという言語で作られていて、起動が速く、メモリの使用量も減るとしています。",
+     "show": "Rust製で起動が速く軽く"
+    },
+    {
+     "say": "まずは有料のニトロ会員から少しずつ提供し、いずれは無料の更新で今のアプリを置き換える予定です。",
+     "show": "まずNitro会員、将来は無料更新"
+    }
+   ],
+   "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+   "link": {
+    "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+    "title": "Discord is ditching Electron for a new Rust-based client",
+    "site": "Ars Technica",
+    "description": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  },
+  {
+   "label": "電池の上限を引き下げ",
+   "points": [
+    "160Whから100Whに",
+    "1月1日搭乗分から",
+    "日本時間の搭乗日で判断"
+   ],
+   "details": [
+    "JALは12月9日、機内に持ち込めるモバイルバッテリーの容量上限を、2027年1月1日（日本時間）搭乗分から160Wh以下から100Wh以下に引き下げると発表した",
+    "IATAの航空危険物規則書の改訂を受けた変更。国内線・国際線のすべてのJAL便が対象で、グループ会社の運航便も同じ扱い",
+    "年をまたぐ旅は日本時間の搭乗日で判断する。100Whを超える製品が見つかった場合は、廃棄や宅配便での輸送などが必要になる"
+   ],
+   "lines": [
+    {
+     "say": "次は、日本航空が、機内に持ち込めるモバイルバッテリーの容量の上限を引き下げると発表しました。",
+     "show": "JALがモバイル電池の上限下げ"
+    },
+    {
+     "say": "来年一月一日の搭乗分から、百六十ワット時以下だった上限が、百ワット時以下になります。",
+     "show": "1月1日から160Wh→100Wh"
+    },
+    {
+     "say": "年をまたぐ旅では、帰りの便が日本時間で一月一日以降かどうかに気をつけたいですね。",
+     "show": "年またぎは帰りの便に注意"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
+    "title": "JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯",
+    "site": "ITmedia NEWS",
+    "description": "日本航空（JAL）は12月9日、機内に持ち込めるモバイルバッテリーの容量上限を、2027年1月1日搭乗分から100Wh以下に引き下げると発表した。年をまたいで旅行する場合、往路と復路で上限が変わる。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003968/10014507/2048",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、情報漏えいの続報、アプリの刷新、空の旅のルール変更をお届けしました。",
+   "show": "漏えいの続報、アプリ刷新、空のルール"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 81.75,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.101,
+   "show": "あさテックラジオです。12月12日土曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.351,
+   "end": 7.495,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.295,
+   "end": 13.17,
+   "show": "楽天証券が漏えいで会見",
+   "part": 1
+  },
+  {
+   "start": 13.42,
+   "end": 21.249,
+   "show": "約271万件に2000円相当",
+   "part": 1
+  },
+  {
+   "start": 21.499,
+   "end": 29.393,
+   "show": "申請なく本番データ、設定漏れで侵入",
+   "part": 1
+  },
+  {
+   "start": 30.193,
+   "end": 35.633,
+   "show": "Discordがアプリを刷新",
+   "part": 2
+  },
+  {
+   "start": 35.883,
+   "end": 42.592,
+   "show": "Rust製で起動が速く軽く",
+   "part": 2
+  },
+  {
+   "start": 42.842,
+   "end": 49.541,
+   "show": "まずNitro会員、将来は無料更新",
+   "part": 2
+  },
+  {
+   "start": 50.341,
+   "end": 56.997,
+   "show": "JALがモバイル電池の上限下げ",
+   "part": 3
+  },
+  {
+   "start": 57.247,
+   "end": 63.903,
+   "show": "1月1日から160Wh→100Wh",
+   "part": 3
+  },
+  {
+   "start": 64.153,
+   "end": 70.126,
+   "show": "年またぎは帰りの便に注意",
+   "part": 3
+  },
+  {
+   "start": 70.926,
+   "end": 77.006,
+   "show": "漏えいの続報、アプリ刷新、空のルール",
+   "part": 4
+  },
+  {
+   "start": 77.256,
+   "end": 80.755,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.295
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.295,
+   "end": 30.193
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.193,
+   "end": 50.341
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.341,
+   "end": 70.926
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 70.926,
+   "end": 81.75
+  }
+ ],
+ "made_at": "2026-12-12T14:20:37"
+}
