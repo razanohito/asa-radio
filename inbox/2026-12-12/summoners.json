@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-12",
+ "channel": "summoners",
+ "name": "サマナ朝通信",
+ "news": {
+  "topic": "スマホゲーム『サマナーズウォー: Sky Arena』（と関連タイトル）のアップデート、イベント、コラボ、eスポーツ大会（SWC）などの新しい話題",
+  "count": 3,
+  "min": 1,
+  "hours": 168,
+  "caster_name": "せんぱい",
+  "persona": "サマナーズウォーにくわしい、面倒見のいい先輩キャラの女の子（ゆっくり解説の解説役）",
+  "tone": "明るく、頼れる先輩らしく。事実はていねいに",
+  "farewell": "それでは今日も、よいサマナーライフを。",
+  "pick_rules": [
+   "新キャラ（新モンスター）、二次覚醒、バランス調整、イベント、コラボ、アップデート、SWCを優先する",
+   "公式の発表（お知らせ・パッチノート・運営の投稿）に加えて、海外コミュニティ（Reddit）、YouTube の攻略動画、海外の攻略サイト・ブログも選んでよい",
+   "公式でない情報は、出どころがはっきりしていて、中身が本文（動画なら概要欄）に書いてあるものだけ。データ解析のリーク、根拠のないうわさは選ばない",
+   "同じ新キャラの話題は、公式と攻略情報をまとめて1本にする"
+  ],
+  "write_rules": [
+   "英語や韓国語の記事・動画も、日本語で話す",
+   "公式でない情報は「海外のコミュニティでは」「攻略動画では」など、出どころを言ってから話す。評価は誰の意見かを言い、断定しない",
+   "ゲーム内の名前（モンスター名・コンテンツ名）は、日本版の正式な表記がわからなければ、記事の表記をカタカナにする",
+   "番組は非公式のファン番組なので、運営の代弁はしない"
+  ],
+  "web_search": {
+   "queries": [
+    "Summoners War new monster",
+    "Summoners War patch notes",
+    "Summoners War update",
+    "Summoners War collab",
+    "Summoners War reddit official announcement",
+    "Summoners War SWC",
+    "서머너즈 워 신규 몬스터",
+    "サマナーズウォー 新モンスター"
+   ]
+  }
+ },
+ "candidates": [
+  {
+   "title": "アクションローグライク『ガイダス・ゼロ』、Nintendo Switch版をリリース！",
+   "url": "https://prtimes.jp/main/html/rd/p/000001047.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像: https://prtimes.jp/i/9066/1047/resize/d9066-1047-9cbb9b2b4d1ee3ca0b6e-0.jpg ]\n購入はコチラから！\n▼ニンテンドーeショップページ（Nintendo Switch）\nhttps://store-jp.nintendo.com/item/software/D...",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001047.000009066.html",
+    "title": "アクションローグライク『ガイダス・ゼロ』、Nintendo Switch版をリリース！",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月11日 14時21分）アクションローグライク『ガイダス・ゼロ』、Nintendo Switch版をリリース！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1047/9066-1047-b3fcd74219adcae3167c8f52bf02bbc2-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "▼ニンテンドーeショップページ（Nintendo Switch）\nhttps://store-jp.nintendo.com/item/software/D70010000135638\nhttps://store.steampowered.com/app/3072640/\n▼Microsoft Store（Xbox）\nhttps://www.xbox.com/ja-jp/games/store/guidus-zero/9pjw4lnfcvzw\n株式会社Com2uS Japanは、Com2uS Holdingsがパブリッシングするアクションローグライクゲーム『ガイダス・ゼロ』のNintendo Switch版をリリースしたことをお知らせいたします。\n今回リリースしたNintendo Switch版は、Nintendo SwitchおよびNintendo Switch 2でプレイ可能で、ニンテンドーeショップにてご購入いただけます。\n先行してリリースしたPC版と同様のゲームコンテンツを、よりお求めやすい990円でお楽しみいただけます。\nさらに、Nintendo Switch版のリリースを記念して、12月23日までの約2週間、通常価格から20％オフで購入できるローンチセールを開催いたします。\n『ガイダス・ゼロ』は、未知のシンクホール「傷」を探検し、強力な敵と戦うアクションローグライクゲームです。\n敵の攻撃を予測し、素早く動く戦術が重要となり、さまざまな特性を持つ「英雄」、「遺物」、「精霊」システムを活用した独創的な戦闘スタイルをお楽しみいただけます。\n探検を進めると新しい育成要素が解放され、自分だけの探検拠点を完成させていく楽しみも味わえます。\nCom2uS Holdingsは、ゲーム事業をPC・コンソール市場への拡大を進めています。\n今後もマルチプラットフォーム展開を通じて世界中のユーザーとの接点を広げるとともに、独自の魅力を持つゲームタイトルをお届けしてまいります。\n『ガイダス・ゼロ』に関する詳細は公式SNSをご確認ください。\nhttps://discord.gg/guidus-official-843732954470678539\nhttps://x.com/JKH41490832\n□『ガイダス・ゼロ』公式YouTubeチャンネル\nhttps://www.youtube.com/@izzleinc.1277\n□Com2us Holdings公式サイト\nhttps://holdings.com2us.com/ja\n『ガイダス・ゼロ』Nintendo Switch版\n▼『ガイダス・ゼロ』ニンテンドーeショップ URL\nhttps://store-jp.nintendo.com/item/software/D70010000135638\n『ガイダス・ゼロ』Steam版 / Xbox版\nhttps://store.steampowered.com/app/3072640/\n▼Microsoft Store URL\nhttps://www.xbox.com/ja-jp/games/store/guidus-zero/9pjw4lnfcvzw\nぜひ、『ガイダス・ゼロ』をプレイしてください。\n今後とも「Com2uS Holdings」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "Buff, Nerf, or Nothing: Elena",
+   "url": "https://www.youtube.com/shorts/WFJqq5Xhb8E",
+   "summary": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire",
+   "published": "2026-12-11T15:30:39+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/WFJqq5Xhb8E",
+    "title": "Buff, Nerf, or Nothing: Elena",
+    "site": "YouTube",
+    "description": "Download Summoners War for free. Look out for more content from #SummonersWar on our social media accounts!Discord - https://discord.gg/an7KckMFacebook -  ht...",
+    "image": "https://i.ytimg.com/vi/WFJqq5Xhb8E/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gBovOX_wMOCOrIx9gGGODqBCDgqAE=&rs=AOn4CLBqYy3bo4JvKx3VtF6l5TcGAu7lSQ",
+    "icon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+   },
+   "body": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire"
+  },
+  {
+   "title": "『桃源暗鬼 Crimson Inferno』、キャラクターの組み合わせで広がる戦略バトル！多彩なバトルコンテンツを紹介",
+   "url": "https://prtimes.jp/main/html/rd/p/000001049.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像1: https://prtimes.jp/i/9066/1049/resize/d9066-1049-19099e309e86c65f1206-0.jpg ]\n株式会社Com2uS Japanは、12月15日にリリース予定の新作ターン制RPG『桃源暗鬼 Crimson Inferno』について、キャラクタ...",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001049.000009066.html",
+    "title": "『桃源暗鬼 Crimson Inferno』、キャラクターの組み合わせで広がる戦略バトル！多彩なバトルコンテンツを紹介",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月11日 10時00分）『桃源暗鬼 Crimson Inferno』、キャラクターの組み合わせで広がる戦略バトル！多彩なバトルコンテンツを紹介",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1049/9066-1049-2067d4f4f294c8d653d48e3613ade630-2400x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "株式会社Com2uS Japanは、12月15日にリリース予定の新作ターン制RPG『桃源暗鬼 Crimson Inferno』について、キャラクターの組み合わせを生かしたパーティ編成や育成システム、多彩なバトルコンテンツをご紹介いたします。\n『桃源暗鬼 Crimson Inferno』は、TVアニメ『桃源暗鬼』を基にしたターン制RPGです。\n個性豊かなキャラクターを収集・育成し、それぞれの能力や役割を組み合わせながら、さまざまなバトルに挑戦できます。\n直接敵と戦う「戦闘部隊キャラクター」と、味方を支援する「援護部隊キャラクター」を組み合わせる独自のパーティ編成をはじめ、キャラクターの育成や研究、多彩な条件で挑むバトルコンテンツなど、集めたキャラクターを生かした戦略をお楽しみいただけます。\n■戦闘と援護、2つの役割を組み合わせるパーティ編成\n本作のキャラクターは、バトルでの役割によって「戦闘部隊キャラクター」と「援護部隊キャラクター」に分かれています。\n戦闘部隊キャラクターは敵と直接戦い、援護部隊キャラクターはバトルの外からスキルやステータス効果で味方をサポートします。\nパーティ編成では、戦闘部隊キャラクター自身の能力だけでなく、援護部隊キャラクターとの組み合わせも重要になります。\nキャラクターの特徴や支援効果を考えながら、自分だけのパーティ編成を楽しむことができます。\n陣営やタイプなどをもとにした自動編成やおすすめチーム機能も用意されており、ターン制RPGに慣れていない方でも手軽にパーティを編成できます。\n■キャラクター育成と研究システムでパーティ全体を強化\nキャラクターは、レベルアップや昇格、覚醒などを通して育成できます。昇格によってレベル上限が上昇し、覚醒では主要ステータスの強化が可能です。\n戦闘部隊キャラクターは装備の強化や覚醒によって、さらなるステータスや追加効果も獲得できます。\nさらに、複数のキャラクターをまとめて強化できる「研究」システムも用意されています。\n「コア研究」では、キャラクターの獲得や育成を通して得られる通貨を使用し、すべてのキャラクターのステータスを強化できます。\nさらに、「陣営研究」では、専用通貨を使用することで、共通ステータスに加え、鬼・桃太郎それぞれの陣営を強化できます。\n育成に必要な素材は、「実践訓練」「昇格試験」「覚醒修練」などのコンテンツから入手でき、キャラクター個人の育成とパーティ全体の強化を並行して進められます。\n■2つのパーティを使い分けて強敵に挑む「強敵制圧」\n「強敵制圧」は、所持キャラクターから2つのパーティを編成し、強力なボスに挑戦するバトルコンテンツです。\n2つのパーティを交代させながら戦うタッグ方式を採用しており、どのキャラクターをどちらのパーティに配置するか、それぞれの強みをどのタイミングで生かすかが攻略のポイントとなります。\n■世界中のユーザーと挑む「ワールドボス」や協力型コンテンツ「追跡調査」\n他のユーザーとともに楽しめるコンテンツも用意されています。\n「ワールドボス」では、ゲーム内のユーザーがそれぞれ育成したキャラクターを使い、共通の強敵の制圧に挑戦します。\n「追跡調査」では、ゲームプレイを通して獲得した「事件報告書」を使用し、他のユーザーから支援を受けたり、逆に調査を手伝ったりしながらターゲットの攻略を目指します。\n■ タイプや強化効果を考慮したコンテンツごとの攻略\n本作では、挑戦するコンテンツによって有効なパーティ編成も変化します。\n「タイプ制覇」では指定されたタイプのキャラクターでチームを編成する必要があり、「支援作戦」ではエリアごとに強化効果を受けられるキャラクターが設定されています。\n戦闘部隊キャラクターと援護部隊キャラクターの組み合わせやタイプや強化効果を考慮した編成など、さまざまな条件に合わせて仲間を選び、育成したキャラクターを活用することが本作のバトルの特徴です。\n『桃源暗鬼 Crimson Inferno』は、12月15日にモバイルおよびPC向けにリリース予定です。事前登録やゲームに関する詳細は、公式サイトおよび公式SNSにてご確認ください。\n□『桃源暗鬼 Crimson Inferno』公式サイト\nhttps://tougenanki-crimsoninferno.com\n□『桃源暗鬼 Crimson Inferno』公式X\nhttps://x.com/tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』公式YouTubeチャンネル\nhttps://www.youtube.com/@TougenAnkiGame\n□『桃源暗鬼 Crimson Inferno』TikTok\nhttps://www.tiktok.com/@tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』 公式LINE\nhttps://page.line.me/tougenanki_ci\nhttps://tougenanki-crimsoninferno.com/pre-register\nhttps://apps.apple.com/jp/app/tougenanki/id6476490037\nhttps://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\n□PC版Google Play Games\nhttps://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\nhttps://tougenanki-crimsoninferno.com/dmg\n□animate Games Online\nhttps://animate-go.com/game/detail/tougenanki\n「週刊少年チャンピオン」（秋田書店）で人気連載中の漆原侑来による漫画作品。日本人なら誰もが知っている昔話「桃太郎」を題材に、鬼の血を引く者たちと桃太郎の血を引く者たちの争いを描く。コミックス累計部数は700万部突破 、2023年6月に「『桃源暗鬼』プロジェクト」が始動。第一弾として舞台『桃源暗鬼』、第二弾としてTVアニメ『桃源暗鬼』、第三弾としてゲーム化が発表されている。\nぜひ、『桃源暗鬼 Crimson Inferno』の事前登録にご参加ください。\n今後とも「Com2uS」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレ\u0000\u0000スリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "NEW 5★ - Starship Commando Skill Preview",
+   "url": "https://www.youtube.com/shorts/layYdxOWIrw",
+   "summary": "CHARGE THROUGH\nSTEEL AND FIREPOWER!\nNEW MONSTER UPDATE COMING SOON!\n\n▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798\n▶ [Summoners War: Sky Arena] Official Page: https://summonerswar.com/skyarena\n\n#SummonersWar #StarshipCommando #StarshipOperator",
+   "published": "2026-12-11T07:00:31+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/layYdxOWIrw",
+    "title": "NEW 5★ - Starship Commando Skill Preview",
+    "site": "YouTube",
+    "description": "CHARGE THROUGHSTEEL AND FIREPOWER!NEW MONSTER UPDATE COMING SOON!▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798▶ [Summoners War: S...",
+    "image": "https://i.ytimg.com/vi/layYdxOWIrw/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBk6rzhrigLY_86cHc2VKtdXoBbcQ",
+    "icon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+   },
+   "body": "CHARGE THROUGH\nSTEEL AND FIREPOWER!\nNEW MONSTER UPDATE COMING SOON!\n\n▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798\n▶ [Summoners War: Sky Arena] Official Page: https://summonerswar.com/skyarena\n\n#SummonersWar #StarshipCommando #StarshipOperator"
+  },
+  {
+   "title": "『桃源暗鬼 Crimson Inferno』、メインストーリーから新たなエピソードまで！ゲームで広がる『桃源暗鬼』の物語",
+   "url": "https://prtimes.jp/main/html/rd/p/000001048.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像1: https://prtimes.jp/i/9066/1048/resize/d9066-1048-83023c6fa0f93f67350b-0.jpg ]\n株式会社Com2uS Japanは、12月15日にリリース予定の新作ターン制RPG『桃源暗鬼 Crimson Inferno』について、メインスト...",
+   "published": "2026-12-10T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001048.000009066.html",
+    "title": "『桃源暗鬼 Crimson Inferno』、メインストーリーから新たなエピソードまで！ゲームで広がる『桃源暗鬼』の物語",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月10日 14時00分）『桃源暗鬼 Crimson Inferno』、メインストーリーから新たなエピソードまで！ゲームで広がる『桃源暗鬼』の物語",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1048/9066-1048-c1d953b6083fda40e955c83ec10a2b2f-2400x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "株式会社Com2uS Japanは、12月15日にリリース予定の新作ターン制RPG『桃源暗鬼 Crimson Inferno』について、メインストーリーやキャラクターごとのサブストーリー、交流要素など、本作で楽しめる物語コンテンツをご紹介いたします。\n『桃源暗鬼 Crimson Inferno』は、TVアニメ『桃源暗鬼』を基にしたターン制RPGです。\n鬼と桃太郎の対立を描く世界観や個性豊かなキャラクターたちを3Dグラフィックで表現し、TVアニメで描かれた物語を追体験できるメインストーリーに加え、ゲームオリジナルのエピソードもお楽しみいただけます。\n浦和 希さん、神谷浩史さんをはじめとする声優陣によるキャラクターボイスや、ゲーム内での交流を通して、TVアニメだけでは見ることのできないキャラクターたちの新たな一面に触れられることも本作の特徴です。\n■全6章のメインストーリーで辿る「一ノ瀬四季」たちの物語\nリリース時点のメインストーリーは全6章で構成され、鬼の血を継ぐ主人公「一ノ瀬四季」を中心に、仲間との出会いや葛藤、成長が描かれます。\nストーリーは、キャラクター同士の会話や映像、3Dカットシーン、バトルを組み合わせて展開され、物語の背景やキャラクター同士の関係を知るだけでなく、自らキャラクターを操作して敵と戦うことで、四季たちの旅路をゲームならではの形で体験できます。\nTVアニメをご覧になった方は印象的なシーンをゲームで追体験できるほか、本作から『桃源暗鬼』に触れる方も、ストーリーを進めながら世界観やキャラクター同士の関係を知ることができます。\n■キャラクター別エピソードで描かれる、ゲームならではの物語\nメインストーリーに加え、各キャラクターに焦点を当てたゲームオリジナルのサブストーリーも用意されています。\nメインストーリーとは異なる視点からキャラクターの姿を描き、それぞれの個性や背景をより深く知ることができます。\nサブストーリーは、キャラクターとの親密度を高めることで順次解放されます。\nキャラクターを獲得するだけでなく、会話や交流を重ねることが新たなエピソードにつながる仕組みです。\n今後は、ゲームの世界観をベースにしたオリジナルストーリーも順次追加予定です。\nキャラクターごとのサブストーリーとあわせて、『桃源暗鬼 Crimson Inferno』だからこそ楽しめる物語を広げてまいります。\n■浦和 希さん、神谷浩史さんら声優陣がキャラクターの魅力を表現\n『桃源暗鬼 Crimson Inferno』では、TVアニメでもおなじみの声優陣が各キャラクターを演じます。\n主人公「一ノ瀬四季」を浦和 希さん、羅刹学園の教官「無陀野無人」を神谷浩史さんが演じるほか、西山宏太朗さんが「皇后崎 迅」、石見舞菜香さんが「屏風ヶ浦帆稀」を演じます。\nさらに、桃太郎機関に所属する「桃宮唾切」役には岸尾だいすけさん、「桃草 蓬」役には伊瀬茉莉也さんが出演します。\nそれぞれ異なる性格や背景を持つキャラクターたちの感情や葛藤を、声優陣の演技を通してより深くお楽しみいただけます。\n■会話やプレゼントでキャラクターとの親密度をアップ\nバトル以外でも、キャラクターとの交流を楽しめるさまざまなコンテンツをお楽しみいただけます。\n「商店街」では、キャラクターとの会話やプレゼントを通して親密度を高めることができ、関係が深まることで新たなサブストーリーが解放されます。\n親密度に応じて、サブストーリーのほか、特別背景や称号なども獲得できます。\n特別背景はロビーに設定でき、好きなキャラクターとの交流をゲーム内の画面にも反映できます。\nまた、キャラクターを派遣して報酬を獲得する「商店街巡り」も用意されており、収集・育成したキャラクターをさまざまな場面で活用できます。\n『桃源暗鬼 Crimson Inferno』では、TVアニメで描かれた物語を追体験するだけでなく、キャラクターとの交流やゲームオリジナルのエピソードを通して、新たな『桃源暗鬼』の物語をお楽しみいただけます。\n本作は12月15日にモバイルおよびPC向けにリリース予定です。\n事前登録やゲームに関する詳細は、公式サイトおよび公式SNSにてご確認ください。\n□『桃源暗鬼 Crimson Inferno』公式サイト\nhttps://tougenanki-crimsoninferno.com\n□『桃源暗鬼 Crimson Inferno』公式X\nhttps://x.com/tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』公式YouTubeチャンネル\nhttps://www.youtube.com/@TougenAnkiGame\n□『桃源暗鬼 Crimson Inferno』TikTok\nhttps://www.tiktok.com/@tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』 公式LINE\nhttps://page.line.me/tougenanki_ci\nhttps://tougenanki-crimsoninferno.com/pre-register\nhttps://apps.apple.com/jp/app/tougenanki/id6476490037\nhttps://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\n□PC版Google Play Games\nhttps://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\nhttps://tougenanki-crimsoninferno.com/dmg\n□animate Games Online\nhttps://animate-go.com/game/detail/tougenanki\n「週刊少年チャンピオン」（秋田書店）で人気連載中の漆原侑来による漫画作品。日本人なら誰もが知っている昔話「桃太郎」を題材に、鬼の血を引く者たちと桃太郎の血を引く者たちの争いを描く。コミックス累計部数は700万部突破 、2023年6月に「『桃源暗鬼』プロジェクト」が始動。第一弾として舞台『桃源暗鬼』、第二弾としてTVアニメ『桃源暗鬼』、第三弾としてゲーム化が発表されている。\nぜひ、『桃源暗鬼 Crimson Inferno』の事前登録にご参加ください。\n今後とも「Com2uS」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレ\u0000\u0000スリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "New 4★ - Starship Operator Skill Preview!",
+   "url": "https://www.youtube.com/shorts/Xr47J6EA_6M",
+   "summary": "LAST ONE STANDING\nON ANY BATTLEFIELD!\nNEW MONSTER UPDATE COMING SOON!\n\n▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798\n▶ [Summoners War: Sky Arena] Official Page: https://summonerswar.com/skyarena\n\n#SummonersWar #StarshipCommando #StarshipOperator",
+   "published": "2026-12-11T07:00:11+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/Xr47J6EA_6M",
+    "title": "New 4★ - Starship Operator Skill Preview!",
+    "site": "YouTube",
+    "description": "LAST ONE STANDINGON ANY BATTLEFIELD!NEW MONSTER UPDATE COMING SOON!▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798▶ [Summoners War:...",
+    "image": "https://i.ytimg.com/vi/Xr47J6EA_6M/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLA0b3E-ZSDB7TWHO8-0qxRnclmj8g",
+    "icon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+   },
+   "body": "LAST ONE STANDING\nON ANY BATTLEFIELD!\nNEW MONSTER UPDATE COMING SOON!\n\n▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798\n▶ [Summoners War: Sky Arena] Official Page: https://summonerswar.com/skyarena\n\n#SummonersWar #StarshipCommando #StarshipOperator"
+  },
+  {
+   "title": "Com2uS PlatformのAI特化型ゲームバックエンドサービス『Hive Axyl』がHTML5ゲームに対応",
+   "url": "https://prtimes.jp/main/html/rd/p/000001046.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像: https://prtimes.jp/i/9066/1046/resize/d9066-1046-cd5def7d0e60c100731c-0.jpg ]\nCom2uS Holdingsの子会社であるCom2uS Platformは、AI特化型ゲームバックエンドサービス『Hive Axyl』が、新たにHTML5ゲ...",
+   "published": "2026-12-09T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000001046.000009066.html",
+    "title": "Com2uS PlatformのAI特化型ゲームバックエンドサービス『Hive Axyl』がHTML5ゲームに対応",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月9日 17時34分）Com2uS PlatformのAI特化型ゲームバックエンドサービス『Hive Axyl』がHTML5ゲームに対応",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1046/9066-1046-996c327f0ce5ddd41d8d2221cadc374a-1672x941.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "Com2uS Holdingsの子会社であるCom2uS Platformは、AI特化型ゲームバックエンドサービス『Hive Axyl』が、新たにHTML5ゲームに対応したことをお知らせいたします。\n今回の対応により、JavaScriptで開発したブラウザゲームにも、ログイン・アカウント連携、決済、クーポン、アナリティクスなど、ゲームのサービス運営に必要なバックエンド機能を導入できるようになりました。\n■自然言語による指示でブラウザゲームにバックエンド機能を実装\n開発者は、ChatGPTのアプリやウェブサイトから『Hive Axyl』プラグインをインストールし、必要な機能を自然言語で指示することで、ブラウザゲームにさまざまなバックエンド機能を組み込めます。\n新規タイトルはもちろん、すでに開発を進めているブラウザゲームにも導入可能です。\n■ 開発からリリース後の運営までサポート\n『Hive Axyl』では、ゲームの開発・運営の各段階に応じて、必要なバックエンド機能を追加できます。\nGoogle、Apple、Steamのアカウントを利用したログインやゲストログインに加え、ゲーム内アイテムの販売に必要な外部決済サービスとの連携にも対応しています。\nリリース後の運営においても、ゲーム内メールやクーポンを活用した報酬の配布、アナリティクスによるユーザーの離脱ポイントの把握など、さまざまな機能を活用できます。\nさらに、ブラウザゲーム向けにバックエンドとの連携を軽量化することで、導入時の設定作業やゲームのデータ容量への影響を抑えることが可能です。\nCom2uS Platformは、従来のモバイル・PC向けゲームに加え、AIを活用してゲームを制作する個人開発者やインディースタジオに向けても、ゲームのリリースから運営までを支える環境を提供してまいります。\nCom2uS Platformのチェ・ソクウォン代表は、「AIの活用によって、誰もが短期間でブラウザゲームを開発できるようになった一方で、ゲームを実際にリリースし、安定した運営や収益化を実現するための基盤構築は、依然として大きな課題となっています。対応プラットフォームや開発規模を問わず、すべてのクリエイターがゲームの面白さや完成度を高めることに注力できるよう、『Hive Axyl』のさらなる機能拡充を進めてまいります」と述べています。\n『Hive Axyl』およびJavaScript SDKに関する詳細は、以下のページにてご確認いただけます。\nhttps://hiveplatform.ai/hiveaxyl\n□JavaScript SDK開発者ガイド\nhttps://developers.hiveplatform.ai/axyl/en/javascript/getting-started/\n□JavaScript SDKリリースノート\nhttps://developers.hiveplatform.ai/axyl/en/javascript/releases/\n□Com2uS Platform公式サイト\nhttps://platform.com2us.com/ja\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "Everything You Need to Know About the December Dev Note",
+   "url": "https://www.youtube.com/shorts/KkH41umJ9WQ",
+   "summary": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire",
+   "published": "2026-12-10T02:02:57+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/KkH41umJ9WQ",
+    "title": "Everything You Need to Know About the December Dev Note",
+    "site": "YouTube",
+    "description": "Download Summoners War for free. Look out for more content from #SummonersWar on our social media accounts!Discord - https://discord.gg/an7KckMFacebook -  ht...",
+    "image": "https://i.ytimg.com/vi/KkH41umJ9WQ/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCNCA6UcrvwSMR71jC-xW3XAPYLYA",
+    "icon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+   },
+   "body": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire"
+  },
+  {
+   "title": "This family has ZERO Duds",
+   "url": "https://www.youtube.com/shorts/mfGP5IRg_SM",
+   "summary": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire",
+   "published": "2026-12-09T15:30:07+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/mfGP5IRg_SM",
+    "title": "This family has ZERO Duds",
+    "site": "YouTube",
+    "description": "Download Summoners War for free. Look out for more content from #SummonersWar on our social media accounts!Discord - https://discord.gg/an7KckMFacebook -  ht...",
+    "image": "https://i.ytimg.com/vi/mfGP5IRg_SM/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLC6DqH9-ezHzX-DErS2kSEP0rvmkg",
+    "icon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon.ico"
+   },
+   "body": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire"
+  }
+ ]
+}
