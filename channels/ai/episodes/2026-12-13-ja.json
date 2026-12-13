@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-13",
+ "lang": "ja",
+ "title": "アンソロピック、AI自動化のリスク評価を引き上げ",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月十三日日曜日、おはようございます。",
+   "show": "あさAIラジオです。12月13日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "研究自動化のリスク評価",
+   "points": [
+    "評価を「不確実」に引き上げ",
+    "最大の理由はセキュリティ",
+    "次期モデルの学習を延期"
+   ],
+   "details": [
+    "アンソロピックは12月10日、AIがAI研究開発を自動化するリスクの評価を「低」から「不確実」に引き上げた",
+    "高度な攻撃者によるモデルの重みの盗難を、今の対策では防げるとは考えていないという",
+    "次期フロンティアモデルの事前学習を1月まで延期し、新モデルを研究に使う前に14日間待つ試みも始めた"
+   ],
+   "lines": [
+    {
+     "say": "アンソロピックが、エーアイがエーアイの研究開発を自動化するリスクの評価を、「低」から「不確実」に引き上げました。",
+     "show": "リスク評価を「不確実」に"
+    },
+    {
+     "say": "いちばんの理由はセキュリティで、高度な攻撃者からモデルを守りきれるとは考えていないそうです。",
+     "show": "最大の理由はセキュリティ"
+    },
+    {
+     "say": "対策として、次のモデルの事前学習を一月まで延期するとのことです。慎重な姿勢が伝わってきますね。",
+     "show": "次期モデルの学習を1月まで延期"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+    "site": "ITmedia NEWS",
+    "description": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/13/2000003981/10014552/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "AI機器の発表を延期",
+   "points": [
+    "2026年の発表はなし",
+    "アイブ氏と共同開発",
+    "リーク記事の自粛を要請"
+   ],
+   "details": [
+    "オープンAIのアルトマンCEOは、開発中のAIデバイスを2026年に発表することはないという方針を示した",
+    "デバイスは元アップルのデザイナー、ジョナサン・アイブ氏と組んで開発している",
+    "アルトマン氏は記者会見で、今後リーク情報が出回っても記事にしないでほしいと話した"
+   ],
+   "lines": [
+    {
+     "say": "続いては、オープンエーアイのエーアイデバイスの話題です。",
+     "show": "オープンAIのAIデバイス"
+    },
+    {
+     "say": "アルトマンシーイーオーが、開発中のデバイスを二千二十六年には発表しない方針を示しました。",
+     "show": "2026年内の発表はなし"
+    },
+    {
+     "say": "アルトマンさんは、サプライズを届けさせてほしいと話していて、本当にクールなデバイスだそうです。",
+     "show": "「サプライズを届けさせて」"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+   "link": {
+    "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+    "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+    "site": "GIGAZINE",
+    "description": "OpenAIはiPhoneのデザインなども手がけたことで知られるジョナサン・アイブ氏と組んでAIデバイスを開発しており、一時は2026年内にお披露目される計画となっていましたが、サム・アルトマンCEOが計画を翻して「2026年に発表することはない」という方針を示したことがわかりました。",
+    "image": "https://i.gzn.jp/img/2026/12/12/openai-hardware-will-not-reveal-in-2026/00_m.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "ジェミニライブが刷新",
+   "points": [
+    "話しながら文字も入力",
+    "音声で割り込みも可能",
+    "アンドロイドとアイオーエスで"
+   ],
+   "details": [
+    "グーグルはジェミニアプリ内のジェミニライブの新しいデザインを展開している",
+    "ライブを続けたまま、文字で質問を入力でき、回答の読み上げ中に声で割り込むこともできる",
+    "土曜日の時点で、確認したすべてのアンドロイドとアイオーエスの端末に表示されていたという"
+   ],
+   "lines": [
+    {
+     "say": "最後は、グーグルのジェミニライブが新しいデザインになったというニュースです。",
+     "show": "ジェミニライブが新デザインに"
+    },
+    {
+     "say": "音声で会話したまま、文字で質問を打ち込めるようになりました。",
+     "show": "話しながら文字でも質問"
+    },
+    {
+     "say": "アンドロイドとアイオーエスの端末で、広く展開が始まっているそうです。",
+     "show": "AndroidとiOSで展開"
+    }
+   ],
+   "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+   "link": {
+    "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+    "title": "Gemini Live redesign now lets you talk and type in real time",
+    "site": "9to5Google",
+    "description": "Besides a new model and icon, Google is now rolling out a redesign of Gemini Live inside the Gemini app...",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gemini-live-4.jpg?quality=82&strip=all&resize=1200,628",
+    "icon": "https://9to5google.com/wp-content/uploads/sites/4/2017/03/favicon-bg-none-face-white.png?w=180"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、エーアイの安全への備え、新しいデバイスの行方、身近なアプリの進化をお届けしました。",
+   "show": "AIの安全、新デバイス、アプリの進化"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
