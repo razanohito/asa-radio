@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 79.18,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.027,
+   "show": "あさAIラジオです。12月15日火曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.277,
+   "end": 7.378,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.178,
+   "end": 14.354,
+   "show": "Google「Geminiエージェント」発表",
+   "part": 1
+  },
+  {
+   "start": 14.604,
+   "end": 23.98,
+   "show": "まず米・加・豪・韓で、日本は未対応",
+   "part": 1
+  },
+  {
+   "start": 24.23,
+   "end": 31.131,
+   "show": "Gemini Liveは日本語でも順次",
+   "part": 1
+  },
+  {
+   "start": 31.931,
+   "end": 38.321,
+   "show": "OpenAI、声でPCを操作「Skydive」",
+   "part": 2
+  },
+  {
+   "start": 38.571,
+   "end": 42.859,
+   "show": "最速で1分間に300回クリック",
+   "part": 2
+  },
+  {
+   "start": 43.109,
+   "end": 48.431,
+   "show": "月100ドルのプランで週5時間",
+   "part": 2
+  },
+  {
+   "start": 49.231,
+   "end": 56.549,
+   "show": "Sakana AI「Sakana Code」公開",
+   "part": 3
+  },
+  {
+   "start": 56.799,
+   "end": 61.684,
+   "show": "まずmacOS向け、グラフ作成も",
+   "part": 3
+  },
+  {
+   "start": 61.934,
+   "end": 67.779,
+   "show": "先着5000アカウントに10ドル分",
+   "part": 3
+  },
+  {
+   "start": 68.579,
+   "end": 74.254,
+   "show": "エージェントの話題がそろった一日",
+   "part": 4
+  },
+  {
+   "start": 74.504,
+   "end": 78.184,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.178
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.178,
+   "end": 31.931
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.931,
+   "end": 49.231
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.231,
+   "end": 68.579
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 68.579,
+   "end": 79.18
+  }
+ ],
+ "made_at": "2026-12-15T14:18:49"
 }
