@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "lang": "ja",
+ "title": "ハシコープに不正アクセス、注意呼びかけ",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月十五日火曜日、おはようございます。",
+   "show": "あさテックラジオです。12月15日火曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ハシコープに不正侵入",
+   "points": [
+    "社内CIで悪意ある活動",
+    "HCP Terraformも停止",
+    "利用者に対策を推奨"
+   ],
+   "details": [
+    "IBM傘下のHashiCorpは12月7日、社内の開発用CIシステムで悪意ある活動の可能性を発見。署名鍵の漏えいや製品が侵害された証拠は今のところない",
+    "12月9日には、クラウドサービス「HCP Terraform」への不正アクセスも発表。サービスは停止し、影響を受けた一部の顧客に通知した",
+    "ログの確認、自動アップグレードの一時停止、公式チャネルからのプロバイダー取得などを推奨している"
+   ],
+   "lines": [
+    {
+     "say": "ハシコープが、社内の開発システムで、悪意のある活動を見つけたと発表しました。",
+     "show": "HashiCorp、社内システムで不正な活動"
+    },
+    {
+     "say": "さらに、クラウドサービスのテラフォームにも不正アクセスがあり、サービスを止めて調べています。",
+     "show": "HCP Terraformは停止して調査中"
+    },
+    {
+     "say": "今のところ製品が改ざんされた証拠はないものの、自動アップグレードを一時止めることなどを勧めています。",
+     "show": "自動アップグレードの一時停止を推奨"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/",
+    "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知　ユーザーに設定や監視の強化呼びかけ",
+    "site": "ITmedia NEWS",
+    "description": "",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004033/10014769/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "スターシップ16回目",
+   "points": [
+    "20日にも打ち上げ",
+    "エンジン停止を1秒早く",
+    "ブースター回収を重視"
+   ],
+   "details": [
+    "スペースXは、スターシップの16回目の飛行を、規制当局の承認を前提に12月20日にも行うと発表した",
+    "前回はブースターの燃料が足りず回収できなかったため、メインエンジンの停止を前回より1秒早い2分18秒にする",
+    "搭載するスターリンクV3衛星は、前の2回より2基少ない24基。21日と22日にも予備の機会がある"
+   ],
+   "lines": [
+    {
+     "say": "続いては宇宙の話題です。スペースエックスが、大型ロケット、スターシップの十六回目の飛行を、二十日にも行うと発表しました。",
+     "show": "Starship 16回目、20日にも"
+    },
+    {
+     "say": "前回は燃料が足りず、一段目のブースターを回収できなかったため、エンジンを止めるのを一秒早めます。",
+     "show": "エンジン停止を1秒早めて燃料を確保"
+    },
+    {
+     "say": "フルパワーのエンジンは、一秒で二十五トンもの推進剤を使うので、一秒でも大きな違いになるそうです。",
+     "show": "1秒で推進剤25トンを消費"
+    }
+   ],
+   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+   "link": {
+    "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+    "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+    "site": "Ars Technica",
+    "description": "The booster is meant to land with tiny residuals.\"",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  },
+  {
+   "label": "Xboxアプリが高速に",
+   "points": [
+    "ラストで書き直し",
+    "起動は1.7秒",
+    "メモリ70%削減"
+   ],
+   "details": [
+    "マイクロソフトの小さなチームが、Windows標準の「XBOX PC アプリ」をプログラミング言語Rustで書き直した",
+    "開発版は1.7秒で起動でき、メモリ使用量は70％減った。まだテスト中とのこと",
+    "XBOX Insider Programに参加し、XBOX Labsのオプションを有効にすると先行して使える"
+   ],
+   "lines": [
+    {
+     "say": "次は、パソコン用のエックスボックスアプリが、ラストという言語で書き直され、とても速くなったという話題です。",
+     "show": "XBOX PCアプリをRustで書き直し"
+    },
+    {
+     "say": "開発版は一・七秒で起動し、メモリの使用量も七十パーセント減ったそうです。",
+     "show": "起動1.7秒、メモリ70%削減"
+    },
+    {
+     "say": "まだテスト中ですが、インサイダープログラムに参加すると、先に試せます。",
+     "show": "Insider Programで先行利用可"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261215-xbox-pc-app/",
+   "link": {
+    "url": "https://gigazine.net/news/20261215-xbox-pc-app/",
+    "title": "PC用のXBOXアプリがRustで書き直されて爆速化、2秒以内に起動できてメモリ使用量も70％削減",
+    "site": "GIGAZINE",
+    "description": "Microsoftが「XBOX PC アプリ」の改善を進めており、開発版では起動の高速化やメモリ使用量の大幅な削減が達成されています。",
+    "image": "https://i.gzn.jp/img/2026/12/15/xbox-pc-app/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、開発ツールのセキュリティ、ロケットの改良、アプリの高速化の話題でした。",
+   "show": "セキュリティ、ロケット、アプリ高速化"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0
+}

@@ -1,0 +1,173 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "lang": "ja",
+ "title": "Meetのホーム画面がダークモードに対応",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月十五日火曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月15日火曜日、おはようございます。"
+  },
+  {
+   "say": "今日は四本のニュースをお届けします。",
+   "show": "今日は4本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ミートにダークモード",
+   "points": [
+    "外観を3種から選べる",
+    "次の会議が上に表示",
+    "参加者にメールやチャット"
+   ],
+   "details": [
+    "ウェブ版Meetの設定に「外観」が加わり、ブラウザに合わせる、ダーク、ライトの3つから選べる。通話中の画面は常にダーク",
+    "ホーム画面の予定は、進行中と次の会議が上に、過去の会議が下に並ぶ。管理者の設定はない",
+    "会議カードのその他メニューから、参加者にメールやチャットを送れる。チャットはGoogle Chatが有効な場合のみ。即時リリースは12月14日、計画的リリースは1月4日から順次"
+   ],
+   "lines": [
+    {
+     "say": "グーグルミートのウェブ版で、ホーム画面などをダークモードにできるようになります。",
+     "show": "Meetのウェブ版にダークモード"
+    },
+    {
+     "say": "ホーム画面の予定は、これからの会議が上に並ぶようになり、探しやすくなります。",
+     "show": "次の会議が予定の上に表示"
+    },
+    {
+     "say": "会議のカードから、参加者へメールやチャットも送れるので、遅れそうなときに便利ですね。",
+     "show": "参加者へメールやチャットを送信"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+    "title": "Google Workspace Updates: Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "カレンダーで別の時差",
+   "points": [
+    "一時的に別の時間帯で表示",
+    "設定は変えずに済む",
+    "タブを閉じると元に戻る"
+   ],
+   "details": [
+    "ウェブ版カレンダーで、メインのタイムゾーン設定を変えずに、予定を別のタイムゾーンで一時的に表示できる",
+    "タイムゾーン欄のプラスボタンから好きなタイムゾーンを探せる。空きがあれば2つ目、3つ目のタイムゾーンとして自動で保存される",
+    "表示はタブを閉じるか再読み込みすると元に戻る。管理者の設定はなく、12月11日から長めの期間で順次展開。個人アカウントも対象"
+   ],
+   "lines": [
+    {
+     "say": "続いては、カレンダーです。メインのタイムゾーンを変えずに、予定を別のタイムゾーンで一時的に見られるようになります。",
+     "show": "カレンダーを別のタイムゾーンで表示"
+    },
+    {
+     "say": "これまでは設定を変える必要があり、通知などにも影響していました。",
+     "show": "これまでは設定の変更が必要"
+    },
+    {
+     "say": "タブを閉じれば元に戻るので、海外の同僚の一日を確かめたいときに気軽に使えますね。",
+     "show": "タブを閉じると自動で元通り"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+    "title": "Google Workspace Updates: Easily view your Google Calendar in another time zone",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhztTsSSPrzsDiP2IhF2Y76mv0COjLDKqDh_IP041h3vBAgaLL1jax3kfKGTNg-mhNR6y5eWZBzThrNzJK24a0-XDBlMnUvqTvt-w8GaollVRo0EqaK9HRavafpKgsrnF8cLW2hNBvSe4FCIUsOIhVRZMAugczQgVtZXgFPCkX6VoIebHBKFDgPzq5wy3k/w1200-h630-p-k-no-nu/Easily%20view%20your%20Google%20Calendar%20in%20another%20time%20zone%20-%207454.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "スタジオに承認ステップ",
+   "points": [
+    "手順ごとに自分の承認",
+    "独自ラベルで自動実行",
+    "ウェブフックにヘッダー"
+   ],
+   "details": [
+    "Workspace Studioのフローで、手順ごとに「My approval required」をオンにすると、自分が承認するまで実行が止まる。初期設定はオフ",
+    "「メールを受け取ったとき」の開始条件で、自分で作ったGmailのラベルを選べる。フィルタで自動でラベルが付いたときだけ動く",
+    "ウェブフックの手順に独自のヘッダーを最大50行追加できる。既存の管理コンソールの設定に従い、既定はオフ。Business Starter以上などが対象"
+   ],
+   "lines": [
+    {
+     "say": "次は、自動化ツールのワークスペーススタジオです。手順ごとに、自分の承認がないと実行しない設定ができるようになりました。",
+     "show": "Workspace Studio、手順ごとに承認"
+    },
+    {
+     "say": "ジーメールで自分が作ったラベルを、フローを動かすきっかけにも使えます。",
+     "show": "Gmailの独自ラベルで起動"
+    },
+    {
+     "say": "外部のサービスへ送るウェブフックにも、認証などのヘッダーを追加できます。管理者の方は、既存の設定を確認してくださいね。",
+     "show": "ウェブフックにヘッダーを追加"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+    "title": "Google Workspace Updates: More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifW8iD1aHyptZLJIjai-X3HwC1gnf5tQBKHpZGWHGul5KzmBO-_CoFjnyVm7yJ_2hi-3ucgKF-syPCYxaaz3RrZbwSdhjpAhDrwUuicRWFa0FQXkZwWaLuJrXwZjHOZD30h_9rdwEovNJp0YS2cIG4zC9zxNqHJLG8fX1L_lEuHljgLbw0rHgkob9zeXc/w1200-h630-p-k-no-nu/More%20control%20over%20Workspace%20Studio%20flows%20with%20per-step%20approvals,%20custom%20Gmail%20label%20triggers,%20and%20webhook%20headers%20-%207448%20-%201.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "会議室を階や設備で検索",
+   "points": [
+    "階で絞り込み",
+    "設備でも検索できる",
+    "管理者は設定の確認を"
+   ],
+   "details": [
+    "ウェブ版カレンダーで会議室を探すとき、建物の階や、管理者が登録した設備（ホワイトボードなど）で絞り込み・検索できる",
+    "建物と会議室を設定済みの組織では初期設定でオン。別の管理者設定は不要",
+    "独自の設備を名前で出すには、管理コンソールで、ユーザーに表示する設備としてカテゴリを「その他」にしておく。Business Starter以上などが対象"
+   ],
+   "lines": [
+    {
+     "say": "最後は、カレンダーで会議室を探すとき、建物の階や、ホワイトボードなどの設備で絞り込めるようになります。",
+     "show": "会議室を階や設備で絞り込み"
+    },
+    {
+     "say": "建物と会議室を設定している組織では、最初からオンになります。",
+     "show": "設定済みの組織では自動でオン"
+    },
+    {
+     "say": "独自の設備を名前で出すには、管理コンソールでの登録の仕方を確かめておきましょう。",
+     "show": "管理者は設備の登録を確認"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html",
+    "title": "Google Workspace Updates: More filter and search options for meeting rooms in Google Calendar",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiej176w4KiFLrNeFQf0jSNuxPFNX2P0TXD-GqzjMUAZfJS-2OpJq2utUloMhDIWUH3yfX2H77Z_6NZDO3Oeq1xGL2hjlPaUAe6KFhq2wfNf-qiTZ7NNNxalyYWcyBEBAvcpei0-_NE4Xw-JtIR68t4Hm-ZV_uOj353BRRiHOwEgnkilqUZNrrhub4u1Z8/w1200-h630-p-k-no-nu/More%20filter%20and%20search%20options%20for%20meeting%20rooms%20in%20Google%20Calendar%20-%207422.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ミートとカレンダーの使いやすさ、そして自動化ツールの安全な使い方の話題でした。",
+   "show": "Meet、カレンダー、Workspace Studio"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0
+}
