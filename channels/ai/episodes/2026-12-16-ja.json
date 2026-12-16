@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 84.44,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.272,
+   "show": "あさAIラジオです。12月16日水曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.522,
+   "end": 7.623,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.423,
+   "end": 12.082,
+   "show": "Google、音楽生成AI「Lyria 4」公開",
+   "part": 1
+  },
+  {
+   "start": 12.332,
+   "end": 19.692,
+   "show": "区間ごとに設計、最長5分の曲",
+   "part": 1
+  },
+  {
+   "start": 19.942,
+   "end": 27.206,
+   "show": "鼻歌から作曲、電子透かし入り",
+   "part": 1
+  },
+  {
+   "start": 28.006,
+   "end": 34.534,
+   "show": "Mac版Geminiの「computer use」が無料に",
+   "part": 2
+  },
+  {
+   "start": 34.784,
+   "end": 43.488,
+   "show": "日本も対象、英語で段階的に",
+   "part": 2
+  },
+  {
+   "start": 43.738,
+   "end": 49.125,
+   "show": "仮想画面で作業、自分の画面は自由",
+   "part": 2
+  },
+  {
+   "start": 49.925,
+   "end": 58.287,
+   "show": "METR、AIの「隠す力」と「見抜く力」を調査",
+   "part": 3
+  },
+  {
+   "start": 58.537,
+   "end": 64.905,
+   "show": "新しいほど隠すのが上手に",
+   "part": 3
+  },
+  {
+   "start": 65.155,
+   "end": 73.017,
+   "show": "監視役のAIも検出力が向上",
+   "part": 3
+  },
+  {
+   "start": 73.817,
+   "end": 79.513,
+   "show": "音楽AI、PC操作、AI監視の研究",
+   "part": 4
+  },
+  {
+   "start": 79.763,
+   "end": 83.443,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.423
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.423,
+   "end": 28.006
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.006,
+   "end": 49.925
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.925,
+   "end": 73.817
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.817,
+   "end": 84.44
+  }
+ ],
+ "made_at": "2026-12-16T14:20:47"
 }
