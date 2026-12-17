@@ -1,0 +1,69 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-17",
+ "lang": "ja",
+ "title": "新モンスター、海外攻略サイトの評価",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月十七日木曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月17日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は一本のニュースをお届けします。",
+   "show": "今日は1本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "スターシップの評価",
+   "points": [
+    "海外攻略サイトが評価を公開",
+    "星5はハダルを推す",
+    "星4はカロンとハイペリオン"
+   ],
+   "details": [
+    "海外の攻略サイト「SW Starters」が12月14日、スターシップコマンドーとスターシップオペレーターの解説を出した",
+    "筆者は水のコマンドー、ハダルを「今は5体で一番」とし、3つ目のスキルで最大体力の最大50%分のダメージを与えるとしている",
+    "星4では、速度19%のリーダーを持つ闇のカロンと、スタンを受けない光のハイペリオンを推している"
+   ],
+   "lines": [
+    {
+     "say": "新モンスター、スターシップの二体について、海外の攻略サイトが解説を出しました。",
+     "show": "スターシップ2体、海外攻略サイトの解説"
+    },
+    {
+     "say": "攻略サイトの筆者は、星五なら水のハダルが今は一番、と評価しています。",
+     "show": "星5は水のハダルが一番と評価"
+    },
+    {
+     "say": "星四では、速度リーダーを持つ闇のカロンと、スタンを受けない光のハイペリオンを推しているそうです。",
+     "show": "星4は闇カロンと光ハイペリオン"
+    },
+    {
+     "say": "特別召喚は一月三日まで。あくまで一つのサイトの意見なので、参考にしてみてくださいね。",
+     "show": "特別召喚は1月3日まで"
+    }
+   ],
+   "url": "https://swstarters.com/guides/summoners-war-starship-commando-operator-guide/",
+   "link": {
+    "url": "https://swstarters.com/guides/summoners-war-starship-commando-operator-guide/",
+    "title": "Starship Commando and Starship Operator Guide (December 2026), Who to Summon",
+    "site": "SW Starters",
+    "description": "Starship Commando and Starship Operator Guide (December 2026), Who to Summon. Last updated December 14, 2026. (Unofficial guide site; ratings are the author's opinion.)\nThe two families were added in ",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、新モンスターの、海外の攻略サイトでの評価をお届けしました。",
+   "show": "新モンスターの海外での評価"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0
+}
