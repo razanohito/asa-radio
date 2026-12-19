@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-19",
+ "channel": "summoners",
+ "name": "サマナ朝通信",
+ "news": {
+  "topic": "スマホゲーム『サマナーズウォー: Sky Arena』（と関連タイトル）のアップデート、イベント、コラボ、eスポーツ大会（SWC）などの新しい話題",
+  "count": 3,
+  "min": 1,
+  "hours": 168,
+  "caster_name": "せんぱい",
+  "persona": "サマナーズウォーにくわしい、面倒見のいい先輩キャラの女の子（ゆっくり解説の解説役）",
+  "tone": "明るく、頼れる先輩らしく。事実はていねいに",
+  "farewell": "それでは今日も、よいサマナーライフを。",
+  "pick_rules": [
+   "新キャラ（新モンスター）、二次覚醒、バランス調整、イベント、コラボ、アップデート、SWCを優先する",
+   "公式の発表（お知らせ・パッチノート・運営の投稿）に加えて、海外コミュニティ（Reddit）、YouTube の攻略動画、海外の攻略サイト・ブログも選んでよい",
+   "公式でない情報は、出どころがはっきりしていて、中身が本文（動画なら概要欄）に書いてあるものだけ。データ解析のリーク、根拠のないうわさは選ばない",
+   "同じ新キャラの話題は、公式と攻略情報をまとめて1本にする"
+  ],
+  "write_rules": [
+   "英語や韓国語の記事・動画も、日本語で話す",
+   "公式でない情報は「海外のコミュニティでは」「攻略動画では」など、出どころを言ってから話す。評価は誰の意見かを言い、断定しない",
+   "ゲーム内の名前（モンスター名・コンテンツ名）は、日本版の正式な表記がわからなければ、記事の表記をカタカナにする",
+   "番組は非公式のファン番組なので、運営の代弁はしない"
+  ],
+  "web_search": {
+   "queries": [
+    "Summoners War new monster",
+    "Summoners War patch notes",
+    "Summoners War update",
+    "Summoners War collab",
+    "Summoners War reddit official announcement",
+    "Summoners War SWC",
+    "서머너즈 워 신규 몬스터",
+    "サマナーズウォー 新モンスター"
+   ]
+  }
+ },
+ "candidates": [
+  {
+   "title": "『ARES: THE IRON VANGUARD』、ソロプレイコンテンツ「ボスチャレンジ」が登場！",
+   "url": "https://prtimes.jp/main/html/rd/p/000001054.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像1: https://prtimes.jp/i/9066/1054/resize/d9066-1054-da094c2735b29854f411-0.jpg ]\nまずはゲームをダウンロード！\n▼App Store\nhttps://apps.apple.com/jp/app/ares-the-iron-vanguard/id6755576582\n▼Goog...",
+   "published": "2026-12-17T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000001054.000009066.html",
+    "title": "『ARES: THE IRON VANGUARD』、ソロプレイコンテンツ「ボスチャレンジ」が登場！",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月17日 14時00分）『ARES: THE IRON VANGUARD』、ソロプレイコンテンツ「ボスチャレンジ」が登場！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1054/9066-1054-5009c845dbd0f980ccd823ceb933a5f1-1672x941.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://apps.apple.com/jp/app/ares-the-iron-vanguard/id6755576582\nhttps://play.google.com/store/apps/details?id=com.com2usholdings.agwiv.android.google.global.normal\nhttps://aresglobal.com2us.com/ja?r=p1\nhttps://store.steampowered.com/app/5366290/ARES_THE_IRON_VANGUARD/\n株式会社Com2uS Japanは、SECONDDIVEが開発し、Com2uS HoldingsがサービスするスタイリッシュアクションRPG『ARES: THE IRON VANGUARD』にて、新コンテンツ「ボスチャレンジ」や成長支援システム「司令部補給」を追加するアップデートを実施したことをお知らせいたします。\n「ボスチャレンジ」は、従来の「フィールドボス」とは異なり、自分の好きなタイミングで「フィールドボス」とのバトルを楽しめるソロPvEコンテンツです。\n新ボス「災禍の魔獣・ヴルカヌス」を含む5体のボスが登場し、それぞれ7段階の難易度が用意されています。\n5分間の制限時間の中で、ボスの得意属性や弱点属性を見極め、戦況に応じてリアルタイムにスーツを切り替える戦略的なバトルをお楽しみいただけます。\nまた、ボスごとに1日1回、段階報酬やボス専用報酬を獲得できます。\nあわせて、プレイ時間の負担を軽減する成長支援システム「司令部補給」を追加いたしました。\nゲームにログインしていない間に補給ボックスが自動的に集まり、次にログインした際に最大28個のボックスをまとめて受け取れます。\nボックスからは、ガーディアンランクに応じて経験値や「ゴールド」をはじめ、「スーツ」や「オペレーター」の育成に役立つアイテムなど、さまざまな報酬が手に入ります。\nさらに、クリスマスシーズンに合わせたイベントも開催いたします。\nゲーム内の拠点「ガーディアンタワー」には、クリスマスツリーやプレゼントボックス、イルミネーションなどの装飾が施され、クリスマスならではの雰囲気を演出しています。\n「ホリデーログイン」イベントでは、期間中に合計7日間ゲームにログインすることで、「スーツ召喚チケット」計100枚を獲得できます。\nそのほか、イベントダンジョンで獲得した「クリスマスの印」は、「ウィンター・ワンダーランド交換センター」にて「トナカイの見た目ボックス」や「スノーマンヘルメット」などのアイテムと交換可能です。\n今回のアップデートに関する詳細は、公式サイトや公式Discordでご確認いただけます。\n□『ARES: THE IRON VANGUARD』公式サイト\nhttps://aresglobal.com2us.com/\n□『ARES: THE IRON VANGUARD』公式Discord\nhttps://discord.gg/yHUYPKRFU4\n□『ARES: THE IRON VANGUARD』公式Facebook\nhttps://www.facebook.com/ARES.OFFICIAL.EN\n□ Com2uS Holdings公式サイト\nhttps://holdings.com2us.com/ja\n■『ARES: THE IRON VANGUARD』とは\n『ARES: THE IRON VANGUARD』は、リアルタイムでスーツを切り替える「スーツチェンジ」システムで敵を攻略するSFアクションRPGです。\n『ARES: THE IRON VANGUARD』 iOS版\n権利表記：(C) Com2uS Holdings Corporation\nhttps://apps.apple.com/jp/app/ares-the-iron-vanguard/id6755576582\n『ARES: THE IRON VANGUARD』 Android版\n対応OS： Android OS 8.0 以降\n権利表記：(C) Com2uS Holdings Corporation\nhttps://play.google.com/store/apps/details?id=com.com2usholdings.agwiv.android.google.global.normal\n『ARES: THE IRON VANGUARD』 PC版\n対応OS： Windows 10（64bit） 以降\n権利表記：(C) Com2uS Holdings Corporation\nhttps://aresglobal.com2us.com/ja?r=p1\nhttps://store.steampowered.com/app/5366290/ARES_THE_IRON_VANGUARD/\n※Apple、Apple ロゴ、iPhone、およびiPod touch は米国その他の国で登録された Apple Inc. の商標です。App StoreはApple Inc. のサービスマークです。\n※Google Play および Google Play ロゴは、Google LLCの商標です。\nぜひ、『ARES: THE IRON VANGUARD』をプレイしてください。\n今後とも「Com2uS Holdings」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "How To Summoners War Sky Arena tier list (December 2026) By Cristina Mesesan",
+   "url": "https://www.pocketgamer.com/summoners-war/tier-list/",
+   "summary": "",
+   "published": "2026-12-17T01:25:00+00:00",
+   "source": "www.pocketgamer.com",
+   "link": {
+    "url": "https://www.pocketgamer.com/summoners-war/tier-list/",
+    "title": "Summoners War Sky Arena tier list (December 2026)",
+    "site": "www.pocketgamer.com",
+    "description": "There are thousands of monsters to choose from across this deeply complex RPG, so why not let our Summoners War Sky Arena tier list guide you through the best ones?",
+    "image": "https://media.pocketgamer.com/artwork/na-28963-1764860847/summoners-war-sky-arena-tier-list-header.jpg",
+    "icon": "https://static.steelserve.com/static.pocketgamer.com/img/general/PocketGamer-PG-app-icon-256x.png"
+   },
+   "body": "There are thousands of monsters to choose from across this deeply complex RPG, so why not let our Summoners War Sky Arena tier list guide you through the best ones?\nUpdated on December 17th, 2026 - Version: 9.4.3 - Added: Starship Commando, Starship Operator\nThere are plenty of heroes you'll get in Summoners War, but do you really know which are the best? I mean, really, really know - since there are thousands to choose from.\nIn a similar style we've had in SW Lost Centuria and Chronicles, these heroes can belong to different elements. It's a lot to take in, I know - even more so if you're new. That's why this Summoners War: Sky Arena tier list ranks every single hero of 6-star rarity.\nNow, should you focus on lower rarity heroes?\nThe short answer is no - I don't think you should.\nI already mentioned that there are THOUSANDS of monsters, and you will get them eventually. Upgrading all of them is virtually impossible, unless you have endless resources (redeem the latest Summoners War codes for some free summons!), so the next best thing is to focus on your strongest ones.\nSummoners War Sky Arena tier list - divided by element\nOn the following pages, you will find a complete tier list for all the 6-star monsters, divided by element. There are five elements, so feel free to check the following pages if you're looking for one in particular.\nThat's it for our Summoners War Sky Arena tier list for now - rest assured, we'll keep this updated regularly each time the meta changes. In the meantime, why not have a look at our Overfield tier list and Magic Journey: War of Heroes tier list too? Download now! Summoners War: Sky Arena"
+  },
+  {
+   "title": "新作MMORPG『ヴェンデッタ2』、App Store／Google Playにて事前登録開始！",
+   "url": "https://prtimes.jp/main/html/rd/p/000001055.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像: https://prtimes.jp/i/9066/1055/resize/d9066-1055-c0e34820739c56c4a0c4-0.png ]\n事前登録はコチラ！\n▼App Store\nhttps://apps.apple.com/jp/app/%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%87%E3%83%83%E3%82%...",
+   "published": "2026-12-17T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000001055.000009066.html",
+    "title": "新作MMORPG『ヴェンデッタ2』、App Store／Google Playにて事前登録開始！",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月17日 13時00分）新作MMORPG『ヴェンデッタ2』、App Store／Google Playにて事前登録開始！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1055/9066-1055-4c0911825abfaea2297b8e5b92c01b45-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://apps.apple.com/jp/app/%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%87%E3%83%83%E3%82%BF2/id6776575982\nhttps://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal\n株式会社Com2uS Japanは、新作MMORPG『ヴェンデッタ2』の事前登録をApp StoreおよびGoogle Playにて開始し、公式事前登録サイトをオープンしたことをお知らせいたします。\n『ヴェンデッタ2』は、UTPlus Interactiveが開発し、Com2uS HoldingsがサービスするMMORPG『ヴェンデッタ』の後継作です。\n前作『ヴェンデッタ』は、20人対20人で繰り広げられる大規模占領戦など、爽快感あふれるバトルで人気を集め、現在も多くのユーザーに親しまれているタイトルです。\n『ヴェンデッタ2』では、前作ならではのバトルの爽快感を受け継ぎながら、プレイスタイルやライフスタイルに合わせて楽しめるゲームシステムを取り入れています。\nユーザーは、「アスバルド」を舞台に、ストーリーに沿って冒険を進めながら、バトルや装備の強化を楽しめます。\nパーティーやギルドのメンバーが集まるのを待つ必要がなく、自分の好きなタイミングで冒険を始められるほか、ログイン時間の異なる仲間との協力プレイも可能です。\n本作の大きな特徴のひとつが、冒険をサポートするパートナー「エコー」の存在です。\n決められた狩場で戦闘を繰り返す従来の自動狩りとは異なり、「エコー」はユーザーが設定した目標に応じて、キャラクターの育成やアイテムの収集をサポートします。\n欲しい装備の獲得や強化、製作などの目標を設定することで、必要な素材を収集したり、設定したスケジュールに沿ってフィールドとダンジョンを行き来しながら狩りを続けたりすることが可能です。\nまた、ゲームにログインしていない間も、キャラクターは「幻影」となって活動を続け、次回ログイン時には獲得した報酬を活用して次の挑戦に備えられます。\n報酬の受け取りや装備の整理が必要なタイミングも知らせてくれるため、繰り返し作業の負担を抑えながら、冒険や育成を進められるのも本作の特徴です。\n事前登録にご参加いただいた方には、リリース後に「スキン召喚券」と「マウント召喚券」をプレゼントいたします。\nそれぞれの召喚券を使用することで、クラスに合ったスキン1種とマウント（乗り物）1種を獲得できます。\n『ヴェンデッタ2』は、モバイルおよびPC向けに、日本語、英語、韓国語、中国語（簡体字・繁体字）の5言語に対応してリリースする予定です。\nゲームに関する詳細は、公式事前登録サイトや公式Discordからご確認ください。\nhttps://asvald.com2us.com/ja?r=p1\n□『ヴェンデッタ2』公式Discord（※Discordサーバーでは海外向けタイトル名『ASVALD: THE UNSEEN』が表示されます）\nhttps://discord.com/invite/SMYkkmJ7WV\n□ Com2uS Holdings公式サイト\nhttps://holdings.com2us.com/ja\n□ UTPlus Interactive公式サイト\nhttps://www.utplus.co.kr/en\nぜひ、『ヴェンデッタ2』の事前登録にご参加ください。\n今後とも「Com2uS Holdings」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "Buff, Nerf, or Nothing: Lydia",
+   "url": "https://www.youtube.com/shorts/pIrxWxfruyk",
+   "summary": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire",
+   "published": "2026-12-18T15:30:06+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/pIrxWxfruyk",
+    "title": "Buff, Nerf, or Nothing: Lydia",
+    "site": "YouTube",
+    "description": "Download Summoners War for free. Look out for more content from #SummonersWar on our social media accounts!Discord - https://discord.gg/an7KckMFacebook -  ht...",
+    "image": "https://i.ytimg.com/vi/pIrxWxfruyk/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCJevK7gor_jUdcja1p_SZvf-Getg",
+    "icon": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico"
+   },
+   "body": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire"
+  },
+  {
+   "title": "新作ターン制RPG『桃源暗鬼 Crimson Inferno』、App StoreのストラテジージャンルDLランキングで1位を達成！",
+   "url": "https://prtimes.jp/main/html/rd/p/000001052.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像1: https://prtimes.jp/i/9066/1052/resize/d9066-1052-f0fd3fcb77d575f5a9ed-1.jpg ]\nダウンロードはコチラ！\n□App Store\nhttps://apps.apple.com/jp/app/tougenanki/id6476490037\n□Google Play\nhttps://pl...",
+   "published": "2026-12-16T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000001052.000009066.html",
+    "title": "新作ターン制RPG『桃源暗鬼 Crimson Inferno』、App StoreのストラテジージャンルDLランキングで1位を達成！",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月16日 14時28分）新作ターン制RPG『桃源暗鬼 Crimson Inferno』、App StoreのストラテジージャンルDLランキングで1位を達成！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1052/9066-1052-fbc10efce98bdf6de442807726c11d9e-1600x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://apps.apple.com/jp/app/tougenanki/id6476490037\nhttps://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\nhttps://tougenanki-crimsoninferno.com/dmg\n□Google Play Games（PC版）\nhttps://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\n□animate Games Online\nhttps://animate-go.com/game/detail/tougenanki\n株式会社Com2uS Japanは、新作ターン制RPG『桃源暗鬼 Crimson Inferno』がApp StoreのストラテジージャンルのDLランキングで1位を達成したことをお知らせいたします。\n12月15日にサービスを開始した『桃源暗鬼 Crimson Inferno』が、12月16日時点でApp StoreのストラテジージャンルのDLランキングで1位を記録し、リリース直後からランキング上位に入りました。\n『桃源暗鬼 Crimson Inferno』は、TVアニメ『桃源暗鬼』をもとに開発されたターン制RPGです。\n鬼と桃太郎の対立を描くTVアニメの世界観やキャラクターたちを3Dグラフィックで表現し、キャラクターの個性を生かした迫力ある演出と、戦略性の高いターン制バトルを楽しめることが特徴です。\nリリースに向けてアニメファンやゲームユーザーの意見を幅広く取り入れ、ゲームの完成度向上に取り組んできました。\nTVアニメを見たことがない方でも世界観や物語を理解しやすいようストーリーの見せ方を工夫し、ファンの皆さまにも作品の魅力をゲームで感じていただけるよう、キャラクターの個性やTVアニメならではの演出を丁寧に再現しています。\n本作は、主人公「一ノ瀬四季」をはじめとする多彩なキャラクターを収集・育成し、それぞれの能力や特徴を生かした自分だけのパーティを編成できます。\nキャラクター固有の「血蝕解放」スキルによる迫力ある演出に加え、「戦闘部隊」と「援護部隊」の能力や特性を組み合わせることで、多彩な戦略を組み立てながらバトルに挑めます。\nまた、キャラクターごとにさまざまな成長要素が用意されており、育成を重ねながらパーティを強化していく楽しさも味わえます。\nストーリーコンテンツでは、TVアニメの印象的なシーンを再現したメインストーリーに加え、キャラクターごとのエピソードを描くサブストーリーをフルボイスで収録しています。\nゲームを進めながらキャラクターそれぞれの個性や関係性に触れることで、『桃源暗鬼』の世界観をより深く楽しむことができます。\n『桃源暗鬼 Crimson Inferno』は、App Store、Google Play、Google Play Games（PC版）、DMM GAMES（PC版）、animate Games Onlineの計5つのプラットフォームでサービス中です。\nモバイルとPCの両方に対応し、プレイスタイルや環境に合わせてお楽しみいただけます。\n『桃源暗鬼 Crimson Inferno』に関する詳しい情報やお知らせは、公式サイトまたは公式SNSにてご確認ください。\n□『桃源暗鬼 Crimson Inferno』公式サイト\nhttps://tougenanki-crimsoninferno.com\n□『桃源暗鬼 Crimson Inferno』公式X\nhttps://x.com/tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』公式YouTubeチャンネル\nhttps://www.youtube.com/@TougenAnkiGame\n□『桃源暗鬼 Crimson Inferno』TikTok\nhttps://www.tiktok.com/@tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』 公式LINE\nhttps://page.line.me/tougenanki_ci\n「週刊少年チャンピオン」（秋田書店）で人気連載中の漆原侑来による漫画作品。日本人なら誰もが知っている昔話「桃太郎」を題材に、鬼の血を引く者たちと桃太郎の血を引く者たちの争いを描く。コミックス累計部数は700万部突破 、2023年6月に「『桃源暗鬼』プロジェクト」が始動。第一弾として舞台『桃源暗鬼』、第二弾として TV アニメ『桃源暗鬼』、第三弾としてゲーム『桃源暗鬼 Crimson Inferno』が展開されている。\nサービス開始日：2026年12月15日(火)\n対応プラットフォーム：iOS／Android／Google Play Games(PC版)／DMM GAMES(PC版)／animate Games Online\n・AppStore URL：https://apps.apple.com/jp/app/tougenanki/id6476490037\n・Google Play URL：https://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\n・Google Play Games URL：https://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\n・DMM GAMES URL：https://tougenanki-crimsoninferno.com/dmg\n・animate Games Online URL：https://animate-go.com/game/detail/tougenanki\nぜひ、『桃源暗鬼 Crimson Inferno』をプレイしてください。\n今後とも「Com2uS」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "I Graded the Balance Patch with BenniSW",
+   "url": "https://www.youtube.com/shorts/jQr6TjawINE",
+   "summary": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire",
+   "published": "2026-12-17T15:30:36+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/jQr6TjawINE",
+    "title": "I Graded the Balance Patch with BenniSW",
+    "site": "YouTube",
+    "description": "Download Summoners War for free. Look out for more content from #SummonersWar on our social media accounts!Discord - https://discord.gg/an7KckMFacebook -  ht...",
+    "image": "https://i.ytimg.com/vi/jQr6TjawINE/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEB&rs=AOn4CLADp8OwLgxse9EpOc08x4WO1M4gZA",
+    "icon": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico"
+   },
+   "body": "Download Summoners War for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire"
+  },
+  {
+   "title": "『桃源暗鬼 Crimson Inferno』、本日12月15日リリース！スマホ・PCの5つのプラットフォームで配信開始",
+   "url": "https://prtimes.jp/main/html/rd/p/000001051.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像1: https://prtimes.jp/i/9066/1051/resize/d9066-1051-6bf587219716e9750859-0.jpg ]\nダウンロードはコチラ！\n□App Store\nhttps://apps.apple.com/jp/app/tougenanki/id6476490037\n□Google Play\nhttps://pl...",
+   "published": "2026-12-15T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000001051.000009066.html",
+    "title": "『桃源暗鬼 Crimson Inferno』、本日12月15日リリース！スマホ・PCの5つのプラットフォームで配信開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月15日 13時16分）『桃源暗鬼 Crimson Inferno』、本日12月15日リリース！スマホ・PCの5つのプラットフォームで配信開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1051/9066-1051-c3745dbd6ddab7a3f69e7c6bb0cf5e4d-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://apps.apple.com/jp/app/tougenanki/id6476490037\nhttps://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\nhttps://tougenanki-crimsoninferno.com/dmg\n□Google Play Games（PC版）\nhttps://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\n□animate Games Online\nhttps://animate-go.com/game/detail/tougenanki\n株式会社Com2uS Japanは、TVアニメ『桃源暗鬼』を基に開発した新作ターン制RPG『桃源暗鬼 Crimson Inferno』を本日12月15日にサービス開始したことをお知らせいたします。\n『桃源暗鬼 Crimson Inferno』は、鬼の血を引く者たちと桃太郎の血を引く者たちの対立を描くTVアニメ『桃源暗鬼』の世界観をゲームで表現した新作ターン制RPGです。\nTVアニメに登場するキャラクターや印象的なシーンを3Dグラフィックで再現し、迫力あるバトル演出と戦略性の高いターン制バトルを楽しめることが特徴です。\n本作には、主人公「一ノ瀬四季」をはじめ、それぞれ異なる個性や能力を持つ多彩なキャラクターが登場します。\nTVアニメで活躍するキャラクターたちを収集・育成し、それぞれの特徴を生かした自分だけのパーティを編成できます。\nキャラクターは、バトルでの役割によって「戦闘部隊」と「援護部隊」に分かれます。\n戦闘部隊は敵と直接戦い、援護部隊はバトルの外からスキルやステータス強化効果などで味方をサポートします。\n2つの部隊のキャラクターを組み合わせ、それぞれの能力や必殺技「インフェルノスキル」を生かしながら、多彩な戦略でバトルに挑むことができます。\nまた、TVアニメの印象的なシーンを3Dグラフィックで再現したメインストーリーや、キャラクターごとの物語を描くサブストーリーなど、TVアニメの世界観やキャラクターをより深く楽しめるストーリーコンテンツも用意しています。\n声優陣によるフルボイス演出とともに、キャラクターたちの新たな一面や、ゲームならではの物語をお楽しみいただけます。\n『桃源暗鬼 Crimson Inferno』は、App Store、Google Play、Google Play Games（PC版）、DMM GAMES（PC版）、animate Games Onlineの計5つのプラットフォームで同時にサービスを開始いたしました。\nモバイルとPCの両方に対応し、プレイスタイルや環境に合わせてゲームをお楽しみいただけます。\nサービス開始にあわせて、事前登録にご参加いただいた方には「事前登録SSR選択チケット」を配布するほか、「深紅石」「常時募集チケット」10枚、「ピックアップ募集チケット」10枚、「コイン」20万個など、さまざまなゲーム内アイテムを受け取ることができます。\n『桃源暗鬼 Crimson Inferno』に関する詳しい情報やお知らせは、公式サイトまたは公式SNSにてご確認ください。\n□『桃源暗鬼 Crimson Inferno』公式サイト\nhttps://tougenanki-crimsoninferno.com\n□『桃源暗鬼 Crimson Inferno』公式X\nhttps://x.com/tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』公式YouTubeチャンネル\nhttps://www.youtube.com/@TougenAnkiGame\n□『桃源暗鬼 Crimson Inferno』TikTok\nhttps://www.tiktok.com/@tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』 公式LINE\nhttps://page.line.me/tougenanki_ci\n「週刊少年チャンピオン」（秋田書店）で人気連載中の漆原侑来による漫画作品。日本人なら誰もが知っている昔話「桃太郎」を題材に、鬼の血を引く者たちと桃太郎の血を引く者たちの争いを描く。コミックス累計部数は700万部突破 、2023年6月に「『桃源暗鬼』プロジェクト」が始動。第一弾として舞台『桃源暗鬼』、第二弾として TV アニメ『桃源暗鬼』、第三弾としてゲーム『桃源暗鬼 Crimson Inferno』が展開されている。\nサービス開始日：2026年12月15日(火)\n対応プラットフォーム：iOS／Android／Google Play Games(PC版)／DMM GAMES(PC版)／animate Games Online\n・AppStore URL：https://apps.apple.com/jp/app/tougenanki/id6476490037\n・Google Play URL：https://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\n・Google Play Games URL：https://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\n・DMM GAMES URL：https://tougenanki-crimsoninferno.com/dmg\n・animate Games Online URL：https://animate-go.com/game/detail/tougenanki\nぜひ、『桃源暗鬼 Crimson Inferno』をプレイしてください。\n今後とも「Com2uS」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "This is Every 33 Spd Lead in Summoners War",
+   "url": "https://www.youtube.com/shorts/eonORM4lZwY",
+   "summary": "Download #summonerswar  for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire",
+   "published": "2026-12-16T15:30:06+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/eonORM4lZwY",
+    "title": "This is Every 33 Spd Lead in Summoners War",
+    "site": "YouTube",
+    "description": "Download #summonerswar  for free. Look out for more content from #SummonersWar on our social media accounts!Discord - https://discord.gg/an7KckMFacebook -  h...",
+    "image": "https://i.ytimg.com/vi/eonORM4lZwY/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAXhOR1G5_zuSFyneaLR8T3r7JiqQ",
+    "icon": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico"
+   },
+   "body": "Download #summonerswar  for free. \nLook out for more content from #SummonersWar on our social media accounts!\nDiscord - https://discord.gg/an7KckM\nFacebook -  https://facebook.com/SummonersWarCom2us\nInstagram -  https://instagram.com/summonerswarapp\nX -  https://x.com/summonerswarapp\n\n\nSummoners War is an action-packed fantasy RPG with over 100 million Summoners around the world! Summon over 1000 different types of monsters to compete for victory in the Sky Arena!\n\nFeatures\n✩ Strategic Gameplay\n✩ Over 1000 mons to collect\n✩ Dynamic Guild Battles\n✩ Real-time Raid\n✩ Real-time PvP\n✩ Endless Fun!\n\nSummoners War is available in 16 different languages:\nEnglish, 한국어, 日本語, 中文简体, 中文繁體, Deutsch, Français, Português, Español, Italiano, Türkçe, Русский, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, and ไทย!\n\nItems are available for purchase in this game. Some paid items may not be refundable depending on the type of item. \n\nTerms of Service: http://www.withhive.com/\nCustomer Support: http://www.withhive.com/help/inquire"
+  },
+  {
+   "title": "『桃源暗鬼 Crimson Inferno』、本日12月14日より事前ダウンロードを開始！",
+   "url": "https://prtimes.jp/main/html/rd/p/000001050.000009066.html",
+   "summary": "[株式会社 Com2uS Japan]\n[画像: https://prtimes.jp/i/9066/1050/resize/d9066-1050-7a1f52e3c6d28d909234-0.jpg ]\n事前ダウンロードはコチラ！\n□App Store\nhttps://apps.apple.com/jp/app/tougenanki/id6476490037\n□Google Play\nhttps:/...",
+   "published": "2026-12-14T00:00:00+00:00",
+   "source": "株式会社 Com2uS Japan【プレスリリース】 by PR TIMES",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000001050.000009066.html",
+    "title": "『桃源暗鬼 Crimson Inferno』、本日12月14日より事前ダウンロードを開始！",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社 Com2uS Japanのプレスリリース（2026年12月14日 14時00分）『桃源暗鬼 Crimson Inferno』、本日12月14日より事前ダウンロードを開始！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/9066/1050/9066-1050-080ea8e4409c8ad14d94aaee7342e2fb-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/apple-touch-icon.png"
+   },
+   "body": "https://apps.apple.com/jp/app/tougenanki/id6476490037\nhttps://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal\nhttps://tougenanki-crimsoninferno.com/dmg\n□Google Play Games（PC版）\nhttps://play.google.com/pc-store/games/details?id=com.com2us.tougenanki.android.google.global.normal\n□animate Games Online\nhttps://animate-go.com/game/detail/tougenanki\n株式会社Com2uS Japanは、新作ターン制RPG『桃源暗鬼 Crimson Inferno』の12月15日のリリースに先立ち、本日12月14日より事前ダウンロードを開始したことをお知らせいたします。\n『桃源暗鬼 Crimson Inferno』は、TVアニメ『桃源暗鬼』の世界観やキャラクターを3Dグラフィックで表現した新作ターン制RPGです。\n事前ダウンロードを利用することで、サービス開始前にゲームをあらかじめインストールでき、12月15日のリリース後すぐにお楽しみいただけます。\nApp Store、Google Play、Google Play Games（PC版）、DMM GAMES（PC版）、animate Games Onlineの5つのプラットフォームにてご利用いただけます。\n『桃源暗鬼 Crimson Inferno』では、鬼と桃太郎の対立を描くTVアニメの世界観をベースに、個性豊かなキャラクターたちの魅力を生かしたさまざまなコンテンツを用意しています。\n「一ノ瀬四季」をはじめとするキャラクターを収集・育成し、それぞれの能力や戦闘スタイルを組み合わせながら、戦略的なターン制バトルに挑みます。\nまた、TVアニメの印象的なシーンを3Dグラフィックで再現したメインストーリーや、キャラクターごとのエピソードなどを通して、ゲームならではの新たな物語にも触れることができます。\n10月より開始した事前登録もサービス開始まで受付中です。\n事前登録にご参加いただくと、「事前登録SSR選択チケット」に加え、累計事前登録者数に応じて「深紅石」「常時募集チケット」10枚、「ピックアップ募集チケット」10枚、「コイン」20万個など、さまざまな追加報酬を獲得できますのでぜひご参加ください。\n『桃源暗鬼 Crimson Inferno』の事前ダウンロードおよびゲームの情報は、公式サイトまたは公式SNSからご確認ください。\n□『桃源暗鬼 Crimson Inferno』公式サイト\nhttps://tougenanki-crimsoninferno.com\n□『桃源暗鬼 Crimson Inferno』公式事前登録サイト\nhttps://tougenanki-crimsoninferno.com/pre-register\n□『桃源暗鬼 Crimson Inferno』公式X\nhttps://x.com/tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』公式YouTubeチャンネル\nhttps://www.youtube.com/@TougenAnkiGame\n□『桃源暗鬼 Crimson Inferno』TikTok\nhttps://www.tiktok.com/@tougenanki_ci\n□『桃源暗鬼 Crimson Inferno』 公式LINE\nhttps://page.line.me/tougenanki_ci\n「週刊少年チャンピオン」（秋田書店）で人気連載中の漆原侑来による漫画作品。日本人なら誰もが知っている昔話「桃太郎」を題材に、鬼の血を引く者たちと桃太郎の血を引く者たちの争いを描く。コミックス累計部数は700万部突破 、2023年6月に「『桃源暗鬼』プロジェクト」が始動。第一弾として舞台『桃源暗鬼』、第二弾としてTVアニメ『桃源暗鬼』、第三弾としてゲーム化が発表されている。\nぜひ、『桃源暗鬼 Crimson Inferno』の事前ダウンロードにご参加ください。\n今後とも「Com2uS」をよろしくお願いいたします。\nこのプレスリリースには、メディア関係者向けの情報があります\nメディアユーザー登録を行うと、企業担当者の連絡先や、イベント・記者会見の情報など様々な特記情報を閲覧できます。※内容はプレスリリースにより異なります。\nこのプレスリリース内で使われている画像ファイルがダウンロードできます"
+  },
+  {
+   "title": "Summoners War | New Monster Update | Galactic Defenders",
+   "url": "https://www.youtube.com/shorts/3Vk9LLJ2nFw",
+   "summary": "Galactic defenders, ready to roll out!\n\nSummon the new Nat 5 Starship Commando and Nat 4 Starship Operator in the limited-time special summon.\n\n▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798\n▶ [Summoners War: Sky Arena] Official Page: https://summonerswar.com/skyarena\n\n#SummonersWar #StarshipCommando #StarshipOperator",
+   "published": "2026-12-15T04:07:21+00:00",
+   "source": "Summoners War",
+   "link": {
+    "url": "https://www.youtube.com/shorts/3Vk9LLJ2nFw",
+    "title": "Summoners War | New Monster Update | Galactic Defenders",
+    "site": "YouTube",
+    "description": "Galactic defenders, ready to roll out!Summon the new Nat 5 Starship Commando and Nat 4 Starship Operator in the limited-time special summon.▶ [Summoners War:...",
+    "image": "https://i.ytimg.com/vi/3Vk9LLJ2nFw/hq720.jpg?sqp=-oaymwEoCJUDENAFSFryq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gB0AEBuALzGA==&rs=AOn4CLAnOyvpygUL8Gx2c_zUlX9luRdYdg",
+    "icon": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico"
+   },
+   "body": "Galactic defenders, ready to roll out!\n\nSummon the new Nat 5 Starship Commando and Nat 4 Starship Operator in the limited-time special summon.\n\n▶ [Summoners War: Sky Arena] Download: http://play.withhive.com/r?c=12798\n▶ [Summoners War: Sky Arena] Official Page: https://summonerswar.com/skyarena\n\n#SummonersWar #StarshipCommando #StarshipOperator"
+  }
+ ]
+}

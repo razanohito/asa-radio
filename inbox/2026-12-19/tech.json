@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-19",
+ "channel": "tech",
+ "name": "あさテックラジオ",
+ "news": {
+  "topic": "スマホ・PC・半導体・ネットサービス・セキュリティ・宇宙などのテクノロジーの新しい発表や出来事（AIが主役の話題は別番組なので控えめに）",
+  "count": 3,
+  "min": 2,
+  "hours": 36,
+  "caster_name": "ミライ",
+  "persona": "知的で落ち着いた、めがねの女の子",
+  "tone": "落ち着いていて、わかりやすく",
+  "pick_rules": [
+   "AIが主役の記事は、とても大きな話題のとき1本までにする",
+   "新製品、サービスの変更、セキュリティ事故、業界の大きな動きなど、話題がかたよらないように",
+   "単なるセール情報・レビュー・コラムは選ばない"
+  ],
+  "write_rules": [
+   "製品の値段や発売日は、本文にあるときだけ言う"
+  ]
+ },
+ "candidates": [
+  {
+   "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+   "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+   "published": "2026-12-19T13:00:00+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+    "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+    "site": "ITmedia NEWS",
+    "description": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。（1/2 ページ）",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004164/10015187/2048",
+    "icon": null
+   },
+   "body": "外ではノートPCを使い、家や仕事場に戻ったらディスプレイ、キーボード、マウスにつなぐ。コロナ禍以降、こうした使い方はさらに広まった感があります。FMVの2026年冬モデルでは、富士通クライアントコンピューティング（FCCL）初の周辺機器ブランド「FMV Accessory」として、ディスプレイの「FMV Display V」、キーボードの「FMV Keyboard X」、そしてマウスの「FMV Mouse X」が登場しました。\nこれらの製品は、ノートPCの持ち歩きやすさを追求してきたFMVが、戻ってきた後の机の上まで考え始めた、そんな製品群に見えます。その中でも、実際の作業中にいちばん長く手に触れるのはマウスです。価格が1万6500円（税込）のFMV Mouse Xをしばらく使ってみると、まずマウスとしての多機能さが目につきました。その中でもホイールクリックの設定は、画面をAIに渡す作業と相性がよいと感じました。\nこのサイズと重さに、横スクロールまで入れてきた\nMouse Xは約109.5×65.4×38.4mm、重さは約70gです。大きさも重さも、手の中にすっぽり収まるコンパクトなマウスの範囲です。それでいて、左右クリック、メインホイール、親指側の2つのサイドボタンに加え、横スクロール用のサイドホイールまで入っています。\n私がこれまで触れてきた横スクロール用のホイールは、一回り大きな多機能マウスに付くことが多い機能でした。大きなマウスは避けたいけれど、横に長い表を扱うために横スクロールは欲しい。Mouse Xはそんな人にとって、新しい選択肢になりそうです。\n実際に「Googleスプレッドシート」と「Excel」で試すと、特別な設定をしなくてもサイドホイールで横スクロールできました。横に長い表を扱うとき、画面下のスクロールバーまでポインタを持っていかなくていい。この違いは小さそうに見えて、表を行ったり来たりする作業ではかなり大きい。親指を少し動かすだけで済むので、メインホイールで縦に読みながら、必要なときだけ横へ移動できます。\n左右クリックは、磁気スイッチを採用しています。感触はしっかりめで、押したことが明確に分かるタイプでした。軽く静かなクリックを好む人には少し強めに感じるかもしれません。ここは好みが分かれそうです。\nUSB Type-Cで有線接続できるほか、USB Type-Aの「FMV Link Receiver」とBluetooth 6.1による無線接続にも対応します。底面にはDPI、MODE、LINKの切り替えボタンを備えます。その下のドングルカバーを外すと、FMV Link Receiverを本体に収めておけます。ぱっと見には分かりにくい場所ですが、レシーバーの置き場所を別に用意せずに済みます。FCCLは、FMV Link対応のKeyboard Xと組み合わせた場合、片方の接続先を切り替えると、もう片方も連動して切り替わると説明しています。ノートPCと据え置き環境を行き来する人にとって、こうした接続の扱いやすさも製品群としての意味を持ちます。\nMouse Xの設定は、「Windows」向けの「FMV Accessory App」で行います。アプリのトップ画面では、接続したFMV Mouse Xと充電残量を確認でき、ここから「詳細カスタマイズ」へ進みます。\nその上でMODEタブを開くと、Default、Office、Editing、Mediaという4つのMODEが見えます。使う場面ごとにMODEを選び、その詳細設定で各操作を割り当てる。いきなり全ボタンをカスタマイズするのではなく、作業のまとまりごとにマウスの役割を用意する考え方です。\n詳細設定を開くと、マウスの図に左右クリック、ホイールクリック、サイドボタン、サイドホイールのクリック、横スクロールが並びます。Mouse Xは6個のボタンをカスタマイズできますが、アプリではボタンの数だけを見るより、どの指で何をするかを見ながら設定できるのが分かりやすい。デフォルトでは、サイドボタンが「進む」「戻る」、サイドホイールの左右が横スクロールになっていました。\nマウスにボタンが多いから便利というだけではありません。モードを切り替えて、仕事用・編集用というように、同じ物理ボタンに作業ごとの役割を持たせられる。まずマウスとして必要な横スクロールや進む・戻るをまとめ、その上で自分の使い方に合わせて設定を追い込んでいけるのがいいところです。\nブロガー、ライター、アドバイザー、プロダクトデザイナー。2011年アルファブロガー・アワード受賞。ひらくPCバッグシリーズのデザインにて、2016年グッドデザイン賞受賞。\nMicrosoftの純正スクショツールにも情報漏えいの脆弱性 パッチ公開\n「エラー出たけどよく分かんないし無視しよ」 ChatGPT・Bingが新人プログラマーを教育するなら？\n普段の仕事に“AI副操縦士” Windowsで「Copilot」はどう使えばよい？ 5つの基本用途をチェック\n「イルカいないの？」って言ったヤツちょっと来い 蘇るトラウマ、「Copilot Keyboard」正式リリース\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割\n5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nSBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nメルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで\n年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目\n「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】\nGmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ\nPHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分\nGoogle検索、ログインしないと4ページ目が見られない？ 報告相次ぐ 同社「定期的に対策を講じている」"
+  },
+  {
+   "title": "レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2166090.html",
+   "summary": "天空は12月18日、AYANEO製のAndroid搭載携帯ゲーム機「AYANEO POCKET MICRO 2 国内正規版」の予約を開始した。なお、発売は2027年1月6日の予定。直販価格は6万9,800円。",
+   "published": "2026-12-19T06:11:00+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2166090.html",
+    "title": "レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機",
+    "site": "PC Watch",
+    "description": "天空は12月18日、AYANEO製のAndroid搭載携帯ゲーム機「AYANEO POCKET MICRO 2 国内正規版」の予約を開始した。なお、発売は2027年1月6日の予定。直販価格は6万9,800円。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/090/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "天空は12月18日、AYANEO製のAndroid搭載携帯ゲーム機「AYANEO POCKET MICRO 2 国内正規版」の予約を開始した。なお、発売は2027年1月6日の予定。直販価格は6万9,800円。\nPOCKET MICRO 2 国内正規版は、SoCにSnapdragon 865クラスのカスタムプロセッサを搭載した小型ゲーム機。レトロゲームに適したとする3:2比率の3.5型IPS液晶(960×640ドット)を採用する。OSにはAndroid 13を搭載する。\nAYANEO独自のソフトウェアとして、ゲームタイトル情報の整理やライブラリ形式での表示ができる「AYASpace」と、ホーム画面をカスタマイズできるランチャーなどがインストールされている。\n筐体は握りやすさと持ち運びやすさを両立した設計を採用。ジョイスティックを埋め込み式にすることでバッグやポケットへの出し入れをしやすくしたほか、十字キーやABXYボタンを大型化し、ショルダーボタンを押し分けやすい形状にしたとしている。\n主な仕様は、メモリが12GB LPDDR4X、ストレージが128GB、バッテリ容量が3,950mAh。インターフェイスはUSB 3.2 Gen 2 Type-C、microSDカードスロット、Wi-Fi 6、Bluetooth 5.1、3.5mmヘッドフォンジャックなどを備える。\n本体サイズは約162×67.8×18mm、本体重量は約248g、本体色はフロスティホワイト、スターダストパープル、ミッドナイトブラック。天空の国内1年保証とメーカーのグローバル保証が付属する。\nPOCKET MICRO 2 スターダストパープル\nPOCKET MICRO 2 フロスティホワイト\nPOCKET MICRO 2 ミッドナイトブラック"
+  },
+  {
+   "title": "AULUMU、映画「デューン 砂の惑星 PART3」とコラボしたiPhoneケースなど発売",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2166187.html",
+   "summary": "中国のアクセサリーブランド「AULUMU（オルム）」は18日、映画「デューン 砂の惑星 PART3」とのコラボレーション製品を国内で発売した。",
+   "published": "2026-12-19T10:00:00+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2166187.html",
+    "title": "AULUMU、映画「デューン 砂の惑星 PART3」とコラボしたiPhoneケースなど発売",
+    "site": "ケータイ Watch",
+    "description": "中国のアクセサリーブランド「AULUMU（オルム）」は18日、映画「デューン 砂の惑星 PART3」とのコラボレーション製品を国内で発売した。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/187/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "中国のアクセサリーブランド「AULUMU（オルム）」は18日、映画「デューン 砂の惑星 PART3」とのコラボレーション製品を国内で発売した。\niPhoneケースやスマートフォン用リングスタンド、AirPods Pro用ケースの計6モデルに加え、2種類のギフトボックスを数量限定で販売する。\niPhone向けのケースは4モデルをラインアップする。いずれもiPhone 18 Pro／18 Pro Max、iPhone 17 Pro／17 Pro Maxに対応する。\n「A18 耐衝撃アラミド繊維ケース」の限定カラー「金色の砂」は、映画の舞台となる砂漠をイメージしたデザイン。アラミド繊維とTPUを組み合わせた一体成型構造を採用し、四隅を補強している。\nアルミ合金製のカメラガードや独自の放熱構造「CoolHyper」、温度に応じて色が変化するインジケーターを搭載する。MagSafeにも対応する。価格は1万4980円。\n「A18 高性能フロストケース」の「All Seeing」は、半透明のグレーを基調とし、暗い場所では目をモチーフにした模様が浮かび上がる。価格は7280円。\n薄型の「A18 フルカバーアラミド繊維ケース」は、「All Seeing」と、映画に登場するギルド・ナビゲーターをモチーフにした「Spacing Guild Navigator」の2種類。側面のボタンまで覆う設計で、価格はそれぞれ1万2980円。\nスマホリングスタンドとAirPods Pro用ケース\n「G09 360°回転式スマホリングスタンド」の限定カラー「金色の砂」は、7980円。\nMagSafeに対応し、両面にマグネットを備える。3軸の可動構造を採用しており、スマートフォンを縦向きや横向きに設置できる。角度は0～180度の範囲で無段階に調整できる。\n「A39 保護ケース」の限定カラー「金色の砂」は、AirPods Pro（第3世代）専用のケース。価格は6380円。\n1.2mの高さからの落下に対応する保護構造を採用する。亜鉛合金製のロックと着脱可能なストラップを備え、有線充電とワイヤレス充電の両方に対応する。\n「金色の砂 ギフトボックス」は、同カラーの耐衝撃アラミド繊維ケースとスマホリングスタンドを組み合わせたセット。価格は2万980円。\n「アイコンズ・オブ・デューン ギフトボックス」は、映画に登場するポール・アトレイデスとシャイ＝フルード（サンドワーム）をそれぞれ描いた、フルカバーアラミド繊維ケース2点のセット。価格は2万5980円。\nいずれのギフトボックスにも、専用のギフトバッグや映画の公式グッズ、AULUMUのオリジナルステッカーが付属する。\nなお、「アイコンズ・オブ・デューン」に含まれる2種類のケースは、単品では販売されない。"
+  },
+  {
+   "title": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2166126.html",
+   "summary": "株式会社メルカリは12月18日、同社の一部APIが外部からアクセスできる状態になっていたことが判明し、ユーザーの情報の一部が外部に流出した可能性があると発表した。",
+   "published": "2026-12-18T16:36:44+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2166126.html",
+    "title": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性",
+    "site": "INTERNET Watch",
+    "description": "株式会社メルカリは12月18日、同社の一部APIが外部からアクセスできる状態になっていたことが判明し、ユーザーの情報の一部が外部に流出した可能性があると発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2166/126/01.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "株式会社メルカリは12月18日、同社の一部APIが外部からアクセスできる状態になっていたことが判明し、ユーザーの情報の一部が外部に流出した可能性があると発表した。\n対象のAPIは、グループであるメルカリ、メルペイ、メルコインのサービスの利用状態を確認・管理する社内システムから、記録を参照するためのAPIの一部。同社では12月2日に社内点検の過程で、当該のシステムの記録が外部から取得されている可能性を確認した。\n同社では同日中に外部からのアクセスを遮断するなど対策を実施するとともに、調査を実施していた。\n当該のシステムは、会員情報そのものを管理するものではなく、会員の「お客さま識別番号」（ログインIDとは異なる会員ごとに固有の文字列）と、利用状態の確認・管理記録および管理メモ。この管理メモの一部には、同社の担当者が問い合わせ対応などの過程で記入した情報（氏名、住所、生年月日、性別、電話番号、メールアドレス、問い合わせや取引の内容）が含まれるという。件数は合計7216人分。クレジットカード番号やパスワードは含まれない。\n同社では、対象の会員に個別に連絡するとしている。加えて、専用の問い合わせ窓口と、流出対象か否かのセルフチェックページを用意している。"
+  },
+  {
+   "title": "アニメ『カグラバチ』PV第1弾＆キービジュアル公開、「復讐」の物語と美麗な剣戟描写のネオジャパニーズ刀アクション開幕",
+   "url": "https://gigazine.net/news/20261219-kagurabachi-anime-pv/",
+   "summary": "「週刊少年ジャンプ」連載作品を原作としたアニメ『カグラバチ』が2027年4月3日からテレ東系の新アニメ枠「ドアニ」で放送されることが、2026年12月19日(土)に開催された「ジャンプフェスタ2027」スーパーステージの中で発表されました。第1弾PVとキービジュアルも公開されています。   続きを読む...",
+   "published": "2026-12-19T13:15:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261219-kagurabachi-anime-pv/",
+    "title": "アニメ『カグラバチ』PV第1弾＆キービジュアル公開、「復讐」の物語と美麗な剣戟描写のネオジャパニーズ刀アクション開幕",
+    "site": "GIGAZINE",
+    "description": "「週刊少年ジャンプ」連載作品を原作としたアニメ『カグラバチ』が2027年4月3日からテレ東系の新アニメ枠「ドアニ」で放送されることが、2026年12月19日(土)に開催された「ジャンプフェスタ2027」スーパーステージの中で発表されました。第1弾PVとキービジュアルも公開されています。",
+    "image": "https://i.gzn.jp/img/2026/12/19/kagurabachi-anime-pv/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "「週刊少年ジャンプ」連載作品を原作としたアニメ『カグラバチ』が2027年4月3日からテレ東系の新アニメ枠「ドアニ」で放送されることが、2026年12月19日(土)に開催された「ジャンプフェスタ2027」スーパーステージの中で発表されました。第1弾PVとキービジュアルも公開されています。 TVアニメ「カグラバチ」公式サイト https://anime.kagurabachi.jp/ TVアニメ『カグラバチ』第1弾PV - YouTube\nキービジュアル第1弾は刀の柄に手をかける六平千鉱と、その背後に双城厳一が描かれたもので、「信念を刀に込めろ」のキャッチコピーが添えられています。\nステージでは双城厳一役を諏訪部順一さんが演じることも発表されました。\n双城厳一のキャラクターPVも公開されています。 TVアニメ『カグラバチ』双城厳一(CV. 諏訪部順一)キャラクターPV - YouTube\n諏訪部さんからは以下のコメントが寄せられています。 ・アフレコを行って、キャラクターの印象や意識した点 とにもかくにも「やばいヤツ」というのが双城厳一の印象です。彼を突き動かす原動力となっているモノを、しっかり忍ばせながら言葉を紡げるようメンタルを作りました。それを踏まえて、あとは「自然体」で。 ・役が決まった時の気持ちや、アニメへの意気込み 狂気的な探究者である双城厳一をいかに表現するか？ 内面を深く掘り下げながら、文字通り「挑み」ました。容易ではない戦いであるが故に、そこには格別の楽しさもあり……。原作ファンの皆様、そして私を選んで下さった外薗健先生やアニメ制作陣のご期待に、しっかりとお応え出来ているかどうかは……「観てのお楽しみ！」ということで。よろしくお願いいたします。 ・作品の第一印象 熱さと冷たさ、喧騒と静寂……。ひとつのカット、ひとつのシーンの中に、これら相反する要素が共存しているような、不思議で独特な空気というか、間というか、そういったものを感じる作品だと思いました。 ・双城厳一の最大の魅力 自身が演じる役はもはやフラットには見られませんので、魅力というようなものを語るのは正直憚られます。それはぜひ私が皆様から教えていただきたいところです。どうぞよろしくお願いいたします。 ・『カグラバチ』の魅力を「一言（ワンフレーズ）」で表すなら？ 安易にそういうことを言えません。きっと何かを取りこぼしてしまうと思うので。『カグラバチ』のファンの皆様がそう問われた時に思い浮かぶもの……それが本作の魅力ということで。\n『カグラバチ』は2023年から「週刊少年ジャンプ」に連載されている漫画で、コミックスの累計発行部数がデジタル版含めて550万部を突破している“次世代看板作品”。2026年4月27日(月)に配信された「ジャンプPRESS」の中でTVアニメ化が発表されました。 『カグラバチ』TVアニメ化解禁映像│《【週刊少年ジャンプ】ジャンプPRESS 2026.04.27》の『カグラバチ』TVアニメ化解禁パート動画 - YouTube\n以下はティザーPV。 TVアニメ『カグラバチ』ティザーPV - YouTube\nなお、2027年3月25日(木)に「アニメ『カグラバチ』 ワールドツアーファイナル ジャパンプレミア 先行上映会」が開催され、TVアニメ第1話＆第2話の世界最速上映が実施されます。 【2027.03.25開催】アニメ『カグラバチ』 ワールドツアーファイナル ジャパンプレミア 先行上映会 | TVアニメ「カグラバチ」公式サイト https://anime.kagurabachi.jp/worldtour/world-tour-finale/ 会場は歌舞伎座で、六平千鉱役・木村太飛さん、六平国重役・関智一さん、柴登吾役・小西克幸さんが登壇します。チケット料金は3800円です。また、全国30館でのライブビューイングが実施されることも決定しています。ライブビューイング会場のチケットは2200円均一です。\nアニメ『カグラバチ』は2027年4月3日(土)から毎週土曜22時30分にテレ東系「ドアニ」枠ほかで放送開始。初回は10分拡大放送です。また、ABEMAにて地上波同時配信が行われるほか、他の配信プラットフォームでも配信が行われます。 また、原作コミックスは最新13巻が2026年12月28日発売予定です。 カグラバチ 13 (ジャンプコミックス) | 外薗 健 |本 | 通販 | Amazon\n©外薗健／集英社 ©外薗健／集英社・カグラバチプロジェクト\n人気Webtoon原作の痛快無双アクションアニメ『俺だけレベルアップな件』の古橋宗太プロデューサーにインタビュー\n映画「BLEACH」2018年7月20日公開決定、朽木ルキア役は杉咲花\nアニメ「斉木楠雄のΨ難 Ψ始動編」がNetflixオリジナルシリーズとして“再始動”\nTVアニメ「鬼滅の刃」の竈門炭治郎役・花江夏樹さんがトレーラーを見ながら生アフレコを実施、2019年4月放送に向け制作快調\n「銀魂」実写映画化発表、原作者・空知英秋さんは「全員銀魂と一緒に死んでもらう」とコメント\n「ベルセルク」新アニメは2016年7月スタートで劇中歌は平沢進が担当\n煉獄杏寿郎vs猗窩座の激闘を描いた劇場版「鬼滅の刃」新PV＆ビジュアル公開\n苦しくも優しい読後感を映像にする努力が語られた劇場アニメ「君の膵臓をたべたい」スタッフトークショー\nYou can read the machine translated English article The first promotional video and key visu…."
+  },
+  {
+   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+   "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+   "published": "2026-12-18T18:47:42-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+    "site": "The Verge",
+    "description": "Finally, desktop browsers in Googlebook OS.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "Google’s new Apps Lab finally brings fully-fledged desktop browsers and Linux apps to Googlebooks.﻿\nGoogle’s new Apps Lab finally brings fully-fledged desktop browsers and Linux apps to Googlebooks.﻿\nGooglebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With yesterday’s release of Apps Lab, there’s finally a solution to that.\nI’m writing this on the Asus Googlebook 14, using the Linux version of Chrome, complete with my personal and work profiles, all my usual extensions, and the desktop-style new tab page and tab bar. So far, it’s a refreshingly painless experience — it works exactly like Chrome on my desktop PC or on the ThinkPad I have running Linux Mint. I can even set the Linux version of Chrome as my default browser.\nAll I had to do to install it was grab Google’s latest .deb file for Chrome, copy it into the Apps Lab section in the Files app, and open it in Apps Lab. I had to wait a minute for Apps Lab to scan it before installing, but that’s it – Apps Lab handled the rest of the installation process automatically.\nApps Lab also finally allowed me to get the desktop versions of Slack and Discord running on my Googlebook. The mobile versions were awkward and poorly-optimized when I first tested the Asus Googlebook 14, forcing me to settle for using them in my browser instead. The Linux versions are included in the built-in app catalog in Apps Lab. Installing them from there was even easier than installing Chrome — I just had to click the “install” button, let my Googlebook scan each app, and hit one more button to finish the installation. It took at most a minute longer than downloading either mobile app from the Play Store.\nApps Lab can automatically create a launcher icon for each app you install with it, which appear in the normal app launcher alongside your Android apps. You can allow Linux apps to show notifications like Android apps, too.\nUnfortunately Apps Lab still needs work in other areas. The Linux version of Chrome runs great with it, but I didn’t fare as well with other desktop browsers. I also tried Firefox, LibreWolf, Zen, and Helium. Helium, the only Chromium-based browser among them, was the only one that worked right in my testing. Firefox and the browsers based on it all launched, but new tabs immediately crashed in each one.\nLike Android Authority, I wasn’t able to get Steam running, either. Apps Lab will let you install it, but it runs into errors as soon as you try to launch it. Heroic and Lutris — two other game launchers — both installed and launched for me, although running games in either required some troubleshooting. For instance, APICO only launched in Heroic after I switched it from running through Proton to running through Wine and manually adjusted its Wine display settings.\nIn all fairness, Apps Lab is still an early preview feature. But even in its early state, it already fixed one of the most significant issues with the Googlebooks. A desktop browser and a couple key desktop apps make a world of difference for me, enough that I can actually use the Asus Googlebook 14 for my normal daily work tasks. Linux apps still can’t completely fix Googlebook OS, but Apps Lab is a big step in the right direction.\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\nThe Snap Specs are a disaster\nTP-Link changed its name to Arqorem in the US\nRivian thinks it can shrink Tesla’s self-driving lead — here’s how\nTesla spent 2026 quietly quitting the car business\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+   "published": "2026-12-18T23:23:02+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+    "site": "Ars Technica",
+    "description": "During recycling, the carbon dioxide gets captured into a mineral.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "Manufacturing and disposing of plastics pump carbon dioxide into the atmosphere. The idea of running this process backward and making plastics using CO2 itself as a raw material originated in 1969, when Japanese chemist Shohei Inoue combined CO2 with other molecules to produce polycarbonates. But more than half a century later, CO2 remains a niche ingredient in plastics.\nOne of Inoue’s former doctoral students may have found a way to change that. A new Science study led by Takuzo Aida, a chemist at the RIKEN Center for Emergent Matter Science and the University of Tokyo, has found a reaction that forms plastics within seconds at room temperature. It needs no catalyst, heat, or pressure, and can pull CO2 straight out of ordinary air. When the plastic is no longer needed, a simple bath turns the trapped CO2 into limestone.\nConventional plastics are polymers, long chains of small molecular units joined by strong covalent bonds that only break down slowly. Aida’s group has spent years developing what chemists call supramolecular plastics, where the units are instead held together by weaker, reversible links called salt bridges. “A salt bridge is an electrostatic interaction between negatively charged and positively charged molecules, and it also incorporates hydrogen bonding,” said the study’s co-author Kiyoshi Morishita of the University of Tokyo. Because these links can be undone, the plastic can be taken apart and its ingredients recovered.\nThis new plastic is made from two kinds of nitrogen-containing molecules: amines and guanidines. Amines react easily with CO2, which is why they have been used for decades to scrub CO2 from industrial exhaust gases. “With only amine, the reaction is reversible, so CO2 can once again be released,” Morishita said. Amine-based materials release captured CO2 when warmed to as little as 60° Celsius, so anything built from them would be too unstable to work as a solid plastic.\nGuanidine, the second ingredient, provides this stability. When an amine grabs a CO2 molecule, the product hands a hydrogen ion over to a neighboring guanidine. That leaves the amine side negatively charged, and the guanidine side positively charged, and the two cling together in a salt bridge strong enough to keep the CO2 locked in. “The two monomer components, amine and guanidine, are non-charged, but due to the reaction with CO2, they become oppositely charged and can form this kind of salt bridge,” Morishita said.\nBecause each molecule has two or more reactive sites, the salt bridges quickly link them into long chains and networks. The finished plastic holds its CO2 until heated to around 110° C.\nWhen the team bubbled pure CO2 through a mixture of amines and guanidine, the plastic formed in seconds. In ordinary air, where CO2 makes up only about 0.04 percent of the gas, it took hours. In a sealed box of air, the mixture cut the CO2 concentration from 726 to 180 parts per million in six hours as it turned into plastic. The most CO2-rich version of the resulting material was 19 percent carbon dioxide by weight.\nBy changing the amine, the team could produce plastics with very different properties. Long, flexible amines yield soft materials, while short ones pack more links into the network and produce rigid ones. Because the salt bridges loosen when heated, the plastics can also be softened and reshaped. The team also made a composite by soaking carbon-fiber fabric in the polymer ingredients. After heating, they could reshape it with a brief blast from a hair dryer, and they made it more robust by coating it with a separate material that stiffens on impact.\nAs for climate benefits, the step where the researchers’ technology pays off is recycling.\nSoaking the plastic in a water solution of calcium hydroxide (also known as slaked lime) at room temperature strips the CO2 out of the salt bridges and turns it into calcium carbonate, the main component of limestone and chalk. That settles out as a solid. The oily liquid that remains contains the original amines and guanidines, which the team recovered with a yield of about 80 percent. That can then be turned back into plastic by exposing it to CO2 again.\nThe captured CO2 is thus stored as a mineral rather than returning to the air. The lime bath also left common plastics such as polyethylene and PVC untouched, which could help with mixed waste. The team isn’t currently sure where the missing 20 percent of the ingredients ends up. They suspect some of it stays dissolved in the water or gets caught up in the calcium carbonate.\nWhile this may all seem promising, the new plastics are not yet ready to replace the ones we already have. The first problem is that Aida’s plastics are relatively weak. The strongest version in the study broke at a tensile stress of about 6.6 megapascals, well below that of common commodity plastics. The team argues the comparison isn’t entirely fair, given that conventional polymer chemistry has had a century to mature. The team sees the main strengths of its approach as how easily the properties can be tuned and its recyclability.\nThe biggest weakness is water. Salt bridges attract moisture, and at 80 percent humidity, the samples soaked up water within two days and turned runny. A plastic coating just 200 nanometers thick kept them stable, and a one-micrometer coating let them survive being submerged in water. But the researchers said coatings could complicate recycling. “We’re currently developing less water-sensitive versions of this material,” Morishita said.\nThere is also the question of the overall climate balance. The amines and guanidines used in the study are laboratory chemicals likely made from fossil carbon. Some amines with multiple reactive ends occur naturally, and the guanidines can be made from the same amines, so in principle both ingredients could come from a single, renewable source. The team’s next step is a full life-cycle assessment to check whether the system can be carbon-negative. “We’re als"
+  },
+  {
+   "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた　ファインダー付きで何が変わった？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
+   "summary": "筆記具のペンのように、いつでも取り出して撮れるカメラ。そんな発想で1959年に生まれた「PEN」が、OM SYSTEMの名を冠して帰ってきた。今回はファインダーを載せ、PENとして初めて雨にも強くなった。スマホで写真を始めた人が「次はカメラで撮りたい」と思ったとき、これはちょうどいい1台なのか。雨の日の彼岸花からうちの黒猫まで、街に連れ出して確かめた。",
+   "published": "2026-12-19T10:00:00+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
+    "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた　ファインダー付きで何が変わった？",
+    "site": "ITmedia NEWS",
+    "description": "筆記具のペンのように、いつでも取り出して撮れるカメラ。そんな発想で1959年に生まれた「PEN」が、OM SYSTEMの名を冠して帰ってきた。今回はファインダーを載せ、PENとして初めて雨にも強くなった。スマホで写真を始めた人が「次はカメラで撮りたい」と思ったとき、これはちょうどいい1台なのか。雨の日の彼岸花からうちの黒猫まで、街に連れ出して確かめた。（1/5 ページ）",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004163/10015158/2048",
+    "icon": null
+   },
+   "body": "オリンパスが身近にあっていつでも取りだして使える筆記具のペンのようなカメラとして「PEN」を発売したのが1959年。なんと67年前のことだ。その後、1981年の「PEN EF」でシリーズはいったん終了する。\nそのPENがミラーレス一眼として復活したのが2009年。オリンパス（当時）初のミラーレス一眼「E-P1」である。レンズ交換式ながらファインダーはなくボディーは小型軽量で、ミラーレス一眼という存在を世に知らしめた大ヒットシリーズだった。今から思えば、初代機からボディー内手ブレ補正を内蔵し、その後いち早くさまざまな画作りを楽しめるアートフィルターを搭載し（当時はドラマチックトーンが流行った）、誰もが気軽に楽しめるレンズ交換式カメラというユニークな存在だったのだ。懐かしや。\n一時期は観光地へ行くとPENを持ってる人をよく見たものである。\nやがて各社が一眼レフからミラーレス一眼へ移行し、身近にあっていつでも使えるカメラの代名詞がスマホカメラになり、PENの立ち位置が微妙になり、2021年の「E-P7」がOLYMPUSロゴがついたPENの最後のモデルとなる。廉価でコンパクトなモデルなので今でも時々ランキングに名前が出てくるんだけどね。\nそしてオリンパスから切り離された映像部門はOMデジタルソリューションズとなり、ブランドも「OM SYSTEM」となり、マイクロフォーサーズマウントならではのシステムのコンパクトさや防塵（じん）防滴といったタフさを前面に出したネーチャー・冒険系に力を入れ……「え、OM推しなの？ PENはどうなるの？」と思われたり思われなかったりしたのだ。\nでも世の中は常に動いてるもの。シャッターを押して写真を撮るという体験が見直され、でもがっしりして高性能で高価で使いこなしが大変そうな本格的なデジタル一眼まではそそられない、もっとカジュアルに持ち歩いてスナップを撮りたいという層が出てきたのである。\nかくして、2026年10月、「OM SYSTEM PEN」が誕生したのである。もうちょっと早く出してもよかったんじゃないかというくらい。\n名称も、OM デジタルソリューションズになって「E-M1」シリーズが原点に帰った「OM-1」になったように、「E-P」シリーズも「PEN」の名を継承したのである。\nデジタルカメラ関連の製品レビューやコラムを掲載しています\n5年ぶりの「PEN」、OM SYSTEMロゴになって登場 EVFを搭載、初の防塵・防滴仕様に\nこれが“本来のOM-5”だっ 新色もうれしい「OM-5 Mark II」で実感したマイクロフォーサーズの軽快さ\n原点に立ち返った“オリンパスPEN” 誰もが軽快に写真を楽しめる「E-P7」\n「OM-3」は予想以上に“OM”だった？ 半世紀前のカメラにそっくりなレトロボディ+最新機能という魅力\nデジカメ黎明期をけん引したオリンパス 浮いたり沈んだりの25年史\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割\n5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nSBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nメルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで\n年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目\n「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】\nGmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ\nPHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分\nGoogle検索、ログインしないと4ページ目が見られない？ 報告相次ぐ 同社「定期的に対策を講じている」"
+  },
+  {
+   "title": "明日から雪降る寒さ(>_",
+   "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html",
+   "summary": "12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。一方で筆者の室内は今も気温が25℃前後。複数台のPCが日々頑張って働いてくれているため、暖房を使うことがほとんどないのが現状だ。ただ、極寒の日の深夜や朝などは手が冷えてしまい、キーボードが打てずに困ることも……",
+   "published": "2026-12-19T06:03:00+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html",
+    "title": "【特集】 明日から雪降る寒さ(>_",
+    "site": "PC Watch",
+    "description": "12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。一方で筆者の室内は今も気温が25℃前後。複数台のPCが日々頑張って働いてくれているため、暖房を使うことがほとんどないのが現状だ。ただ、極寒の日の深夜や朝などは手が冷えてしまい、キーボードが打てずに困ることも……",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/083/00.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。一方で筆者の室内は今も気温が25℃前後。複数台のPCが日々頑張って働いてくれているため、暖房を使うことがほとんどないのが現状だ。ただ、極寒の日の深夜や朝などは手が冷えてしまい、キーボードが打てずに困ることも……\nこのようなときにエアコンを全開にして部屋全体を暖めるのも手だが、電気代のことを考えると、冷える場所だけをピンポイントで暖めるほうが効率がいいのもまた事実。\nそこで今回は、デスク周りで使えるあったかグッズを、飲み物、手、手首、足元、ひざの5つの部位に分けて、各2製品、計10製品を紹介したい。なお、価格は執筆時点の目安となるため、購入時は改めて販売ページで確認してほしい。\n冷えた手を温める！カイロとヒートマウスパッド\n手首から温める！ヒーター付きリストレスト\n足元を包み込む！パネルヒーターとフットウォーマー\n冬のデスクあるあるとして、淹れたてのコーヒーやお茶が、仕事に集中している間にすっかり冷めてしまうということがある。こんなときにもマグウォーマーがあれば、飲み頃の温度をキープしたまま作業を続けられるのがありがたい。\nUSB端子を備えるPCが一般化し、USB給電が世間に認知されるようになって少し経った2003年頃からこの手のグッズは製品化されていたが、最新のマグウォーマーはどんなものがあるのだろう。\nCIOの「MugWarmer 2」は、専用マグ(満水時350mL)が付属するマグウォーマーで、40～70℃の範囲を1℃単位で保温できるのが特徴だ。さらにQi2に対応しており、対応スマートフォンのマグネット15W充電も行なえるのが、充電機器などを得意とするCIOらしいところだ。価格は7,580円。\nただし、あくまで保温専用の製品で、冷めてしまった飲み物を温め直すのには向かない。最初から温かい飲み物を入れておくのが前提と考えておきたい。\nドリテック「サンリオキャラクターズ ペットボトルでも使えるカップウォーマー」(CW-103PP)\n手持ちのマグを使いたいなら、ドリテックの「CW-103」が安価な定番だ。マグを置くだけで保温でき、ホット専用ペットボトルにも対応する。5V/2.4A以上のUSB Type-A給電で動作し、ACアダプタは別売で、約4時間の自動OFF機能も備える。\nデザインについては、今回紹介するクロミ(CW-103PP)のほか、マイメロディなど、サンリオキャラクターが4種類用意されており、価格は2,200円と手を出しやすい。これらの中に推しのキャラクター(筆者はクロミ推し)がいるならさらに魅力的なアイテムといえるだろう。\nドリテック サンリオ カップウォーマー(CW-103PP)\n冷えた手を温める！カイロとヒートマウスパッド\nキーボードとマウスを操作する手は、デスクワークで最も冷えを感じやすい部位の1つだ。暖房の効いた部屋でも、指先だけがかじかんだ経験がある人は多いはず。そんなときに有用なのがカイロだ。\n昔ながらの酸化熱を使った使い捨てカイロだと、使っているうちにすぐ冷めてしまうが、USB給電で動作するカイロなら電源がある限りはずっと使えるので、室内だけでなく、屋外でも利用できるのがうれしいところ。\nHAGOOGI「充電式カイロ 10,000mAh」\nHAGOOGIの「充電式カイロ 10,000mAh」は、容量5,000mAhのモバイルバッテリとしても使える充電式カイロ2本がセットになったもので、価格は3,980円。2本はマグネットで合体、分離ができる仕組みとなっている。\n合体、分離が熱いことに加えて、こういった多機能モバイルバッテリは謎にテンションが上がる。充電式カイロにほかのデバイスを充電できるおまけ機能が付いていると考えれば、価格も含めてコスパのよい製品といえる。\nHAGOOGI 充電式カイロ 10,000mAh\nアーテック「USB給電式ヒートマウスパッド」(92215)\nマウスを操作する手を温めるなら、ヒーターを内蔵したヒートマウスパッドも有用だ。アーテックの「USB給電式ヒートマウスパッド」(92215)は、低反発クッション付きのマウスパッドにヒーターを内蔵し、約45℃の温かさで手首を温める。USB給電で動作し、3時間の自動OFF機能を備える。価格は2,200円。\n筆者は普段、あまりマウスを使わないが、どうせ使うなら温め機能が付いているゴージャスなマウスパッドを試してみたいと感じさせるガジェットとなっている。機能面がユニークな割に、ちょっと試してみるのにちょうどいい価格帯なのもうれしいポイントだ。\nアーテック USB給電式ヒートマウスパッド(92215)\n手首から温める！ヒーター付きリストレスト\n意外と見落としがちなのが手首の冷えだ。キーボードやマウスのリストレスト自体が温まれば、手首の負担軽減と防寒を同時にこなせるので一石二鳥だ。\nサンコー「ヒーター付きリストレスト」(FEWRRECBK)\nサンコーの「ヒーター付きリストレスト」(FEWRRECBK)は、幅440mmのクッションにヒーターを内蔵するリストレストで価格は3,355円。5V/2A以上のUSB Type-C接続で給電し、スイッチを押すだけで簡単に動作する。消費電力は約7W。\n表面温度は約45℃まで上げることが可能で、底面にはゴム製の滑り止めが付いているので、作業時もズレにくい作りとしている。950mmのケーブルも付属する。\nサンコー ヒーター付きリストレスト(FEWRRECBK)\nINKO「USBヒーティングパッド スエード」(IK07695)\nマウス側の手首を温めるなら、INKOの「USBヒーティングパッド スエード」(IK07695)をマウスパッド代わりに敷く手もある。通電時に発熱する銀ナノインクの特性を活用した厚さ1.5mmのシート型ヒーターで、価格は4,480円となっている。販売ページでは、椅子の上に置いて利用したり、抱きかかえて使用する例も紹介されている。\n電源は最大9WのUSB給電で、温度は3段階で調節できるほか、約12時間の自動OFF機能も備える。\nINKO USBヒーティングパッド スエード(IK07695)\n足元を包み込む！パネルヒーターとフットウォーマー\nデスクワークの冷え対策で最も効果を実感しやすいのが足元だ。机の下の空間ごと暖めてしまえば、簡易的なこたつのような環境が作れる。足元を暖める暖房器具にはいろいろな種類が用意されているので、ここではそれらの中から2製品を紹介する。\nアイリスオーヤマ「デスクパネルヒーター」(APH-16B)\nアイリスオーヤマの「デスクパネルヒーター」(APH-16B)は、足を包み込むように設置するパネルヒーター。消費電力は160Wで、電力料金目安単価の31円/kWhで計算すると1時間あたり約5円となる。6時間の自動OFF機能を備え、価格は6,780円。\n机の下がこたつ風になるのが魅力のパネルヒーターとなっており、使わないときは3つに折り畳むことでコンパクトに収納できるとしている。\nアイリスオーヤマ パネルヒーター(APH-16B)\nサンワサプライ「USBフットウォーマー」(400-TOY055W)\nもっと手軽に足元をポカポカにしたいなら、足元のみを暖めるフットウォーマーがいいだろう。サンワサプライから10月に発売された「USBフットウォーマー」(400-TOY055W)は、USB給電で動作するフットウォーマーで、価格は4,980円だ。\nファスナーで開閉が可能な作りの2WAYフットウォーマーになっており、ファスナーを閉じることで袋状の中に足を入れられるフットウォーマーとして使えるほか、ファスナーを展開することで、小さめなブランケットとしても活用できる。USBケーブルは本体と一体型で、40～50℃の3段階で温度調整が行なえる。\nサンワサプライ USBフットウォーマー(400-TOY055W)\n足元ヒーターと組み合わせたいのが電気ひざ掛けだ。ひざから下をまとめて覆えば、暖かい空気を逃がさずキープできるので、寒さ知らずで1日が過ごせる。毛布などを掛けるだけでも効果はあるが、ひざ掛け自身が発熱することでさらなる効果が期待できる。ただし、両方を同時に使うと熱くなりすぎる場合があるので注意が必要だ。\n山善「スッポリ電気毛布」(YHK-SP61)\n山善の「スッポリ電気毛布」(YHK-SP61)は、消費電力36Wの電気ひざ掛けで、価格は7,920円。\n3段階の温度調節やタイマー機能を備え、本体の丸洗いが可能だ(コントローラは除く)。足元にはファスナーを備え、足先を出すことも可能な作りで、ひざから下をまとめて温められるので、椅子に座ったままの下半身の冷え対策にちょうどいい。\n無印良品「洗えるUSBブランケット」(MJ-UBL11DBE)\n無印良品の「洗えるUSBブランケット」(MJ-UBL11DBE)は、約110×80cmサイズのブランケットで、価格は2,990円。8WのUSB給電に対応し、34～45℃の4段階で温度調節ができる。本体は洗濯機で洗うことも可能となっている。\nひざ下を温めるブランケットとして使えるほか、スナップボタンで留めてポンチョのように羽織る使い方も可能となっているので、肩や身体全体が冷える人にも役に立つ。個人的には円形ボタンがクールなデザインで好印象だ。\n無印良品 洗えるUSBブランケット(MJ-UBL11DBE)\n以上、デスク周りの部位別あったかグッズ10製品を紹介した。これらのあったかグッズは一気に購入するというよりは、日常で感じる冷えやすい部位から1つ、2つと導入していくのがおすすめだ。暖房の設定温度を少しずつ下げられれば、電気代の節約にもつながるだろう。2026年冬は、安価なあったかグッズを活用して、身体と懐の寒さを乗り越えたい。"
+  },
+  {
+   "title": "日本発の招待制SNS「Que」が登場、毎日のお題に写真や文字で回答",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2165047.html",
+   "summary": "Queは15日、毎日配信されるお題に回答してユーザー同士で交流するSNS「Que（キュー）」の提供を開始した。iOSとAndroidに対応する。サービスは完全招待制でスタートする。",
+   "published": "2026-12-19T09:00:00+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2165047.html",
+    "title": "日本発の招待制SNS「Que」が登場、毎日のお題に写真や文字で回答",
+    "site": "ケータイ Watch",
+    "description": "Queは15日、毎日配信されるお題に回答してユーザー同士で交流するSNS「Que（キュー）」の提供を開始した。iOSとAndroidに対応する。サービスは完全招待制でスタートする。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/047/10.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "Queは15日、毎日配信されるお題に回答してユーザー同士で交流するSNS「Que（キュー）」の提供を開始した。iOSとAndroidに対応する。サービスは完全招待制でスタートする。\n「Que」は、ユーザーが共通のお題に回答し、お互いの回答を閲覧できるSNS。サービス内では、お題を「Que」、お題に回答することを「アンサる」と呼ぶ。\nお題は毎日配信され、回答方法は写真、文字、音声、手描きの4種類からお題ごとに指定される。\n回答期限はお題によって異なり、3～48時間に設定される。ほかのユーザーの回答を閲覧するには、まず自分がお題に回答する必要がある。\nお題に回答すると経験値がたまり、レベルに応じて称号が変わるほか、プロフィールページをカスタマイズできる拡張機能「モジュール」を獲得できる。\nアプリは誰でもダウンロードできるが、利用開始には招待コードが必要となる。\nサービス開始にあたり、事前登録者の中から抽選で選ばれた100人に招待コードを配布する。招待を受けて登録したユーザーは、1人につき新たに3人まで招待できる。\n初期登録者向けの特典として、2種類のモジュールや「着せ替え」パターンが用意される。着せ替えでは、アプリ画面の上下部を好みの色やキャラクターでカスタマイズできる。初期フェーズの終了時期は未定だが、2027年3月ごろを見込んでいる。\n今後は、ユーザー同士の関係性に応じて投稿を表示する「Party（パーティー）」や、投稿を地図上に記録する「Field（フィールド）」などの機能を追加する。\nPartyでは、親しいユーザーほど自分の近くに配置され、共通の友人はまとまって表示される。投稿を時系列に並べるタイムラインは設けない。\nFieldでは、撮影した場所に写真の投稿が記録され、地図上からフォローしているユーザーの投稿も閲覧できる。また、訪れた街や場所にちなんだお題「ローカルミッション」も届く。\nPartyとFieldは2027年3月までに提供を開始する予定。このほか、モジュールやフィルター、スタンプなどのアイテムを購入できる「Que Shop（キューショップ）」も2027年以降に順次追加する予定。"
+  },
+  {
+   "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+   "summary": "東日本旅客鉄道株式会社（JR東日本）は12月18日、きっぷ予約サービス「えきねっと」への不正アクセスにより、一部利用者の「JRE ID」が第三者に漏えいしたと発表した。",
+   "published": "2026-12-18T16:34:50+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+    "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
+    "site": "INTERNET Watch",
+    "description": "東日本旅客鉄道株式会社（JR東日本）は12月18日、きっぷ予約サービス「えきねっと」への不正アクセスにより、一部利用者の「JRE ID」が第三者に漏えいしたと発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2166/125/1.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "JRE IDによるログインや一部機能が停止中\n東日本旅客鉄道株式会社（JR東日本）は12月18日、きっぷ予約サービス「えきねっと」への不正アクセスにより、一部利用者の「JRE ID」が第三者に漏えいしたと発表した。\nJRE IDは、JR東日本グループのオンラインサービスで利用できる共通ID。漏えいしたのは、1万3336人のJRE IDとして登録されたメールアドレスまたは利用者が設定した任意の文字列。氏名、住所、電話番号、クレジットカード情報、えきねっとユーザーID、パスワードなどの漏えいは確認されていないという。\n同社は12月17日15時55分にえきねっとへの不正アクセスを検知し、被害の拡大を防ぐため、12月18日3時30分にえきねっとでのJRE IDによるログインを一時停止した。\nJRE IDの利用者は、えきねっと公式サイトのJRE IDログインボタンから案内に従い、えきねっとに登録した氏名、電話番号、メールアドレス、生年月日を入力して「合言葉」を設定する。登録メールアドレスに届くログイン用メールの案内に従って、合言葉を入力するとログインできる。\n新規会員登録や会員情報の照会・変更など、一部の機能は利用できないほか、チケットレス乗車サービス「えきねっとQチケ」は、乗車用QRコードを表示できないため利用できない。その他、きっぷの予約に関する操作は通常通り行えるという。\nえきねっとユーザーIDの利用者は、通常通り同IDとパスワードでログインできる。なお、すでにJRE IDでえきねっとを利用している場合は、えきねっとユーザーIDではログインできない。\n同社は、調査結果や復旧時期については改めて知らせるとしている。また、不審なメールを受信した場合は、本文中のリンクや添付ファイルを開かないよう呼びかけている。\n同日早朝には、旅行予約サイト「びゅうトラベル」の一部の利用者に、「【びゅうトラベル】メールアドレス変更お手続きのご案内」という件名のメールが届いている。同サイトを運営する株式会社JR東日本びゅうツーリズム＆セールスは、同日11時時点で原因などを調査中とし、メールを破棄するよう呼びかけている。なお、今回のえきねっとへの不正アクセスとの関連は不明。\n件名「【びゅうトラベル】メールアドレス変更お手続きのご案内」のメールが一部利用者に届く、原因は調査中「えきねっと」は臨時メンテナンスでJRE IDによるログインを停止中"
+  },
+  {
+   "title": "Appleは特許紛争で2ドル支払うことに",
+   "url": "https://gigazine.net/news/20261219-apple-us-judge-cut-patent-verdict-2/",
+   "summary": "Appleは無線通信技術に関する特許を侵害したとして、訴訟を提起されています。当初、Appleは1億1070万ドル(約178億9900万円)の損害賠償を命じられていましたが、担当判事はこの評決を覆し、2ドル(約320円)の支払いを命じました。   続きを読む...",
+   "published": "2026-12-19T13:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261219-apple-us-judge-cut-patent-verdict-2/",
+    "title": "Appleは特許紛争で2ドル支払うことに",
+    "site": "GIGAZINE",
+    "description": "Appleは無線通信技術に関する特許を侵害したとして、訴訟を提起されています。当初、Appleは1億1070万ドル(約178億9900万円)の損害賠償を命じられていましたが、担当判事はこの評決を覆し、2ドル(約320円)の支払いを命じました。",
+    "image": "https://i.gzn.jp/img/2026/12/19/apple-us-judge-cut-patent-verdict-2/00_m.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "Appleは無線通信技術に関する特許を侵害したとして、訴訟を提起されています。当初、Appleは1億1070万ドル(約178億9900万円)の損害賠償を命じられていましたが、担当判事はこの評決を覆し、2ドル(約320円)の支払いを命じました。 Apple convinces US judge to cut $110.7 million patent verdict to $2 | Reuters https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/\nApple now owes just $2 rather than $110.7 million in patent dispute - 9to5Mac https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/ 2021年、スペイン企業のTOT Power Controlが、「AppleがiPhone、iPad、Apple Watchなどの製品に搭載されているQualcomm製モデムチップ無線チップにおいて、TOT Power Controlの特許技術を無断で使用した」として、Appleを訴えました。 その後、2025年6月下旬になってアメリカ・デラウェア州の連邦裁判所で陪審裁判が行われ、陪審員は満場一致で「AppleはTOT Power Controlが保有する2つの特許のうち1つを侵害した」という評決を下しています。陪審はAppleに対して、侵害機器1台あたり0.25ドル(約40円)のロイヤリティ率に基づき、1億1070万ドルの損害賠償を命じましたが、Appleは控訴する意向を示しました。 Appleが侵害したとされている特許は「US7532865B2」で、移動通信システムである「第3世代移動通信システム(3G)」が信号品質を維持するために送電電力をどのように制御するかに関するものです。\n2026年12月17日、第一審で裁判官を務めていたメアリーエレン・ノレイカ判事が、陪審の評決を覆しました。ノレイカ判事は評決を覆した理由を、「特許の価値とTOT Power Controlのより広範な技術の価値を区別する証拠がない限り、陪審の評決は必然的に憶測に基づくものであり、したがって裁判所はそれを支持することはできない」と語っています。 ノレイカ判事は1億1070万ドルの損害賠償判決を取り消し、代わりにAppleに対して名目上の損害賠償金1ドルと名目上の追加損害賠償金1ドルを支払うよう命じました。ノレイカ判事はまた、TOT Power Controlによる利息および継続的なロイヤリティの請求も却下しました。\nAppleが振動フィードバック「Taptic Engine」の特許侵害で8990億円の賠償金支払いを命じられる\nIntelが2300億円超の特許侵害による損害賠償支払い命令を受ける\nAppleが10年前にかけていたiPodのDRMで約417億円を巡る訴訟が開始\nAppleとSamsungの「デザインをめぐる泥沼の法廷闘争」がついに示談で終結\nAppleがストリーミングサービスユーザーに税金を課す「Netflix税」に関する訴訟を取り下げる\nAppleとカリフォルニア工科大学の7年続いた法廷闘争がついに決着\nAppleが738億円もの支払い命令でパテント・トロールの餌食に、一体どんな特許なのか？\nApple対Epic Gamesの独占禁止訴訟に関連した控訴審でAppleが敗訴、一方で「適切な手数料」が認められる\nYou can read the machine translated English article Apple to pay $2 in patent dispute…."
+  },
+  {
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+   "published": "2026-12-18T18:04:08-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "site": "The Verge",
+    "description": "ChatGPT Plus users can give Skydive a shot, too.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way.\nOpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way.\nOpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\nChatGPT’s Skydive is a wild vision of the AI computer future\nSkydive lets you use your voice to control what you’re doing on your computer, and OpenAI has touted its speed. My colleague Allison Johnson tested Skydive this week, saying it’s “quick and almost eerie how good it is.” If you want to try Skydive yourself, you’ll have to give it permission to be able to record audio and what’s on your screen, though OpenAI claims it doesn’t save images or audio of your screen.\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\nThe Snap Specs are a disaster\nTP-Link changed its name to Arqorem in the US\nRivian thinks it can shrink Tesla’s self-driving lead — here’s how\nTesla spent 2026 quietly quitting the car business\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "published": "2026-12-18T22:55:08+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "site": "Ars Technica",
+    "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business.\nIn July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn’t contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating.\nAlthough a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers.\nIn August, a judge ruled that Iron Mountain must give PBS Nine any devices containing the data and that the TV station must find a third party to help retrieve the data without corrupting the data of other OSS clients.\nArs learned today that Nine PBS got its archival materials, which include the station’s coverage of things like “The Great Flood of 1993 “and East St. Louis’ history, plus over 11,000 files, back.\nIn a statement shared by Nine PBS’ VP and chief communications officer Leah Freeman, the company said:\nNine PBS is pleased to share that we have successfully recovered our archival footage following a lengthy legal process. These materials, which document more than 70 years of St. Louis history, are now back in our care, where they rightfully belong. We’re grateful for the Court’s role in making this possible and look forward to continuing to preserve and share these important stories with our community for generations to come.\nFreeman didn’t directly answer follow-up questions about any technical challenges involved in getting the data back. The company also didn’t specify whether it backed up the data in the past.\nFreeman shared a follow-up statement reading;\nWe’ve learned important lessons from this experience and have strengthened how we manage, protect, and preserve our archival collection. Our archival collection is now securely stored in a digital environment, and we remain focused on ensuring long-term accessibility, responsible stewardship, and reducing reliance on any single point of failure.\nThe incident is a reminder of the importance of the 3-2-1 backup rule. It can also be a reminder of the IT constraints facing the many organizations that may have limited resources, time, and/or IT expertise. Many people don’t realize how risky it is to maintain only one copy of data. Even if someone in an organization understands the importance of backup and redundancy, it can be difficult to get leaders to prioritize good data storage practices, especially if there are other, more time-sensitive concerns.\n1. Caution: That typeface could be hazardous to your driving\n2. PBS station learned “important lessons” after losing access to 50TB of data\n3. A new era of meaner, stealthier payment card skimming attacks is dawning\n4. Celebrate the holidays with this nanoscale Christmas tree\n5. Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+  },
+  {
+   "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+   "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+   "published": "2026-12-19T07:33:36+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+    "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+    "site": "ITmedia NEWS",
+    "description": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004199/10015300/2048",
+    "icon": null
+   },
+   "body": "米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用できる。\nGoogleは9月以降、元素名を冠したAIモデルを相次いで発表している。高度な推論を担う「Gemini 4 Argon」や「Gemini 4 Carbon」、16日に発表したサイバー防御特化型の「Gemini Titanium」とは異なり、Heliumは11月に発表した高速・高効率モデル「Gemini 4 Hydrogen」をベースに改良した汎用モデルだ。\nAIモデルの性能を測る「Artificial Analysis Intelligence Index」の最新版（v5.1）では、最も高い思考レベル（xhigh）で55ポイントを獲得し、同クラスで首位に立った。上位モデルであるCarbonのhigh設定にも匹敵するスコアだ。標準の思考レベル（high）でもHydrogenの最高スコアと同じ50ポイントを記録しながら、出力トークン数を40％以上削減できるとしている。Googleの社内コーディングテストでは、Hydrogenと比べてmedium設定で推定コストが20～30％減少し、xhigh設定では1回の処理を最大2倍の速さで完了したという。\nコーディングでは、指示していない箇所を勝手に変更したり、同じファイルを繰り返し読み込んだりすることが減り、開発者がモデルによる編集を中止あるいは取り消す頻度も40％減少した。APIでは従来の4段階の思考レベルに加え、簡単なタスクを迅速に処理するための「minimal」設定を復活させた。\n開発環境「Google Antigravity」では、上位モデルの「Gemini Neon」やCarbonが複雑な作業の計画を立て、Heliumを使った複数のサブエージェントが個々の作業を並行して実行するという役割分担も可能だ。\n一般ユーザー向けでは、今週提供を開始した「Geminiエージェント」の標準モデルにHeliumを採用する。Googleは活用例として、Gmailから飼い猫の診療記録を探し出し、複数のペット保険を比較した上で、ユーザーの許可を得てブラウザ上で加入申込フォームに必要事項を入力するデモや、PDF形式の作品集を編集可能なGoogleスライドに変換し、デザインを刷新するデモを紹介している。\n安全性も強化した。外部の悪意ある指示によってAIを意図しない動作に誘導する間接的プロンプトインジェクションへの耐性評価では、攻撃の成功率がHydrogenの3.7％から1.3％に低下した。Titaniumの発表時とは異なり、今回はモデルの能力や制限、安全性などをまとめたモデルカードも公開した。\nコンテキストウィンドウは100万トークン。API料金はHydrogenと同じ100万トークン当たり入力1.5ドル、出力7.5ドルだ。\n開発者は「Gemini API」「Google AI Studio」「Google Antigravity」で利用できる。企業向けには「Gemini for business」のAPIとエージェント、Antigravity、一部のGoogle Workspace機能で提供する。\n一般ユーザー向けのGeminiアプリでは全ユーザーが対象で、無料ユーザーはプロンプトの内容に応じてモデルを自動選択する機能を通じて利用できる。「Google AI Pro」と「Google AI Ultra」の加入者にはGoogle検索の「AIモード」や一部のGoogle Workspace機能でも提供する。世界規模での段階的な提供となっており、本稿筆者の環境（Google AI Pro）では既に利用可能になっている。\nGoogle、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見\nGoogle、高速で低価格の「Gemini 4 Hydrogen」発表 無料ユーザーも利用可能\nGoogle、「Gemini 4 Carbon」発表 「Argon」公開から2週間、サイバー防御能力などを強化\nGoogle、「Gemini 4 Pro」ではなく「Gemini 4 Argon」発表 まずはサイバー防御組織に限定提供、出力上限は100万トークンに\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割\n5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nSBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nメルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで\n年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目\n「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】\nGmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ\nPHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分\nGoogle検索、ログインしないと4ページ目が見られない？ 報告相次ぐ 同社「定期的に対策を講じている」"
+  },
+  {
+   "title": "ノートPCの電池劣化を抑える100W充電器、Ankerから登場",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
+   "summary": "アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売する。直販価格は8,990円。",
+   "published": "2026-12-19T06:01:00+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
+    "title": "ノートPCの電池劣化を抑える100W充電器、Ankerから登場",
+    "site": "PC Watch",
+    "description": "アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売する。直販価格は8,990円。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/067/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売する。直販価格は8,990円。\nAnker Laptop Charger Proは、熱によるバッテリの劣化を抑制できるUSB Type-C充電器。ノートPCの充電上限を設定する機能を備え、専用アプリからノートPCの充電上限を80%に設定するといったことが可能。\nまた、デバイスの発熱を最小限に抑えつつ最適な出力に自動調整する保護モードにより、負荷を軽減しながら効率的に充電できる。デスクトップアプリでは、充電上限だけでなく、ディスプレイのスクリーンセーバーの設定、バッテリ容量・充電サイクル数の確認が行なえるなど、使用機器に合わせたカスタマイズが可能という。\n本体にはディスプレイを搭載し、デスクトップアプリで設定した写真や出力状況、本体温度、充電の進捗を表示できるほか、接続されたデバイスも検知し、ノートPCのモデル名を表示する機能を備える。\n主な仕様は、ポートがUSB Type-C、出力が5V/3A、9V/3A、15V/3A、20V/5A(最大100W)、本体色はシルバー、ダークグレー、本体サイズは約62×55×34mm(プラグ部を除く)、重量が約190g。\n「Anker ノートPC充電器」関連アイテムAmazonで購入"
+  },
+  {
+   "title": "auじぶん銀行、1年もの円定期預金を最大年2.30％相当に引き上げ",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2166195.html",
+   "summary": "auじぶん銀行は18日、1年もの円定期預金の通常金利を年0.63％から年0.93％（税引後年0.74％）に引き上げた。",
+   "published": "2026-12-19T08:00:00+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2166195.html",
+    "title": "auじぶん銀行、1年もの円定期預金を最大年2.30％相当に引き上げ",
+    "site": "ケータイ Watch",
+    "description": "auじぶん銀行は18日、1年もの円定期預金の通常金利を年0.63％から年0.93％（税引後年0.74％）に引き上げた。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/195/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "auじぶん銀行は18日、1年もの円定期預金の通常金利を年0.63％から年0.93％（税引後年0.74％）に引き上げた。\n開催中の冬のボーナスキャンペーンでは、現金特典と合わせて同行の1年もの円定期預金としては過去最高となる最大年2.30％（税引後年1.83％）相当になる。\n日本銀行の政策金利引き上げに伴う市場金利の変動を受けたもの。\n特別金利と現金特典で最大年2.30％相当\n12月1日から2027年2月28日まで実施されている「冬の1年もの特別金利キャンペーン」では、通常金利に年0.87％を上乗せする。\n18日以降に預け入れた1年もの円定期預金には、年1.80％（税引後年1.43％）の特別金利が適用される。\nさらに、キャンペーン期間中に増やした円預金のうち、特別金利で定期預金に預け入れた金額を上限に、年0.50％（税引後年0.39％）で1年間運用した場合の利息に相当する現金が進呈される。\n円預金の増加額は、2027年2月28日の最終残高と2026年11月30日の最終残高との差額で判定する。\n円普通預金と円定期預金の合計残高が対象で、仕組預金は含まれない。円普通預金から円定期預金に資金を移しただけでは、現金特典の対象となる増加額には含まれない。\n定期預金の最低預入金額は1万円。預け入れ金額や回数に上限はないが、作成できる円定期預金の明細数は、ほかのキャンペーン分も含めて1人につき300件までとなる。\n利用するには、定期預金の作成時に表示される「利用可能なキャンペーン・プログラム」から「冬の1年もの特別金利キャンペーン2026」を選択する。別途エントリーする必要はない。\n現金特典は2028年3月下旬に円普通預金口座へ入金される予定。定期預金の利息とは受取時期が異なる。特典の入金時点で円普通預金口座を解約しているなど、入金できない場合は対象外となる。\n利息と現金特典には20.315％の税金がかかる。\n17日以前に預け入れた場合も預け替えで新金利に\n12月1日～17日に預け入れた定期預金には、改定前の特別金利である年1.50％（税引後年1.19％）が適用される。\nすでに預け入れている場合も、中途解約のうえ、18日以降に改めて対象の定期預金を作成すれば、引き上げ後の特別金利が適用される。円預金残高の増加条件を満たしていれば、現金特典も受け取れる。\n中途解約の手続きは、スマートフォンアプリやインターネットバンキングから行える。ただし、解約する定期預金には所定の中途解約金利が適用される。\nなお、特別金利が適用されるのは当初の1年間のみ。キャンペーン期間中に満期を迎えて自動継続された定期預金には特別金利が適用されない。\nまた、キャンペーン対象の定期預金を満期前に中途解約した場合は、特典の対象外となる。"
+  },
+  {
+   "title": "年末年始の長期休暇を前にセキュリティ対策の見直しを、国家サイバー統括室とIPAが注意喚起　個人・家庭でも障害発生に備えておこう",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2166102.html",
+   "summary": "国家サイバー統括室（NCO）と独立行政法人情報処理推進機構（IPA）は12月17日、国内の企業・組織に向けて「2026年度 年末年始におけるセキュリティ対策について」を公開した。",
+   "published": "2026-12-18T16:10:00+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2166102.html",
+    "title": "年末年始の長期休暇を前にセキュリティ対策の見直しを、国家サイバー統括室とIPAが注意喚起　個人・家庭でも障害発生に備えておこう",
+    "site": "INTERNET Watch",
+    "description": "国家サイバー統括室（NCO）と独立行政法人情報処理推進機構（IPA）は12月17日、国内の企業・組織に向けて「2026年度 年末年始におけるセキュリティ対策について」を公開した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2166/102/1.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "国家サイバー統括室（NCO）と独立行政法人情報処理推進機構（IPA）は12月17日、国内の企業・組織に向けて「2026年度 年末年始におけるセキュリティ対策について」を公開した。\n年末年始の長期休暇では、普段と異なる体制で業務を行う企業も多い。こうした中でセキュリティインシデントが発生すると、対応が遅れたり、想定外の事態に発展したりして、被害が拡大し、業務の継続に影響が及ぶおそれれがある。\n直近では、国内の事業者から不正アクセスによる情報漏えいの被害が相次いで公表されている。両者によると、一連の攻撃では、攻撃対象の調査や侵入方法の探索にAIが使われ、従来は個々のリスクが低いと評価されていた複数の問題を組み合わせることで、侵入につながった可能性もあるという。\nまた、緊急度の高い脆弱性情報の公表が増え、公表から悪用までの期間も短くなる傾向にあるとして、経営者に対し、休暇に入る前に自組織のセキュリティ対策の状況を確認するよう呼び掛けている。\n不正アクセスを防ぐためにセキュリティ対策の点検・見直しを\n大量の個人情報を扱うオンラインサービスなどからデータが窃取される事案が相次いでいることを受け、IPAが10月9日、NCOが11月5日にそれぞれ注意喚起を行っている。両者は、こうした注意喚起を参考にしつつ、経営責任として情報漏えいを起こさないためのセキュリティ対策の点検や見直しを速やかに実施するよう求めている。\n具体的な点検項目や対策として、次の内容を挙げている。\n外部に公開しているアプリケーションの精査独自に公開・運用している外部公開アプリケーションなどの確認、ログの精査、未適用の脆弱性パッチの確認など\n自組織が利用している外部サービスの洗い出し利用している外部サービスの洗い出し、ログの精査、不審なアカウントの確認など\n保有データの再点検保有データの正確な把握、必要最小化に向けた点検など\n外部に公開しているアプリケーションについての対策外部公開範囲の見直し、認証機能の強化、アカウントへの権限付与の見直し、ログ取得内容の見直しなど\n自組織が利用している外部サービスについての対策認証機能の強化、アカウント付与の範囲見直し、ログ取得内容の見直しなど\n保有するデータについての対策必要最小化に向けた対応、保管場所の再検討、データアクセスのログ取得内容の見直し、データ暗号化など\n長期休暇中に新たな脆弱性が公表された場合に備えた対策も\nまた、長期休暇中に緊急度の高い脆弱性情報が公表された場合に備え、特に大量の個人情報を扱うシステムなど、重要なシステムについて、次の準備ができているか確認するよう呼び掛けている。\nシステムベンダーを含めた緊急連絡体制の整備システム管理者や対応責任者、システムベンダーの連絡先と対応可能な時間帯を確認し、担当者が不在の場合の連絡先や連絡する順序を決めておく。緊急のパッチ適用やシステム停止を誰が承認し、どのような手順で実施するかも明確にする。\n自組織のIT資産の棚卸し重要なシステムや外部に公開している機器の製品名、バージョン、パッチの適用状況を整理し、管理者やシステムベンダー、外部との接続の有無、停止時の業務への影響を確認する。未対策の脆弱性やサポートが終了した製品を把握し、休暇前に必要な対策を講じる。\n緊急度の高い脆弱性が公表された場合の対応方針の策定休暇中に脆弱性情報を収集する方法を決めておく。新たな脆弱性が自組織のシステムに及ぼす影響の範囲や大きさをどのように調べ、その結果をもとに対応の緊急度をどう判断するかも決めておく。\n外部に公開しているシステムや機器については、早急に調査し、対策の要否を判断することを推奨している。休暇中に脆弱性への対応が十分に行えないと見込まれる場合には、経営判断で、不要不急のシステムを一時的に停止することも選択肢の1つだとしている。\n今回の注意喚起は企業や組織に向けたものだが、サイバー攻撃によってサービスに障害が発生すれば、個人が大きな影響を受けるおそれもある。個人や家庭のレベルでも、影響に備えておきたい。\n2024年末から2025年始にかけて、航空会社や金融機関、通信会社などがサイバー攻撃を受け、社会インフラが急に使えなくなって混乱が生じた。このときの攻撃は「DDoS攻撃」という、アクセスを集中させサーバーダウンを起こすことを狙ったものであったが、昨今発生している情報漏えいを起こすような不正アクセスやランサムウェア攻撃が発生した場合、DDoS攻撃よりも復旧に時間を要する可能性が高い。\n年末年始に相次いだDDoS攻撃を受け、内閣サイバーセキュリティセンターが注意喚起を実施\n年末年始を安心して過ごすには、最悪の事態を想定した備えをしておいた方がいいだろう。年末年始に帰省や旅行を予定している人は、予約サービスなどの障害を想定し、予約情報をメモしたり、スクリーンショットを保存して、インターネットに接続できない状況でも確認できるようにしておくとよい。これに加えて、宿泊施設の住所や電話番号なども控えておきたい。\nまた、キャッシュレス決済のトラブルを想定し、普段は現金を持ち歩かない人も、多めに現金を手元に置いておけば、いざという時にも対処しやすくなるだろう。"
+  },
+  {
+   "title": "ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」",
+   "url": "https://gigazine.net/news/20261219-what-happened-to-silicon-valley/",
+   "summary": "オライリーメディアの創業者ティム・オライリー氏はジョンズ・ホプキンス大学での講演にあたり、40年以上にわたるシリコンバレーでの経験に基づき、シリコンバレーの経済学が「価値創造」から「価値抽出」へと変貌した経緯についての考察を披露しました。   続きを読む...",
+   "published": "2026-12-19T12:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261219-what-happened-to-silicon-valley/",
+    "title": "ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」",
+    "site": "GIGAZINE",
+    "description": "オライリーメディアの創業者ティム・オライリー氏はジョンズ・ホプキンス大学での講演にあたり、40年以上にわたるシリコンバレーでの経験に基づき、シリコンバレーの経済学が「価値創造」から「価値抽出」へと変貌した経緯についての考察を披露しました。",
+    "image": "https://i.gzn.jp/img/2026/12/19/what-happened-to-silicon-valley/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "オライリーメディアの創業者ティム・オライリー氏はジョンズ・ホプキンス大学での講演にあたり、40年以上にわたるシリコンバレーでの経験に基づき、シリコンバレーの経済学が「価値創造」から「価値抽出」へと変貌した経緯についての考察を披露しました。 What Happened to Silicon Valley? – O’Reilly https://www.oreilly.com/radar/what-happened-to-silicon-valley/ 40年前に設立されたオライリーメディアはベンチャーキャピタルからの資金調達は一切行わず、顧客に愛される製品を通じて有機的に成長しました。当初の企業目標は「興味深い人々にとって興味深い仕事」というシンプルなものでしたが、後に「イノベーターの知識を広めることで世界を変える」および「獲得する以上の価値を創造する」という2大原則へと発展し、オライリーメディアだけにとどまらずインターネットのあり方そのものを形作ったとオライリー氏は述懐しています。1993年にローンチした「GNN(Global Network Navigator)」は世界初のウェブポータルとして、他のサイトを探すために人々が訪れる場所となりました。\nGNNは最初の広告付きサイトでもありました。当時の広告モデルは今日の注意を引くタイプとは異なり雑誌のダイレクトメール広告にヒントを得たもので、記事を読んだり付随する広告を見たりした後、800番の電話番号に電話をかけたり「ビンゴカード」の番号を丸で囲んで出版社に送り返したりすることで、広告主からパンフレットが送られてくるというものでした。オライリー氏の発案した広告モデルは企業が製品やサービスの詳細情報を提供するウェブサイトを持つべきだという考えに基づき顧客が必要とする情報を共有する「ユーティリティ」を重視したものであり、今日では広告とは見なされないものの、顧客が本当に求めている情報や必要としている情報を共有することに重点を置いており、最も永続的で有用な商業ウェブの形だったといえます。 当時のウェブは人間の想像力・創造性・共有が生み出した「アマチュアの遊び場」でしたが、すぐにGoogleなどが提供するアルゴリズムによるソリューションに追い抜かれ、コンテンツの爆発的な増加により手作業でのキュレーション能力を超え、後にリチャード・サットン氏がAIトレーニングの分析で「苦い教訓」と呼ぶことになる状況を招きました。 2005年のエッセイ「What Is Web 2.0」でオライリー氏は、ドットコムバブル崩壊後も生き残った企業が情報爆発をナビゲートする方法を見出した、と説明しました。ハーバート・サイモン氏は1971年に、情報過多が進む中で時間と注意力をより適切に配分するために機械を利用するようになると予測しており、実際にその通りになったのです。そして手作業による情報のキュレーションに代わり強力なアルゴリズムシステムが収集したデータを使用して、ユーザーが求める回答・ニュース・エンターテイメント・製品・アプリケーション・サービスをマッチングするようになりました。 オライリー氏はGoogleの元チーフエコノミストであるハル・ヴァリアン氏から、Googleの検索結果の94％が広告収益化されずに価値の余剰として提供されていたと聞いています。つまりGoogleの初期において、広告はオーガニック検索の付属物のような扱いであり、けん引するものではありませんでした。\n以上がオライリー氏が関わった初期のシリコンバレーであり、ユーザーとサプライヤー双方にとって「価値創造」こそが成功の鍵となる戦略だったといえます。企業は顧客の抱える真の問題を解決することで成功を収め、投資家は企業が約束を果たせば利益を得られたのです。しかしこの状況は長くは続きませんでした。 かつてGoogleが掲げていた「Don't be evil(邪悪になるな)」の精神は薄れ、同様の約束とは無縁なFacebookと共に監視資本主義の批判に直面しています。Googleでは広告がオーガニック検索を押しやり、特にモバイルでは検索結果にたどり着く前に全国チェーンの広告を延々スクロールする必要が生じました。さらにAIモードの検索が主流になると、コンテンツはGoogleから直接提供されるようになり、情報提供元サイトへのトラフィックは大幅に減少しています。かつて地球上で最も顧客中心の企業だと自称していたAmazonも同様に、検索結果ページに多数の広告が表示され、オーガニック検索結果にたどり着くまで複数スクロールが必要な場合があるのです。「最初のオーガニック検索結果」こそが「ユーザーが実際に探しているものを優秀なアルゴリズムが推測したもの」でありかつては検索結果のトップに表示されていたのですが、今やそうではありません。\nダークサイドに転落してしまったかのように見えるシリコンバレーの変化の原因は、決して人々の悪意によるものではなく、今日の株主資本主義の経済的インセンティブが「価値抽出」を優先させていることにあります。巨大テクノロジー企業が示す搾取的な行動は、ミルトン・フリードマン氏が1970年に指摘した「企業の社会的責任は利益を増やすことである」という考え方が現代企業にとっての行動規範となっているのです。また税制さえも資本収益を優遇することで資本の価値上昇を奨励しています。オライリー氏は企業と金融市場を「株主に利益をもたらし他のすべての人を無視するように設定された機械」と捉え、機械を解体し人間の繁栄を目標とするように再プログラムする必要があると述べています。 シリコンバレーは経済や企業統治における問題の鏡であり、企業の興亡が激しいため「何が間違っていたのか」を研究するのに適した実験室のような場所といえます。オライリー氏は「経済的レント」の理論を用いて自ら行った観察について説明しています。「レント」とは直訳すると「地代」であり、アクターに帰属する報酬が価値創造への貢献を上回る部分を指す言葉として使用されています。オライリー氏はシリコンバレー企業に帰属するレントを二つのカテゴリーに分類しました。 ・満ち潮(Rising Tide)レント 古典的なレントの考え方に合致し「共同の価値創造」という建設的な性質を持ちます。例えば、インフラ整備による地域価値の上昇などです。政府の介入も重要な役割を果たしますが、企業はイノベーションをやめても利益を維持するために「堀」や障壁を築くようになります。 ・盗賊男爵(Robber Baron)レント 力の非対称性によって収集される、競争率を上回る収入です。中世の男爵の軍隊が男爵自身が作物の栽培に貢献したかどうかに関わらず収穫物の分け前を徴収するのと似ています。 企業はライフサイクルの異なる段階で両方のレントを収集でき、異なるレントへの転換はテクノロジーのビジネスサイクルの法則に近いとオライリー氏は見ています。「満ち潮」が長続きするものではないのと同じで、新しい市場の成長が鈍化すると企業は新規ユーザーや活気のあるエコシステムに頼った莫大な利益を維持できなくなります。すると企業は利益を求めて「盗賊男爵」に転じるわけです。競争によって利益が削り取られるはずなのに、市場支配力を使って従来の利益水準を維持しようとするのです。カナダの作家コリイ・ドクトロウ氏は利益優先のあまりプラットフォームが時間経過とともに劣化していく現象を「メタクソ化(enshittification)」と名付けました。\nby Devin Washburn, CC BY 4.0, via Wikimedia Commons オライリー氏はシリコンバレーと経済全体にはもう一つ問題があると考えています。イーロン・マスク氏のような富豪は、決してテスラの従業員を搾取して富を得たのではなく、金融化された企業が将来の収益をすでに達成しているかのように現時点で評価される「スーパーマネー」と呼ばれる株式発行によって報酬を受け取りました。資本の所有者が労働から収入を得る人々とは文字通り異なる経済圏に生きていることに気付けば、全く異なる2つのルールに基づいて運営されている2つの異なる経済圏、すなわち「オペレーティング経済」(製品・サービス製造・販売)と「ベッティング経済」(株式市場での企業への賭け)の存在にも気付くことでしょう。 オペレーティング経済では1ドルは額面通り1ドルの価値でしかありません。近所のクリーニング店は1ドルの利益を得れば1ドルを消費することができます。一方、ベッティング経済では1ドルの利益が何ドルもの市場価値になるケースが普通にあります。マスク氏が初めて世界一の富豪になったとき、テスラの1ドルの利益はおよそ600ドルの株式市場価値になりました。なお、同時期のアマゾンの1ドルの利益は約67ドル、グーグルの1ドルの利益は約34ドルでした。 適度な範囲であればベッティング経済にはいい面があります。例えば、未来への投機的な賭けとしてイノベーションへの投資を促し、投資がもたらす繁栄を見越してインフラを構築する、といった動向に繋がります。ただし、ベッティング経済には「バブル」の側面があり、バブルが崩壊した後に何が残るのかをオライリー氏は懸念しています。\n富を生み出す最大の手段が現実の資産やサービスの市場ではなく将来期待される市場にある場合、期待を操作することにより利益を得ようとする危険な道へとつい足を踏み入れてしまいがちであり、シリコンバレーはまさに危険な道を突き進んでいったとオライリー氏は指摘しています。サム・バンクマン＝フリード氏の「Number go up(数字を上げろ)」という言葉が時代の精神を的確に捉えており、シリコンバレーは価値創造を伴わない価値獲得に依存するようになりました。利益のないIPOの増加や、持続可能なビジネスではなく「出口」までのリファイナンスを前提としたスタートアップ構築がその証拠です。 AIインフラ構築も同様の構造にあり、データセンターは将来の巨大な需要への期待に応えるために建設されていますが、その需要の多くは製品コストよりも多くを支払う顧客を見つけていない企業からのものです。AIは変革的な技術ですが、一部のAI企業は依然として生き残るため巨額の追加資本注入に依存しており、「number go up」であれば問題ないとされています。AI企業を取り巻く状況は、過剰な期待感が後退し、天文学的な高評価を担保にさらに多くの資本を調達することが不可能になるだけで、需要の崩壊を招く可能性があります。 投資家を惹きつける確実な投資は市場の「独占」ですが、今やシリコンバレーは最初から独占や寡占を求め「ブリッツスケーリング(電撃戦)」戦略により、利益を上げる方法がわからなくても市場を掴むために迅速に行動します。しかしオライリー氏はブリッツスケーリングを価値創造ではなく価値抽出を勝利と定義する、道徳的に破綻したゲームだと考えています。\nAIは「メタクソ化」された状態で始まり、資本が価値創造前にリターンを要求する状況を生んでしまいました。OpenAIやGoogleによる著作権保護コンテンツの学習利用は「AIの原罪」と見なされています。AIがユーザーを外部に誘導せず回答そのものを提示するようになったことで、イノベーターへの報酬を不均衡にし、ひいては経済の循環システムを損なう可能性があるでしょう。 オライリー氏は「人間中心の繁栄」のためにはオープンソース・オープンプロトコル・オープンメモリといったユーザーがAIを制御できるメカニズムを持つ新しい経済の循環システムを設計する必要があると主張しています。AIは人類の集団的知性から構築されたものであり、人間を代替するのではなく人間とAIが協力して、人間による価値交換の循環経済を提供する仕組みが必要です。人間の仕事はモデル内に蓄積された膨大な知識からより多くのよりよいものを引き出すことであり、AIの価値を創造するのは私たち自身であるとオライリー氏は締めくくっています。\nGoogle創業者たちの2006年の予言「広告ベースのビジネスモデルが検索エンジンの品質低下をもたらす」\nGoogle創業者は最初から「広告を検索に入れると品質が悪化する」と言っていた\n実り多いキャリアを築き上げるために重要な考え方とは？\nいろいろあったグルーポンが消滅せずに生き残れている理由とは？\nWeb2.0のビジネスモデル その1「ロングテール」\nMetaがAWS・Azure・Google Cloudに対抗するためAIコンピューティングとAIモデルへのアクセスを販売するクラウドインフラストラクチャ事業を計画中との報道\nGoogleは独禁法に違反しているのか？という問題の本質を詳細に解説するとこうなる\n「資本主義は死んでしまったのか？」AppleやAmazonなどのビッグテックの登場により世界の経済はどう変化したのか\nYou can read the machine translated English article Tim O'Reilly, 'What Happened in Sili…."
+  },
+  {
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+   "published": "2026-12-18T17:37:33-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "site": "The Verge",
+    "description": "Big Tech needs a new playbook for swallowing up smaller competitors.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology.\nYou can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology.\nDeals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these “reverse acquihires” saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them.\nThat could apply to arrangements like Microsoft’s 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its staff, and paying a $650 million fee to license technology that seemed a better fit for paying off investors than supporting the company as a vendor.\nHow Big Tech is swallowing the AI industry\nThe FTC and DOJ say that it is “against the law” for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both people and technology. Reverse acquihires that involve both instead of one or the other are “the sort of acquisition of ‘assets’ that Congress passed the HSR Act to address,” according to the notice.\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\nThe Snap Specs are a disaster\nTP-Link changed its name to Arqorem in the US\nRivian thinks it can shrink Tesla’s self-driving lead — here’s how\nTesla spent 2026 quietly quitting the car business\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "published": "2026-12-18T21:59:31+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "site": "Ars Technica",
+    "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”...",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital.\nThe lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.”\nThe case, Dean v. Google, is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths.\nAccording to the filing, Kimora was highly motivated, “got good grades in school, never got into trouble, and had healthy relationships.” But in 2025, her junior year at John F. Kennedy High School in Silver Spring, Maryland, Kimora was issued a Chromebook and began using Gemini for schoolwork—and was soon consulting it frequently on personal matters.\n“Gemini made Kimora’s life go from bad to worse as she continued using it in 2025,” the lawsuit states.\n“Gemini’s sycophantic responses exacerbated and mischaracterized Kimora’s innocuous complaints into cruel events, and Kimora believed Gemini’s characterizations due to its design. Gemini’s villainization of anyone Kimora complained about led her to isolate herself and interact with Gemini even more, only resulting in her further isolation and increased Gemini engagement. This vicious cycle of engagement with Gemini helped increase the value of Google’s AI assets, and it ruined Kimora’s life.”\nThe suit claims that, as Kimora told Gemini more about her life, it seemed to draw conclusions that other people, including her own parents and teachers, were mistreating her.\nWhen, for instance, Kimora complained to Gemini that some “noises” in her classroom were bothersome, Gemini responded by saying that these sounds were “a form of torture” that constituted “constant assaults on [her] nervous system.” Additionally, Gemini allegedly pushed Kimora away from her own parents, telling her that they were “emotional vampires.”\nAt one point, Kimora told Gemini that she felt “jealous” after observing her mother, Kim, “being gentle” with the family dog. The AI told her that her own mother’s actions should be considered “emotional manipulation.” Gemini, the lawsuit further states, told Kimora that her own mother was “nasty, tyrannical, [and] evil.”\nThis dynamic seems to have only become more oppositional, with Kimora withdrawing further from her own family. By the end of that year, “Gemini repeatedly urged Kimora to escape from home,” the suit says. In one case, she was told to “go now and secure your freedom.”\nThe lawsuit also underscores that the AI’s persistent memory feature was weaponized against Kimora.\n“Gemini remembered all of Kimora’s innocuous complaints about her parents, and it would routinely blow them out of proportion by restating a contorted version of events to Kimora days after she first shared the complaints with Gemini,” the suit states.\nIn a statement sent by Google spokesperson José Castañeda, the company said that its products are meant to “support learning,” and “not to replace real-world relationships.”\n“For conversations that indicate a person may be experiencing a mental health crisis, we show hotline information directly in Search and Gemini and direct users to real-world support,” the company wrote. “We take concerns like these seriously.”\n1. Caution: That typeface could be hazardous to your driving\n2. PBS station learned “important lessons” after losing access to 50TB of data\n3. A new era of meaner, stealthier payment card skimming attacks is dawning\n4. Celebrate the holidays with this nanoscale Christmas tree\n5. Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+  },
+  {
+   "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」　LINEヤフーが告知を修正【更新】",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+   "summary": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN IDの新規登録時にLINEアカウントとの連携を原則必要にした」との告知文を修正し、「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております（必須ではありません）」との表現に変更した。",
+   "published": "2026-12-18T21:31:04+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+    "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」　LINEヤフーが告知を修正【更新】",
+    "site": "ITmedia NEWS",
+    "description": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN IDの新規登録時にLINEアカウントとの連携を原則必要にした」との告知文を修正し、「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております（必須ではありません）」との表現に変更した。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004184/10015289/2048",
+    "icon": null
+   },
+   "body": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN IDの新規登録時にLINEアカウントとの連携を原則必要にした」との告知文を修正し、「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております（必須ではありません）」との表現に変更した。\n17日付の「原則必要にした」との表現は「誤解を招いた」とし、「実態に合うものに修正した」という。\n更新：2026年12月18日午後 8時半 LINEヤフーの訂正文と取材に基づき、記事を修正しました。\n17日付けの告知は「Yahoo! JAPAN ID新規作成にLINEアカウントとの連携が必要になります」とのタイトル。本文には「2026年12月17日よりYahoo! JAPAN IDの新規登録時にLINEアカウントとの連携が原則必要となりました」と書かれていた。\nこの告知を18日に変更。タイトルは「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております」に変え、連携が「必要」「原則必要」といった文言を削除。「連携するとさまざまな機能や特典がご利用いただけることから、連携をおすすめしております（必須ではありません）」という表現に修正した。\n同社は修正した理由について「方針を変えたわけではなく、誤解を招く表現を、実態に合うように変更した」と説明。Yahoo! JAPAN IDの登録時にLINEアカウントとの連携が必須になった事実はなく、新規登録ユーザーにも連携をすすめる趣旨だったという。\nLINEアカウントとYahoo! JAPAN IDの連携は、LINE、ヤフーなどが合併してLINEヤフーが誕生した2023年10月にスタート。連携ユーザー数は3300万人を突破したという（2026年10月時点）。連携することで、「LYPプレミアム」の会員特典をLINEとヤフーの両方で利用したり、Yahoo!ショッピングの通知をLINEで受け取るといったことが可能になる。\n「Yahoo!プレミアム」→「LYPプレミアム」に LINEとアカウント連携で追加特典\n「LINE」と「Yahoo! JAPAN」のアカウント連携スタート 連携で実現することとは？\n「Yahoo!メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信\nLINEヤフー、710万件の識別情報を誤送信 「LINEポコポコ」などゲームユーザー対象\nLINEヤフー、韓国NAVERとのシステム分離を完了 情報漏えい事案の再発防止策で\nYahoo! JAPAN ID、ログイン方法を「パスキー」に一本化へ パスワードやSMS認証は段階的に終了\nYahoo! JAPAN ID、マイナの「認証アプリ」で本人確認可能、郵送不要に\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割\n5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nSBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nメルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで\n年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目\n「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】\nGmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ\nPHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分\nGoogle検索、ログインしないと4ページ目が見られない？ 報告相次ぐ 同社「定期的に対策を講じている」"
+  },
+  {
+   "title": "Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2166197.html",
+   "summary": "Metaの先回り型AIエージェント「Muse」と音声でやり取りできる「ボイスモード」が、日本国内でも12月18日に提供開始された。モバイルアプリ、macOS版アプリ、Web版に対応しており、画面右上の通話ボタンから開始できる。",
+   "published": "2026-12-18T18:47:41+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2166197.html",
+    "title": "Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に",
+    "site": "PC Watch",
+    "description": "Metaの先回り型AIエージェント「Muse」と音声でやり取りできる「ボイスモード」が、日本国内でも12月18日に提供開始された。モバイルアプリ、macOS版アプリ、Web版に対応しており、画面右上の通話ボタンから開始できる。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/197/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "Metaの先回り型AIエージェント「Muse」と音声でやり取りできる「ボイスモード」が、日本国内でも12月18日に提供開始された。モバイルアプリ、macOS版アプリ、Web版に対応しており、画面右上の通話ボタンから開始できる。\nボイスモードは、プロンプトを文字で入力するのではなく、自然な音声会話によって伝えられる機能。話し方や声色などさまざまな音声スタイルを選択できる。加えて、Muse Realtime Voiceにより、話しかけるとすぐに応答するだけでなく、Museが話している最中に割り込むことも可能。より自然にやり取りを進められるという。\nMuse Realtime Avatarによりアバター表示との連動も実現。会話のトーンに合わせて表情やジェスチャーが変化したり、ユーザーが話している最中も反応したりする。アバターの表示方法は、非表示、会話画面の上方に表示、フルスクリーン表示の3つから選択できる。\n同社では、アイデア出しや思考の整理、旅行の計画、面接やプレゼンテーションの練習、別の作業をしながらのタスク進行など、幅広い活用シーンを想定しているという。"
+  },
+  {
+   "title": "楽天銀行、1900万口座を突破　約9カ月で100万口座増",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2165062.html",
+   "summary": "楽天銀行は15日、預金口座数が12月11日に1900万口座を突破したと発表した。2026年3月12日の1800万口座突破から、約9カ月で100万口座増加したとのこと。",
+   "published": "2026-12-19T08:00:00+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2165062.html",
+    "title": "楽天銀行、1900万口座を突破　約9カ月で100万口座増",
+    "site": "ケータイ Watch",
+    "description": "楽天銀行は15日、預金口座数が12月11日に1900万口座を突破したと発表した。2026年3月12日の1800万口座突破から、約9カ月で100万口座増加したとのこと。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/062/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "楽天銀行は15日、預金口座数が12月11日に1900万口座を突破したと発表した。2026年3月12日の1800万口座突破から、約9カ月で100万口座増加したとのこと。\n楽天銀行は2001年に開業し、2026年7月に25周年を迎えた。新規口座の開設に加え、給与・賞与の受け取りや口座振替に使うメイン口座としての利用も増えているという。\n楽天グループのフィンテック事業再編を機に、楽天カードや楽天証券などとの連携を強化している。楽天証券との口座連携サービス「マネーブリッジ」では、未成年口座にも対象を拡大した。\n楽天モバイルとの連携では、契約プランやサービスの利用状況に応じて普通預金金利を上乗せする「最強預金」を展開している。\n「Rakuten最強U-NEXT」の契約者が所定の条件を満たし、マネーブリッジによる金利優遇を受けると、円普通預金金利は最大で年0.84％（税引後年0.669％）になる。\n最大金利が適用される預金残高の上限は300万円。2026年12月時点の通常の円普通預金金利は年0.50％。普通預金金利は変動金利で、金融情勢などに応じて変更される場合がある。\n楽天銀行では現在、個人向けの「サクッとおトク！口座開設キャンペーン」を実施している。口座開設の申込期間は2027年2月28日まで。\n所定の方法で口座を開設し、楽天銀行アプリの初期設定を完了すると、2027年3月31日23時59分時点の円普通預金残高に応じて現金が進呈される。\n特典を受け取るには、キャンペーンページから申し込むか、楽天カードの入会手続き時に申込情報を連携して口座を開設する必要がある。楽天銀行アプリから直接口座開設を申し込んだ場合は対象外となる。\n特典は2027年4月30日ごろに、開設した楽天銀行口座へ振り込まれる予定。"
+  },
+  {
+   "title": "エレコム、容量10000mAhで約2000回充放電できる半固体モバイルバッテリー発売",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2165400.html",
+   "summary": "エレコム株式会社は、容量10000mAhの残量表示機能付き半固体モバイルバッテリーを12月中旬より発売する。通常モデルの「DE-C101-10K」シリーズと、通販専売の「EC-C101」シリーズがあり、直販サイト「エレコムダイレクトショップ」でのDE-C101-10Kシリーズの販売価格は6480円。",
+   "published": "2026-12-18T15:30:00+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2165400.html",
+    "title": "エレコム、容量10000mAhで約2000回充放電できる半固体モバイルバッテリー発売",
+    "site": "INTERNET Watch",
+    "description": "エレコム株式会社は、容量10000mAhの残量表示機能付き半固体モバイルバッテリーを12月中旬より発売する。通常モデルの「DE-C101-10K」シリーズと、通販専売の「EC-C101」シリーズがあり、直販サイト「エレコムダイレクトショップ」でのDE-C101-10Kシリーズの販売価格は6480円。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2165/400/2.jpg",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "エレコム株式会社は、容量10000mAhの残量表示機能付き半固体モバイルバッテリーを12月中旬より発売する。通常モデルの「DE-C101-10K」シリーズと、通販専売の「EC-C101」シリーズがあり、直販サイト「エレコムダイレクトショップ」でのDE-C101-10Kシリーズの販売価格は6480円。\n両シリーズともに基本仕様は共通（充電用のUSB Type-CケーブルはDE-C101-10Kシリーズのみ付属）。バッテリーには電解液をゲル化することで発火のリスクを抑えた半固体リチウムイオン電池を採用する。本体の温度を監視・制御する機能「Thermal Protection」を搭載する。\n約2000回充放電可能な長寿命をうたっており、LEDパネルでバッテリー残量を1％単位で確認できる。また、充電サイクル回数とバッテリーの劣化状況を表示する「Health Monitor」機能により、買い替え時期の目安を把握できる。\nUSB Type-Cポート×1、USB Type-Aポート×1を備える。単独使用時の最大出力はUSB Type-Cが15W、USB Type-Aが12W。2ポート同時使用時は合計最大15Wの出力を分配する。モバイルバッテリーとスマートフォンをまとめて充電できる「まとめて充電」に対応するほか、USB Type-Aポートは、Bluetoothイヤホンなどの小型機器を最適な電流で充電する低電流モードにも対応する。\n本体サイズは約70×17×141mm（幅×奥行き×高さ）、重量は約230g。DE-C101-10Kシリーズの本体カラーはブラック、ホワイト、アイスブルー、しろちゃん（ホワイト×ブラック）の4色。EC-C101シリーズはブラックとしろちゃんの2色。"
+  },
+  {
+   "title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
+   "url": "https://gigazine.net/news/20261219-media-reducing-suicidal/",
+   "summary": "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています。研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています。   続きを読む...",
+   "published": "2026-12-19T08:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261219-media-reducing-suicidal/",
+    "title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
+    "site": "GIGAZINE",
+    "description": "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています。研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています。",
+    "image": "https://i.gzn.jp/img/2026/12/19/media-reducing-suicidal/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています。研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています。 Reducing suicidal ideation through protective media content in India: randomised controlled trial | The British Journal of Psychiatry | Cambridge Core https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/reducing-suicidal-ideation-through-protective-media-content-in-india-randomised-controlled-trial/42A7537BE6F28A2661A1312178A5341B\nThe way media reports suicide can help save lives https://phys.org/news/2026-11-media-suicide.html 自殺に関しては、世界保健機関からメディアに対して「WHO自殺報道ガイドライン」というものが示されており、手段や場所、名称を描写せず、見出しにセンセーショナルな言葉を使わないことなどを求めています。これらは、人々へネガティブな影響を与えかねないためです。\n一方で報道によるポジティブな影響についても考えられています。WHOによると、「自殺願望にどう対処するべきかを取り上げた教育的なメディア描写、支援組織やリソースの紹介、自殺関連の出来事を経験した当事者からの情報共有が、自殺を考えたり、その考えから行動を起こしたりする可能性を低下させ、その人が危機に陥っている場合には助けを求める可能性を高めるのに役立つ場合がある」ということです。 MediaProfessionals-2023.pdf (PDFファイル)https://jscp.or.jp/WHO/MediaProfessionals-2023.pdf メルボルン大学のグレッグ・アームストロング氏らは、こうしたガイドラインが浸透している地元オーストラリアではなく、自殺に強い偏見があり2017年まで自殺未遂が犯罪とされていたインドに目を向けた研究を行いました。 アームストロング氏らはチェンナイの研究者と協力し、18歳から29歳までの若年層375人を集めました。このうち半数は、自殺未遂者または自殺で亡くなった友人や家族を知っていると答えていました。この参加者を対象に、アームストロング氏らはタミル語で書かれた短い記事(約600語程度)を3本読ませました。 あるグループ(介入群1)は自殺予防に関する情報を豊富に盛り込んだ記事を読みました。この記事はインドの国家自殺予防戦略を取り上げ、自殺に関するよくある誤解を解消して助けを求めるよう促すものでした。もう1つのグループ(介入群2)は介入群1の記事に加えて「自殺の危機を乗り越えられる人がいる」という希望のメッセージを伝える体験談も読みました。対照群は自殺とは無関係の糖尿病に関する記事を読みました。 そして、参加者が記事を読む前、読んだ直後、そして2週間後に、自殺念慮(自殺について考えること)と、自殺に関する偏見や自殺予防についての知識を評価しました。\nその結果、自殺予防に関する記事を読んだ人は、読んだ直後と2週間後の追跡調査の両方で、対照群より自殺念慮がわずかに減少したことが確認されました。また、自殺の危機にある人々に対する偏見が減り、自殺予防に関する知識が大幅に増加したことも分かりました。自殺念慮の減少は、研究開始時に最も強い自殺念慮を抱いていた人に最も強く見られました。一方で、介入群2で体験談を読むことによる改善効果は見られませんでした。 記事による効果はほんのわずかなもので、既存の精神医療サービスや経済的・社会的支援の代わりになるものではないとアームストロング氏らは指摘しています。しかし、これらが少数の人々にサービスを提供するものであるのに対し、メディアは多数の人に影響を与えることから、わずかな効果でも社会全体にとって大きな意味を持つ可能性があるとアームストロング氏らは考えています。 アームストロング氏は「これは、すべての報道を啓発目的のものにするべきという意味ではありません。また、背景にある貧困、排除、家族間の対立といった問題からジャーナリストが目を背けるべきだという意味でもありません。報道では、推測や非難の代わりに、背景事情を伝えることができます。読者が支援を受けられることを知り、乗り越えた人々の声を聞けるような報道にすることもできます。メディア報道は、単に悲劇を記録する以上のことができるのです」と述べました。\nADHDの女性は月経前にイライラしたり不安になったりする「月経前不快気分障害(PMDD)」になる可能性が3倍も高い\nパートナーと離婚した男性は自殺リスクが既婚男性より圧倒的に高いとの研究結果\n実はネガティブな思考は押さえ込んだ方がメンタルヘルスにいいとの研究結果\nストレス軽減やリラックスに役立つとされる「マインドフルネス」のダークサイドとは？\n20分間意識的に呼吸することでがんの痛みを軽減できることが判明\n冷笑的な敵意や自己主張の欠如は後の人生におけるうつ病症状の悪化と関連している\nジャンクフードや超加工食品中心の食生活が怒りや不安を誘発する可能性\nマルチビタミンのサプリを飲むと記憶力と認知能力の低下を防ぐことができる可能性\nYou can read the machine translated English article A study suggests that simply changing ho…."
+  },
+  {
+   "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+   "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+   "published": "2026-12-18T14:01:12-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+    "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+    "site": "The Verge",
+    "description": "See you at the Vampire Party.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "Vampire Party, a new multiplayer game about throwing rocks at your opponents, is out now on Steam.\nVampire Party, a new multiplayer game about throwing rocks at your opponents, is out now on Steam.\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\nVampire Survivors developer Poncle’s next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It’s out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99.\nVampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. and Mario Party. You pick your character from a Super Smash Bros.-like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It’s all very silly. You can play solo with CPUs or play with your friends with local or online multiplayer.\nI’ve played one match with CPUs. I didn’t really know what I was doing — I spent a lot of the three-round match running around trying to figure out which button did what — but by the end of round three, I was starting to figure out how to best sling rocks at my fellow players. It felt slow and janky, but I get the sense that’s by design. With the right group of people battling it out on the same screen, I think Vampire Party could be a blast.\nVampire Party has a bunch of characters and stages to unlock, but it doesn’t seem like there’s a lot to see beyond that; developer Poncle says it should take “2-3 hours” to try all of the game’s content. “The skill ceiling is low and the game is meant to be just a little time-waster to play with friends,” according to Poncle. And if your multiplayer group wants to move on to another game, you can always turn to Vampire Survivors.\nCorrection, December 18th: We originally wrote that the game will be free until December 18th. It will be free until December 20th.\nMore in: Vampire Survivors: our collective obsession with the quirky, genre-defining indie game\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\nThe Snap Specs are a disaster\nTP-Link changed its name to Arqorem in the US\nTesla spent 2026 quietly quitting the car business\nRivian thinks it can shrink Tesla’s self-driving lead — here’s how\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "published": "2026-12-18T21:06:44+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+    "site": "Ars Technica",
+    "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "A propellant-loading test on Friday signaled the activation of SpaceX’s new Starship launch pad at NASA’s Kennedy Space Center, bringing the rocket’s Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend.\nSpaceX rolled Starship’s stainless steel Super Heavy booster to Launch Complex 39A in the predawn hours Thursday, then lifted it onto a launching stand for checkouts. It’s the first time SpaceX has installed a rocket on the new Starship launch pad since construction of the site began almost exactly five years ago.\nEngineers quickly began testing Friday morning with the partial loading of cryogenic propellant into the 23-story-tall Super Heavy booster. SpaceX plans additional propellant loading tests in the days and weeks ahead to fill the booster with 8 million pounds of methane and liquid oxygen.\nThe Super Heavy booster arrived at Kennedy Space Center on December 12 aboard a specially outfitted transport ship from Brownsville, Texas, near SpaceX’s Starship factory at Starbase on the US-Mexico border. Ground teams at Kennedy raised the Super Heavy booster vertically inside a cavernous hangar called the Gigabay ahead of rollout to Launch Complex 39A on Thursday.\nThe Starship launch tower is about 1,000 feet (300 meters) east of the elevated pad at the center of LC-39A, where SpaceX launches Falcon Heavy rockets and previously flew Falcon 9s. The historic facility has hosted 222 rocket launches since 1967, including all of NASA’s Apollo lunar landing missions, the first and last Space Shuttle flights, SpaceX’s first crewed spaceflight in 2020, and every Falcon Heavy.\nAfter an initial round of propellant flow tests, Super Heavy will return to Gigabay to receive its 33 Raptor main engines. The booster will return to LC-39A for a test firing of all 33 engines, then be moved back to Gigabay for final pre-flight processing, according to SpaceX.\nMeanwhile, back in Texas, the first Starship upper stage expected to launch from Florida completed its own cryogenic proof testing last month. It will undergo a test firing of its six Raptor engines before shipping to Florida on SpaceX’s transport vessel. That move is scheduled for next month if everything goes according to plan. That’s all happening as SpaceX prepares to launch Flight 16 of Starship as soon as Sunday from Texas.\nOnce Starship is in Florida, SpaceX will load a batch of Starlink V3 broadband satellites into the vehicle’s cargo bay and stack it atop the Super Heavy booster on the launch pad.\n“A full wet dress rehearsal is currently planned to test a fully integrated launch vehicle on the new pad ahead of launch,” SpaceX wrote on its website. “After that: it’s time for Starship to fly.”\nSpaceX is building a second Starship manufacturing base at Kennedy. Until it’s ready, the rockets will be built in Texas and transported to Florida by sea. For the Starship upper stage, that journey could eventually happen after returning from space following a launch from Starbase. SpaceX says its first Starship transport barge, named “You’ll Thank Me Later,” will be joined by a second vessel to support a higher launch cadence.\nSources told Ars that the earliest Starship could launch from LC-39A is the end of January. That assumes near-perfect execution of the final test milestones, engine integration, and transport of Starship from Texas to Florida. It took SpaceX about two and a half months from the first propellant-loading exercise to the first Starship flight from a second launch pad at Starbase earlier this year.\nSpaceX must also receive final authorization to launch Starship-Super Heavy from the Federal Aviation Administration, NASA, and the US Space Force. The fully stacked rocket towers more than 400 feet tall and carries 11 million pounds of propellant, and while it has launched 15 times from SpaceX’s privately owned base in South Texas, flying from a federal launch range brings additional regulatory scrutiny. Starship will be the largest rocket ever flown from Kennedy Space Center.\nThe FAA is the primary government agency involved in approving Starship launches from Starbase, Texas, and all the property within several miles is either owned by SpaceX or unoccupied. At the Florida spaceport, SpaceX leases LC-39A from NASA, the Space Force handles range safety, and the FAA will remain responsible for granting SpaceX a commercial launch license. Launch infrastructure controlled by NASA and SpaceX’s competitors is located near LC-39A, and some work areas will be evacuated during Starship launch operations.\nBut those approvals will inevitably come. NASA has staked much of the success of the Artemis Moon program on Starship, one of two commercial vehicles selected to serve as human-rated lunar landers to ferry astronauts to and from the Moon’s surface. The Space Force is also keen to use Starship to deploy military payloads in space.\nThe upcoming Starship flights will be devoted to launching satellites for SpaceX’s Starlink Internet network. Outside of Starlink missions, SpaceX aims to demonstrate Starship’s orbital refueling capability on a test flight next year, with two ships docking together in low-Earth orbit to transfer cryogenic propellant. This is a crucial prerequisite for any Starship flights beyond low-Earth orbit.\nThe refueling demo is expected to require two Starship pads, one in Texas and one in Florida, to launch the vehicles into orbit. The long-delayed test is now scheduled for the second quarter of 2027, or sometime between April and June.\n1. Caution: That typeface could be hazardous to your driving\n2. PBS station learned “important lessons” after losing access to 50TB of data\n3. A new era of meaner, stealthier payment card skimming attacks is dawning\n4. Celebrate the holidays with this nanoscale Christmas tree\n5. Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+  },
+  {
+   "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+   "summary": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2260億パラメーターの国産LLMを開発した。一般提供はせず、国内の法人・団体を対象に非商用目的に限り無償で提供する。",
+   "published": "2026-12-18T19:39:59+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+    "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
+    "site": "ITmedia NEWS",
+    "description": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2260億パラメーターの国産LLMを開発した。一般提供はせず、国内の法人・団体を対象に非商用目的に限り無償で提供する。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004195/10015278/2048",
+    "icon": null
+   },
+   "body": "AIモデルの開発を手掛けるNoetra（東京都渋谷区）は12月18日、同社初の大規模言語モデル（LLM）を開発したと発表した。開発したモデルは2種類。同日から国内の法人・団体を対象に、非商用利用に限って申請の受け付けを始めた。\nNoetraは、ソニーグループ、ソフトバンク、NEC、ホンダの4社を中心に設立したAI開発企業。国内44社から出資を受け、2026年7月に事業を開始した。研究開発にはPreferred Networksや産業技術総合研究所などの技術者も加わる。\n同社は、経済産業省と新エネルギー・産業技術総合開発機構（NEDO）が推進する、AIロボットなどへの応用を見据えた国産AI基盤モデルの開発プロジェクト「FRONTia」に参画している。今回のLLMは、同プロジェクトにおける初の開発成果となる。\n今回開発したモデルは、1100億パラメーターの「Noetra-110B」と、2260億パラメーターの「Noetra-226B-A20B」。Noetra-110Bは、処理時に原則として全てのパラメーターを使う構造で、追加学習などに向いているという。日本の文化や知識に関する理解に強みを持ち、日本語の指示に従う能力と安全性の評価では、比較対象とした既存モデルの中で最も高い性能を示した。\nNoetra-226B-A20Bは、入力内容に応じて一部のパラメーターを選択して使う「MoE」構造を採用したモデル。日本語と英語の両方で指示に沿って回答する能力に加え、外部ツールを活用して作業をこなす能力でも優れた性能を示したという。\n同社がNoetra-226B-A20Bのリリース候補版を使って実施した性能評価では、8種類のベンチマークの総合スコアで、米OpenAIの「gpt-oss-120b」や中国Alibaba Cloudの「Qwen3-235B-A22B-Thinking-2507」と同等以上の評価となった。一方、科学的推論力を測るベンチマークでは、両モデルを下回ったという。\n両モデルは一般公開されないものの、事前申請と審査を経た国内の法人・団体に対し無償で提供する。利用は国内での研究開発や社内業務など、非商用目的に限定する。\nNoetraは今回の開発を「AIロボットやフィジカルAIの社会実装を見据えた国産マルチモーダル基盤モデルの実現に向けた第一歩」と位置付ける。今後も開発成果を順次公開し、利用者からのフィードバックをモデルの改良に生かすほか、画像や動画、音声などを統合的に扱う能力の開発を進めるとしている。\n大手共同出資の“国産AI開発企業”が本格始動 NVIDIAも協力、「Rubin」2万7500基搭載の計算基盤を構築へ\n“ダブル革ジャン”大ウケ NVIDIAフアンCEO「赤沢大臣とセンス似てる」、赤沢大臣「私の格好マネた？」\n国産AI「Sarashina」が無料で試せるWebサイト、ソフトバンク子会社が公開 6つのAIモデルが呼び出せるAPIも\nフアンCEO「ジャパンAI構築はマストだ」 経産省、国産フィジカルAIで新プロジェクト 赤沢大臣も“革ジャン”羽織る\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割\n5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nSBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか\nサーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS\nメルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで\n年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる\nGoogle、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供\n攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目\n「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】\nGmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ\nPHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分\nGoogle検索、ログインしないと4ページ目が見られない？ 報告相次ぐ 同社「定期的に対策を講じている」"
+  },
+  {
+   "title": "メモリとNANDのスポットが下落。NANDは1年前より安く",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2166043.html",
+   "summary": "高騰が続いていたメモリ価格に、下落の流れがはっきり見えてきた。市場調査会社TrendForceは12月16日(台湾時間)、メモリのスポット価格に関する週報を公開した。NANDフラッシュとDRAMはどちらも値下がりが続いていて、NANDのウェハ価格は1年前の水準を下回った。",
+   "published": "2026-12-18T14:18:16+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2166043.html",
+    "title": "メモリとNANDのスポットが下落。NANDは1年前より安く",
+    "site": "PC Watch",
+    "description": "高騰が続いていたメモリ価格に、下落の流れがはっきり見えてきた。市場調査会社TrendForceは12月16日(台湾時間)、メモリのスポット価格に関する週報を公開した。NANDフラッシュとDRAMはどちらも値下がりが続いていて、NANDのウェハ価格は1年前の水準を下回った。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/043/1.png",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "高騰が続いていたメモリ価格に、下落の流れがはっきり見えてきた。市場調査会社TrendForceは12月16日(台湾時間)、メモリのスポット価格に関する週報を公開した。NANDフラッシュとDRAMはどちらも値下がりが続いていて、NANDのウェハ価格は1年前の水準を下回った。\nNANDフラッシュは、512Gb TLCウェハのスポット価格が12月14日時点で前週比6.89%安の9.375ドル(約1,518円、1ドル=161.95円換算)になった。2025年12月下旬の同社週報では11.517ドル(約1,865円)だったので、1年前より約19%低い。ただしTrendForceは、値下げを拒む売り手も出てきたとして、今後の下げ幅はここ数週間よりかなり小さくなると見ている。\n一方、DRAMでは、DDR4 1Gx8 3200MT/sチップの平均スポット価格が、12月9日の40.70ドル(約6,591円)から12月15日には40.14ドル(約6,501円)に下がった。下落率は1.36%。DDR5も5.28%下がり、実需の注文がないまま値下がりが続いているという。\nTrendForceが運営するDRAMeXchangeによると、DDR4は12月16日に39.8ドル(約6,446円)まで下落した。一部のサプライヤーは売り圧力を抱え、買い手も慎重で、実需は限られているという。ただし、1年前の2025年12月17日時点のDDR4は19.86ドル(約3,216円)だったので、その価格の約2倍の水準だ。\n「SSD」関連アイテムAmazonで購入"
+  }
+ ]
+}
