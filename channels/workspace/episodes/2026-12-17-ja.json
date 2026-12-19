@@ -1,0 +1,311 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-17",
+ "lang": "ja",
+ "title": "ジェミニエージェント、ビジネス版にも",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月十七日木曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月17日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は四本のニュースをお届けします。",
+   "show": "今日は4本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ビジネス版にエージェント",
+   "points": [
+    "ビジネス向けプランに搭載",
+    "Gmailやドキュメントで使える",
+    "他社モデルは既定でオフ"
+   ],
+   "details": [
+    "Gemini for business が、対象の Google Workspace Business プランに含まれるようになった",
+    "Business Standard と Plus では、Gmail、ドキュメント、ドライブ、カレンダーなどで同じ Gemini エージェントが使える。Starter はウェブとモバイルで利用できる",
+    "管理者向けに、他社のモデルと前払いの従量課金クレジットは既定でオフ。使うには管理者の明示的な有効化が必要"
+   ],
+   "lines": [
+    {
+     "say": "ジェミニのエージェントが、ワークスペースのビジネス向けプランにも入るようになりました。",
+     "show": "Geminiエージェントがビジネス版に"
+    },
+    {
+     "say": "ビジネススタンダード以上では、ジーメールやドキュメント、ドライブの中でも使えます。",
+     "show": "Business Standard以上はアプリ内でも"
+    },
+    {
+     "say": "管理者の方は、他社のモデルや追加の課金が、最初はオフになっている点も押さえておきましょう。",
+     "show": "他社モデルと追加課金は既定でオフ"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+    "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "同僚エージェント",
+   "points": [
+    "ミニズというエージェント",
+    "個人用とチーム用の2種類",
+    "12月19日までに順次提供"
+   ],
+   "details": [
+    "特定の小さな業務をこなす「同僚エージェント」minis が用意され、新入社員のように仕事を割り当てられる",
+    "チーム用の minis は専用のメールアドレスとアカウントを持つが、アクセスできるのは明示的に共有したフォルダーやスレッド、Chat のスペースだけ",
+    "現在はプレビューで、米国時間12月19日までに順次提供が始まる"
+   ],
+   "lines": [
+    {
+     "say": "続いては、同僚のように働くエージェント、ミニズのお話です。",
+     "show": "同僚エージェント「minis」"
+    },
+    {
+     "say": "新入社員のように、決まった仕事を割り当てられるそうです。",
+     "show": "新入社員のように仕事を任せる"
+    },
+    {
+     "say": "チーム用のミニズが見られるのは、共有したフォルダーやスペースだけなので、安心して任せやすそうですね。",
+     "show": "見られるのは共有したものだけ"
+    }
+   ],
+   "url": "https://japan.zdnet.com/article/35256218/",
+   "link": {
+    "url": "https://japan.zdnet.com/article/35256218/",
+    "title": "「Google Workspace」に「同僚エージェント」登場--固有のIDを持ち業務を処理",
+    "site": "ZDNET Japan",
+    "description": "Googleの企業向けAIエージェント「Geminiエージェント」が「Google Workspace」に標準搭載されるほか、特定の業務をこなすAIエージェント「minis」も登場した。minisに備わった安全対策のおかげで、エージェントがシステム内で暴走することを懸念している企業にとって、魅力的な選択肢となる可能性がある。",
+    "image": "https://japan.zdnet.com/storage/2026/12/11/7b587f90480df16b757e843ccbfe7fa8/large-Google-Workspace-mini-agents.jpg",
+    "icon": "https://japan.zdnet.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "チャットのAIが逐次表示",
+   "points": [
+    "回答を少しずつ表示",
+    "会話をセッションで整理",
+    "開発者の設定で有効に"
+   ],
+   "details": [
+    "Google Chat API の強化で、Chat 上の AI エージェントが進み具合や回答を少しずつ表示できるようになった",
+    "1対1のメッセージは話題ごとのセッションに整理され、過去のスレッドに戻れる。利用者は途中で止めることもできる",
+    "管理者の設定も利用者の設定もなし。開発者が有効にしたアプリで使える。すべての Workspace のお客様と個人アカウントが対象"
+   ],
+   "lines": [
+    {
+     "say": "次は、グーグルチャットのエーアイエージェントの改善です。",
+     "show": "Chat の AI エージェントが改善"
+    },
+    {
+     "say": "答えができた部分から少しずつ表示され、作業の進み具合も見えるようになります。",
+     "show": "回答や進み具合を少しずつ表示"
+    },
+    {
+     "say": "管理者の設定は特になく、開発者が有効にしたアプリで使えます。",
+     "show": "管理者の設定は不要"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+    "title": "Google Workspace Updates: AI agents in Google Chat now support message streaming and sessions for an improved experience",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiaJPvWFRaOwHTA2jh0VNCeeaZybQfnwMEf9dOTbJLIDGo-nfbGw3-DSwgJclErvI27LqSfEU9iHUnTMbH61FD4ocXzNt5YYxAILTK640sPqtcZjBnaYIeXNDwiUf7D6_bS5urYd7i7GBjO-CLli7nWWL9mYO4vxzhCY_ud01Q5AXJS4_ml5ZOhJz8jxI/w1200-h630-p-k-no-nu/AI%20agents%20in%20Google%20Chat%20now%20support%20message%20streaming%20and%20sessions%20for%20an%20improved%20experience%20-%207293%20-%207294%20-%201.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "Vidsの動画生成",
+   "points": [
+    "1月31日まで25本に拡大",
+    "ふだんは月4本",
+    "個人とWorkspaceが対象"
+   ],
+   "details": [
+    "2027年1月31日まで、Google Vids で AI 動画を無料で最大25本まで作れる",
+    "ふだんの月4本から増える期間限定の特典",
+    "個人の Google アカウントと Google Workspace アカウントのすべてが対象"
+   ],
+   "lines": [
+    {
+     "say": "最後は、グーグルビッズの期間限定の特典です。",
+     "show": "Google Vids の期間限定特典"
+    },
+    {
+     "say": "一月三十一日まで、エーアイ動画を最大二十五本まで作れます。ふだんは月四本です。",
+     "show": "1月31日まで最大25本（通常は月4本）"
+    },
+    {
+     "say": "年明けの宣伝動画などを、今のうちに作っておくのもよさそうですね。",
+     "show": "年明けの準備にも"
+    }
+   ],
+   "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+   "link": {
+    "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+    "title": "Generate more AI videos in Google Vids through January 31",
+    "site": "Google",
+    "description": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-1440x810.png",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ジェミニのエージェントがビジネス版に広がるなど、エージェントの話題が中心でした。",
+   "show": "エージェントの話題が中心でした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 102.39,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.491,
+   "show": "あさワークスペース通信です。12月17日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.741,
+   "end": 10.247,
+   "show": "今日は4本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.047,
+   "end": 16.797,
+   "show": "Geminiエージェントがビジネス版に",
+   "part": 1
+  },
+  {
+   "start": 17.047,
+   "end": 23.895,
+   "show": "Business Standard以上はアプリ内でも",
+   "part": 1
+  },
+  {
+   "start": 24.145,
+   "end": 31.729,
+   "show": "他社モデルと追加課金は既定でオフ",
+   "part": 1
+  },
+  {
+   "start": 32.529,
+   "end": 38.491,
+   "show": "同僚エージェント「minis」",
+   "part": 2
+  },
+  {
+   "start": 38.741,
+   "end": 43.339,
+   "show": "新入社員のように仕事を任せる",
+   "part": 2
+  },
+  {
+   "start": 43.589,
+   "end": 51.493,
+   "show": "見られるのは共有したものだけ",
+   "part": 2
+  },
+  {
+   "start": 52.293,
+   "end": 56.506,
+   "show": "Chat の AI エージェントが改善",
+   "part": 3
+  },
+  {
+   "start": 56.756,
+   "end": 62.879,
+   "show": "回答や進み具合を少しずつ表示",
+   "part": 3
+  },
+  {
+   "start": 63.129,
+   "end": 68.761,
+   "show": "管理者の設定は不要",
+   "part": 3
+  },
+  {
+   "start": 69.561,
+   "end": 73.539,
+   "show": "Google Vids の期間限定特典",
+   "part": 4
+  },
+  {
+   "start": 73.789,
+   "end": 81.971,
+   "show": "1月31日まで最大25本（通常は月4本）",
+   "part": 4
+  },
+  {
+   "start": 82.221,
+   "end": 87.671,
+   "show": "年明けの準備にも",
+   "part": 4
+  },
+  {
+   "start": 88.471,
+   "end": 95.629,
+   "show": "エージェントの話題が中心でした",
+   "part": 5
+  },
+  {
+   "start": 95.879,
+   "end": 101.393,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.047
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.047,
+   "end": 32.529
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.529,
+   "end": 52.293
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.293,
+   "end": 69.561
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.561,
+   "end": 88.471
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 88.471,
+   "end": 102.39
+  }
+ ],
+ "made_at": "2026-12-17T14:20:56"
+}

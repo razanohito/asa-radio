@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-12",
+ "lang": "ja",
+ "title": "オープンAI、「GPT-6.3 Astra」を公開",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月十二日土曜日、おはようございます。",
+   "show": "あさAIラジオです。12月12日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "新モデル6.3アストラ",
+   "points": [
+    "動画と音声を直接理解",
+    "同じ枠で約3倍使える",
+    "長時間の持続モード"
+   ],
+   "details": [
+    "オープンAIが12月11日、最上位モデルGPT-6.3 Astraを発表。音声や映像の動きを直接処理し、声のトーンや背景音もとらえるという",
+    "ChatGPTのPlus、Pro、Businessでは、標準速度なら同じ利用枠でGPT-6.2 Astraの約3倍使える。API料金は据え置き",
+    "CodexとAPIに、1つの指示で数時間から1日以上作業を続けるPersistent modeを導入する"
+   ],
+   "lines": [
+    {
+     "say": "オープンエーアイが、最上位のエーアイモデル、ジーピーティー6.3アストラを発表しました。",
+     "show": "OpenAIがGPT-6.3 Astraを発表"
+    },
+    {
+     "say": "動画と音声を直接理解できるようになり、声のトーンや背景の音までとらえられるそうです。",
+     "show": "動画と音声を直接理解"
+    },
+    {
+     "say": "有料プランでは、同じ利用枠で前のモデルの約三倍使えるとのこと。たくさん試せそうですね。",
+     "show": "同じ枠で6.2の約3倍使える"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "site": "ITmedia NEWS",
+    "description": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "日立とサカナが提携",
+   "points": [
+    "AIでサイバー防御",
+    "国産AIの基盤づくり",
+    "修正の適用は人が判断"
+   ],
+   "details": [
+    "日立製作所とSakana AIが12月11日、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを結んだと発表した",
+    "セキュリティ特化のSakana Fugu Cyberと日立の制御技術の知見を組み合わせ、AIが脆弱性を探して影響まで分析する仕組みを作る",
+    "AIが修復コードの生成と検証も担うが、適用するかは人間の専門家が最終判断する。国産モデルSawaraで産業向けAIも検討する"
+   ],
+   "lines": [
+    {
+     "say": "続いては、日立製作所とサカナエーアイが、セキュリティと国産エーアイの分野で提携を発表しました。",
+     "show": "日立とSakana AIが提携"
+    },
+    {
+     "say": "エーアイがシステムの弱点を探して、工場や設備への影響まで分析する仕組みを作るそうです。",
+     "show": "AIが弱点を探し影響を分析"
+    },
+    {
+     "say": "直すためのコードもエーアイが作りますが、使うかどうかは人の専門家が最後に決めるとのことです。",
+     "show": "適用の判断は人の専門家"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+    "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+    "site": "ITmedia AI＋",
+    "description": "",
+    "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003959/10014481/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "AI判定が来歴も表示",
+   "points": [
+    "C2PAの情報を読む",
+    "使ったアプリや編集履歴",
+    "世界で順次提供"
+   ],
+   "details": [
+    "グーグルのSynthID Detectorが、C2PAのコンテンツ認証情報も読み取れるようになり、AIで作られたり編集されたりした画像や動画をより多く見分けられる",
+    "C2PAはアドビのフォトショップや、キヤノン、ニコン、ソニーのカメラなどが対応。作った人、使ったツール、編集の履歴などがわかる",
+    "検出ツールは世界で展開中。グーグルクラウドは画像向けのVerify AI APIの一般提供も始めた"
+   ],
+   "lines": [
+    {
+     "say": "次は、グーグルの、エーアイで作った画像を見分けるツールの話題です。",
+     "show": "グーグルのAI画像判定ツール"
+    },
+    {
+     "say": "これまでの電子透かしに加えて、使ったアプリや編集の履歴を記録した認証情報も読み取れるようになりました。",
+     "show": "使ったアプリや編集履歴も表示"
+    },
+    {
+     "say": "この認証情報には、フォトショップや、キヤノン、ニコン、ソニーのカメラなども対応しているそうです。",
+     "show": "フォトショップや各社カメラが対応"
+    }
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "link": {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "site": "The Verge",
+    "description": "More data for spotting AI images.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、新しいモデルから、エーアイの安全や信頼に関わる話題までお届けしました。",
+   "show": "新モデルからAIの安全・信頼まで"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 75.62,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.048,
+   "show": "あさAIラジオです。12月12日土曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.298,
+   "end": 7.399,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.199,
+   "end": 13.725,
+   "show": "OpenAIがGPT-6.3 Astraを発表",
+   "part": 1
+  },
+  {
+   "start": 13.975,
+   "end": 19.564,
+   "show": "動画と音声を直接理解",
+   "part": 1
+  },
+  {
+   "start": 19.814,
+   "end": 26.054,
+   "show": "同じ枠で6.2の約3倍使える",
+   "part": 1
+  },
+  {
+   "start": 26.854,
+   "end": 33.051,
+   "show": "日立とSakana AIが提携",
+   "part": 2
+  },
+  {
+   "start": 33.301,
+   "end": 39.051,
+   "show": "AIが弱点を探し影響を分析",
+   "part": 2
+  },
+  {
+   "start": 39.301,
+   "end": 44.943,
+   "show": "適用の判断は人の専門家",
+   "part": 2
+  },
+  {
+   "start": 45.743,
+   "end": 50.319,
+   "show": "グーグルのAI画像判定ツール",
+   "part": 3
+  },
+  {
+   "start": 50.569,
+   "end": 57.033,
+   "show": "使ったアプリや編集履歴も表示",
+   "part": 3
+  },
+  {
+   "start": 57.283,
+   "end": 64.259,
+   "show": "フォトショップや各社カメラが対応",
+   "part": 3
+  },
+  {
+   "start": 65.059,
+   "end": 70.691,
+   "show": "新モデルからAIの安全・信頼まで",
+   "part": 4
+  },
+  {
+   "start": 70.941,
+   "end": 74.621,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.199
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.199,
+   "end": 26.854
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.854,
+   "end": 45.743
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 45.743,
+   "end": 65.059
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 65.059,
+   "end": 75.62
+  }
+ ],
+ "made_at": "2026-12-12T14:20:10"
+}

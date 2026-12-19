@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-13",
+ "lang": "ja",
+ "title": "レジャー、旧アプリの欠陥で資金移動を呼びかけ",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月十三日日曜日、おはようございます。",
+   "show": "あさテックラジオです。12月13日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "暗号資産の財布に欠陥",
+   "points": [
+    "旧版アプリに欠陥",
+    "資金の移動を呼びかけ",
+    "約1200BTCが危険か"
+   ],
+   "details": [
+    "暗号資産ウォレットのレジャーが、古いビットコインアプリの欠陥で、タップルートのアドレスが危険にさらされたと認めた",
+    "2.6.0より古いアプリで送金したことがあれば、アカウント全体が危険とみなし、今日中に資金を移すよう求めた。復元フレーズは影響なし",
+    "ギャラクシーリサーチは約1200BTCが危険だった可能性があると推計し、12月上旬に空になった22のアドレスを特定した"
+   ],
+   "lines": [
+    {
+     "say": "暗号資産のウォレットを作るレジャーが、古いビットコインアプリに欠陥があったと認めました。",
+     "show": "レジャーが旧アプリの欠陥を認める"
+    },
+    {
+     "say": "タップルートのアドレスで、古いアプリから送金したことがある人は、今日中に資金を移すよう呼びかけています。",
+     "show": "該当者は資金の移動を"
+    },
+    {
+     "say": "調査会社は、およそ千二百ビットコインが危険な状態だった可能性があると見積もっています。",
+     "show": "約1200BTCが危険だった可能性"
+    }
+   ],
+   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "link": {
+    "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+    "title": "Ledger tells Taproot users to move funds",
+    "site": "The Verge",
+    "description": "A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "アイオンで遠隔診療",
+   "points": [
+    "福島県只見町で実証",
+    "超音波検査も遠隔で",
+    "2027年2月末まで"
+   ],
+   "details": [
+    "アルム、NTT、NTTイノベーティブデバイスの3社が、只見町でIOWN APNを使った遠隔診療の実証を12月から始めた",
+    "郵便局に隣接する医療コンテナで、看護師の支援を受けながら、遠隔地の医師の診療を受けられる。超音波検査も行う",
+    "実証は2027年2月末までの予定で、通院が難しい住民を対象に、予約制で運用される"
+   ],
+   "lines": [
+    {
+     "say": "続いては、エヌティーティーなどが、福島県只見町で次世代通信のアイオンを使った遠隔診療の実証を始めたニュースです。",
+     "show": "只見町でIOWNの遠隔診療"
+    },
+    {
+     "say": "医療コンテナで、看護師のサポートを受けながら、離れた診療所の医師に診てもらえます。",
+     "show": "看護師の支援で遠隔の医師が診療"
+    },
+    {
+     "say": "超音波検査の映像を、遅れを抑えて届けられるかを確かめます。実証は来年二月末までの予定です。",
+     "show": "実証は2027年2月末まで"
+    }
+   ],
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2163760.html",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2163760.html",
+    "title": "NTTら、福島県只見町で「IOWN」を活用した遠隔診療の実証を開始",
+    "site": "ケータイ Watch",
+    "description": "アルム、NTT、NTTイノベーティブデバイスの3社は10日、福島県只見町で次世代通信技術「IOWN APN」を活用した遠隔診療の実証を12月から開始したと発表した。布沢簡易郵便局に隣接する医療コンテナで、朝日診療所の医師による遠隔診療を受けられる。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/760/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "ブイエムウェアの記事制限",
+   "points": [
+    "技術記事にログイン必須",
+    "契約の確認が条件",
+    "利用者から不満の声"
+   ],
+   "details": [
+    "ブロードコムは、ブイエムウェアのナレッジベース記事の閲覧に、契約を確認したログインを必須にした",
+    "同社は、AIで加速するセキュリティ侵害の時代に、機密の技術文書を守るためだと説明している",
+    "レディットでは、自分で問題を解決しにくくなり、サポートへの問い合わせが殺到するという声が出ている"
+   ],
+   "lines": [
+    {
+     "say": "最後は、ブイエムウェアのサポート記事が、契約者しか読めなくなったという話題です。",
+     "show": "VMwareの記事が契約者限定に"
+    },
+    {
+     "say": "親会社のブロードコムは、セキュリティを高めるためだと説明しています。",
+     "show": "理由はセキュリティ強化"
+    },
+    {
+     "say": "一方で利用者からは、自分でトラブルを解決しにくくなるという声が上がっています。",
+     "show": "利用者からは不満の声"
+    }
+   ],
+   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+   "link": {
+    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+    "title": "VMware now requires “entitlement-verified logins” to access support articles",
+    "site": "Ars Technica",
+    "description": "This will boost \"platform security,\" Broadcom tells Ars.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、暗号資産の安全、通信で支える地域医療、サポート情報の制限をお届けしました。",
+   "show": "暗号資産、遠隔医療、サポート制限"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 77.01,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.325,
+   "show": "あさテックラジオです。12月13日日曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.575,
+   "end": 7.719,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.519,
+   "end": 13.959,
+   "show": "レジャーが旧アプリの欠陥を認める",
+   "part": 1
+  },
+  {
+   "start": 14.209,
+   "end": 20.983,
+   "show": "該当者は資金の移動を",
+   "part": 1
+  },
+  {
+   "start": 21.233,
+   "end": 27.025,
+   "show": "約1200BTCが危険だった可能性",
+   "part": 1
+  },
+  {
+   "start": 27.825,
+   "end": 35.782,
+   "show": "只見町でIOWNの遠隔診療",
+   "part": 2
+  },
+  {
+   "start": 36.032,
+   "end": 41.493,
+   "show": "看護師の支援で遠隔の医師が診療",
+   "part": 2
+  },
+  {
+   "start": 41.743,
+   "end": 48.879,
+   "show": "実証は2027年2月末まで",
+   "part": 2
+  },
+  {
+   "start": 49.679,
+   "end": 54.981,
+   "show": "VMwareの記事が契約者限定に",
+   "part": 3
+  },
+  {
+   "start": 55.231,
+   "end": 59.487,
+   "show": "理由はセキュリティ強化",
+   "part": 3
+  },
+  {
+   "start": 59.737,
+   "end": 64.867,
+   "show": "利用者からは不満の声",
+   "part": 3
+  },
+  {
+   "start": 65.667,
+   "end": 72.259,
+   "show": "暗号資産、遠隔医療、サポート制限",
+   "part": 4
+  },
+  {
+   "start": 72.509,
+   "end": 76.008,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.519
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.519,
+   "end": 27.825
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.825,
+   "end": 49.679
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.679,
+   "end": 65.667
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 65.667,
+   "end": 77.01
+  }
+ ],
+ "made_at": "2026-12-13T14:19:17"
+}

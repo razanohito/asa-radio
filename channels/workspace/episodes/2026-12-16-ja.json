@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-16",
+ "lang": "ja",
+ "title": "GmailのMeetタブから1対1の通話",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月十六日水曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月16日水曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Gmailから1対1通話",
+   "points": [
+    "iOS版Gmailで発信・着信",
+    "Androidとウェブも予定",
+    "Workspaceユーザー向け"
+   ],
+   "details": [
+    "iOS版GmailアプリのMeetタブで、1対1の通話をかけたり受けたりできるように。連絡先の検索、新規通話ボタン、通話履歴が加わった",
+    "Android版とウェブ版にも近く対応。Android版Gmailは2027年初めに展開開始。Rapid Release、Scheduled Releaseとも12月14日から段階展開（15日以上かかる場合あり）",
+    "GmailとMeetを使えるWorkspaceユーザーが対象で、個人のGoogleアカウントは対象外。管理者の既存の通話設定は変わらない"
+   ],
+   "lines": [
+    {
+     "say": "アイフォーン版のジーメールアプリで、ミートタブから、一対一の通話をかけたり受けたりできるようになりました。",
+     "show": "iOS版GmailのMeetタブで1対1通話"
+    },
+    {
+     "say": "連絡先の検索や、新しい通話のボタン、通話の履歴が加わり、アンドロイド版とウェブ版にも近く広がる予定です。",
+     "show": "Android・ウェブも近く対応"
+    },
+    {
+     "say": "対象はワークスペースのユーザーで、管理者がすでに決めた通話の設定は、そのまま変わらないそうですよ。",
+     "show": "既存の管理者設定は変わらない"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html",
+    "title": "Google Workspace Updates: Make and receive 1:1 calls across Google Meet in Gmail",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiewuKXsknd1OwbEv6oPQOWriNHPJykcApFiZSIpPBHyZ5CVC8fSS9AMgknkM6KrvPIA-DxFQO0GhnfYgRdT7rZ0hlYWjvQyeZUcZP6mnUjzYSKb8TQECsJowZhnu5PJ8PFqcwaVfQkiF5wVHBwuTNZoMiv81PNy5M8BbiEtux_dbNuWmaI7y1BbzoXOYA/w1200-h630-p-k-no-nu/Make%20and%20receive%201-1%20Google%20Meet%20calls%20in%20the%20Gmail%20iOS%20app%20-%207249.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "アンチグラビティ解禁",
+   "points": [
+    "仕事のアカウントで利用",
+    "クラウド設定は不要",
+    "AIをまとめて探せる場所"
+   ],
+   "details": [
+    "条件を満たすWorkspaceのBusinessとEnterpriseの顧客は、AIエージェントで開発する「Google Antigravity」を既存の仕事用アカウントで使える",
+    "別途Google Cloudのプロジェクトは不要。利用のオン・オフは管理コンソールで管理し、Teamプランは最大200席",
+    "あわせて、使えるAIアプリや機能、モデルを一か所で確認できる「AI discovery hub」も導入"
+   ],
+   "lines": [
+    {
+     "say": "続いては、グーグルの開発ツール、アンチグラビティが、ワークスペースの仕事用アカウントで使えるようになりました。",
+     "show": "Antigravityが仕事用アカウントで利用可能に"
+    },
+    {
+     "say": "別にグーグルクラウドのプロジェクトを作る必要はなく、使うかどうかは管理コンソールで切り替えられます。",
+     "show": "Cloudのプロジェクトは不要"
+    },
+    {
+     "say": "使えるエーアイの道具をまとめて探せる、エーアイディスカバリーハブという場所も加わりました。",
+     "show": "「AI discovery hub」も登場"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+    "title": "Google Workspace Updates: Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO487Cl61GPG-8QK2442OVhdwMonml-yryqtL0Ssbr9GaotAzOngmeKZ5V_XaOuZvmanqMZmWItW6nzTIj_2H8iJ2uBgtEahF8DftmMdpmAnIMiFjLx5TIovXTqdlYd58ZHHUa4zZ6X9wGUFJkoPuXK2O_W1PqyGJdLHSu5cgLvFH5xsui3rFxg62ocq4/w1200-h630-p-k-no-nu/Simplify%20and%20manage%20Google%20Antigravity%20usage%20for%20Google%20Workspace%20accounts%20and%20explore%20Google%20AI%20in%20the%20new%20AI%20discovery%20hub%20-%207459.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "ログの絞り込み拡大",
+   "points": [
+    "管理者向けの調査ツール",
+    "4つの属性で入れ子検索",
+    "設定不要で自動で表示"
+   ],
+   "details": [
+    "セキュリティ調査ツールと監査・調査ツールで、入れ子のフィルタがすべての対象ログに広がった",
+    "ネットワーク情報（新設）、リソース、操作したアプリ、端末情報の4つのグループで絞り込める",
+    "管理者の設定は不要で自動で表示される。12月15日から1〜3日で全面展開。監査ログに対応したエディションが対象"
+   ],
+   "lines": [
+    {
+     "say": "次は管理者さん向けです。管理コンソールの調査ツールで、ログの細かい絞り込みが、すべての対象のログに広がりました。",
+     "show": "管理コンソールのログ絞り込みが拡大"
+    },
+    {
+     "say": "ネットワーク、リソース、操作したアプリ、端末の、四つのまとまりで絞り込めます。",
+     "show": "4つの属性グループで絞り込み"
+    },
+    {
+     "say": "設定はいらず、十二月十五日から、一日から三日ほどで自動で表示されるそうです。",
+     "show": "設定不要、12月15日から展開"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
+    "title": "Google Workspace Updates: Expanded nested filtering across Google Workspace log events in the Admin console",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbVGU9FqJCN643iI-5u2-Cr3spQ0FSq9r9QecdPE2UxAY8dvctSKrQvodSQhwZvnrHh6ba95OVpA0tTe8grlSO-e9xjXxaVCjsYDfzJjQ1PulICMmA1OeiYyLYuu_K8jRGN78Ac5EbOVhdqCGlq9AEMmq3xRkPsTQNrWN5T4nkqwKGibaCFYEUedWYeM4/w1200-h630-p-k-no-nu/Expanded%20nested%20filtering%20across%20Google%20Workspace%20log%20events%20in%20the%20Admin%20console%20-%207452%20-%201.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ジーメールでの通話、アンチグラビティ、管理者向けのログ調査の話題でした。",
+   "show": "通話、開発ツール、ログ調査の話題"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 105.31,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.448,
+   "show": "あさワークスペース通信です。12月16日水曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.698,
+   "end": 10.151,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.951,
+   "end": 18.983,
+   "show": "iOS版GmailのMeetタブで1対1通話",
+   "part": 1
+  },
+  {
+   "start": 19.233,
+   "end": 29.217,
+   "show": "Android・ウェブも近く対応",
+   "part": 1
+  },
+  {
+   "start": 29.467,
+   "end": 38.011,
+   "show": "既存の管理者設定は変わらない",
+   "part": 1
+  },
+  {
+   "start": 38.811,
+   "end": 48.187,
+   "show": "Antigravityが仕事用アカウントで利用可能に",
+   "part": 2
+  },
+  {
+   "start": 48.437,
+   "end": 56.043,
+   "show": "Cloudのプロジェクトは不要",
+   "part": 2
+  },
+  {
+   "start": 56.293,
+   "end": 62.757,
+   "show": "「AI discovery hub」も登場",
+   "part": 2
+  },
+  {
+   "start": 63.557,
+   "end": 73.669,
+   "show": "管理コンソールのログ絞り込みが拡大",
+   "part": 3
+  },
+  {
+   "start": 73.919,
+   "end": 82.527,
+   "show": "4つの属性グループで絞り込み",
+   "part": 3
+  },
+  {
+   "start": 82.777,
+   "end": 90.446,
+   "show": "設定不要、12月15日から展開",
+   "part": 3
+  },
+  {
+   "start": 91.246,
+   "end": 98.542,
+   "show": "通話、開発ツール、ログ調査の話題",
+   "part": 4
+  },
+  {
+   "start": 98.792,
+   "end": 104.307,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.951
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.951,
+   "end": 38.811
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 38.811,
+   "end": 63.557
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 63.557,
+   "end": 91.246
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 91.246,
+   "end": 105.31
+  }
+ ],
+ "made_at": "2026-12-16T14:21:41"
+}

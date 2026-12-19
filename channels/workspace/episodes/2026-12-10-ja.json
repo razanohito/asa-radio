@@ -1,0 +1,311 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-10",
+ "lang": "ja",
+ "title": "Geminiエージェント、Workspaceに",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月十日木曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月10日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は四本のニュースをお届けします。",
+   "show": "今日は4本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ジェミニエージェント",
+   "points": [
+    "目標を伝えて仕事を任せる",
+    "ＡＩ同僚「minis」",
+    "管理用の新コンソール"
+   ],
+   "details": [
+    "Workspaceに直接組み込まれ、Gmailやチャットで仕事を渡し、外部への操作は事前に承認できる。ドキュメントなどでは提案書や資料を作り、共同編集できる",
+    "minisは自然な言葉で作れる、特定の役割に絞ったＡＩの同僚。まず個人用のPersonal minisから提供し、チーム用は近日公開",
+    "まずBusiness Standard・Plusの新しいセルフサービス顧客とBusiness Starterに展開し、対象のBusiness・Enterpriseプランには今後数週間で広げる"
+   ],
+   "lines": [
+    {
+     "say": "グーグルワークスペースに、業務向けのエーアイエージェント、ジェミニエージェントが組み込まれます。",
+     "show": "WorkspaceにGeminiエージェント"
+    },
+    {
+     "say": "細かい手順ではなく目標を伝えると、ジーメールやドキュメント、ドライブをまたいで作業してくれます。",
+     "show": "目標を伝えると作業を進める"
+    },
+    {
+     "say": "毎週の報告書づくりなど、決まった仕事を任せられる、ミニズという小さなエーアイの同僚も作れますよ。",
+     "show": "AIの同僚「minis」も作れる"
+    }
+   ],
+   "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+   "link": {
+    "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+    "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
+    "site": "9to5Google",
+    "description": "Google Cloud in October announced “Gemini agent” as an enterprise agent. It’s now seeing a global rollout, including to Google Workspace.",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-Workspace.jpg?quality=82&strip=all&resize=1200,628",
+    "icon": "https://9to5google.com/wp-content/uploads/sites/4/2017/03/favicon-bg-none-face-white.png?w=180"
+   }
+  },
+  {
+   "label": "ノートブックの利用状況",
+   "points": [
+    "管理コンソールで確認",
+    "組織別とユーザー別",
+    "設定なしで使える"
+   ],
+   "details": [
+    "管理者は、管理コンソールのGeminiレポートで、Gemini Notebookの利用状況を組織単位とユーザー単位で確認できるようになった",
+    "組織単位では要約や生成の回数と人数を、期間や組織部門、グループで絞り込める。ユーザー単位では表や生データを書き出せる",
+    "既定で有効で、利用者側の設定はない。Rapid Release、Scheduled Releaseとも提供中。Geminiレポートを使える全顧客が対象"
+   ],
+   "lines": [
+    {
+     "say": "続いては管理者向けです。管理コンソールで、ジェミニノートブックの利用状況が見られるようになりました。",
+     "show": "Gemini Notebookの利用状況を確認"
+    },
+    {
+     "say": "組織全体と、ひとりひとりの使い方の両方を確認できます。",
+     "show": "組織単位とユーザー単位で表示"
+    },
+    {
+     "say": "よく使っているチームや、研修が必要な人を見つけるのに役立ちそうです。",
+     "show": "研修が必要な人の把握にも"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+    "title": "Google Workspace Updates: View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi__yGGHLOkAIV3OLJ5IIlM7Evm-cTp9qqtDGQ6I2SxfRVi4pg60MTEhG3RK6X6L-eymTMqLsGK7av3E5lK3bWGx3Dfv8kypEd8UP_gS5ujSLVx1TuhM7McHN1JM8QBTO5ZAd-H8CZCDsZSnk2WEx5gylFxYsX6ioirITNqpOt0JipdEqFX0WzXNmS4UO0/w1200-h630-p-k-no-nu/View%20Gemini%20Notebook%20usage%20metrics%20in%20the%20Gemini%20reports%20dashboard%20in%20the%20Admin%20console%20-%206844.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "他社カレンダーと連携",
+   "points": [
+    "追加したゲストを通知",
+    "受け取った側も自動更新",
+    "設定は不要"
+   ],
+   "details": [
+    "他社のカレンダーで作られた予定にゲストを追加すると、カレンダーが主催者へ自動でメール通知する",
+    "他社サービスから同様の通知を受け取ったときは、カレンダーの予定が自動で更新され、追加されたゲストが反映される",
+    "Workspaceの全顧客と個人アカウントが対象。管理者・利用者とも設定なし。Scheduled Releaseは12月2日から最大15日で展開"
+   ],
+   "lines": [
+    {
+     "say": "次は、カレンダーと、アウトルックなど他社のカレンダーとの連携が良くなったお知らせです。",
+     "show": "他社カレンダーとの連携が改善"
+    },
+    {
+     "say": "相手の会議にゲストを追加すると、主催者へ自動でメールが届きます。",
+     "show": "ゲスト追加を主催者に自動通知"
+    },
+    {
+     "say": "追加された人に、あとからの変更連絡が届かない、という行き違いが減りそうですね。",
+     "show": "変更連絡の取り漏れを防ぐ"
+    }
+   ],
+   "url": "https://note.com/fujisanba_it/n/n0fce9d64bfc5",
+   "link": {
+    "url": "https://note.com/fujisanba_it/n/n0fce9d64bfc5",
+    "title": "Googleカレンダーと他社カレンダーサービス間で、ゲスト追加の同期が改善｜ふじサンバ公式note｜Google Workspaceの最新情報を随時更新",
+    "site": "note（ノート）",
+    "description": "毎日Googleの公式発表をチェックして、Google Workspaceの新機能をやさしく解説しています。今回は、Googleカレンダーと他社のカレンダーサービスの間で、追加したゲストの情報が伝わりやすくなったお知らせです。  この記事のポイント    GoogleカレンダーとMicrosoft Outlookなど他社カレンダーサービスの間で、ゲスト追加の同期が改善されました（2026年11月19日 公式発表）    Googleカレンダー側でゲストを追加すると、他社サービスで作られたイベントの主催者に自動でメール通知    他社サービスから同様の通知を受け取った場合は、Google",
+    "image": "https://assets.st-note.com/production/uploads/images/343593512/rectangle_large_type_2_a0794c8bbb4c64a1ec55f239dec11846.png?fit=bounds&quality=85&width=1280",
+    "icon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "時差の表示に略称",
+   "points": [
+    "ＥＴやＰＴの略称で表示",
+    "日程調整の画面にも",
+    "今日から順次展開"
+   ],
+   "details": [
+    "ウェブ版カレンダーのタイムゾーン列で、独自のラベルがない場合、言語や地域に応じた略称を表示する。略称がなければGMT+2のような表記",
+    "「Find a time」の参加者ごとの現地時刻にも、2:00pm (ET) のように略称が付く。マウスを重ねると正式なゾーン名が出る",
+    "全顧客と個人アカウントが対象で、管理者の設定はない。Scheduled Releaseは12月10日から1〜3日で表示される"
+   ],
+   "lines": [
+    {
+     "say": "最後は、ウェブ版カレンダーの時差の表示に、イーティーやピーティーといった略称が付くようになったお知らせです。",
+     "show": "タイムゾーンにET・PTなどの略称"
+    },
+    {
+     "say": "予定の候補を探す画面でも、参加者ごとの現地時刻に略称が付きます。",
+     "show": "「Find a time」の現地時刻にも"
+    },
+    {
+     "say": "スケジュールドリリースの組織には、今日から順次届きます。海外との調整がぐっと楽になりそうです。",
+     "show": "Scheduled Releaseは今日から"
+    }
+   ],
+   "url": "https://note.com/fujisanba_it/n/nf0606937a38c",
+   "link": {
+    "url": "https://note.com/fujisanba_it/n/nf0606937a38c",
+    "title": "Google Calendar（ウェブ版）の複数タイムゾーン表示に、ET・PTなどの時間帯略称が追加｜ふじサンバ公式note｜Google Workspaceの最新情報を随時更新",
+    "site": "note（ノート）",
+    "description": "毎日Googleの公式発表をチェックして、Google Workspaceの新機能をやさしく解説しています。今回は、Googleカレンダーのウェブ版で、海外の時間帯が「ET」「PT」のような見慣れた略称で表示されるようになったお知らせです。  この記事のポイント    Googleカレンダー（ウェブ版）のタイムゾーン表示に、ET・CT・MT・PTなどの時間帯略称が追加されました（2026年11月17日 公式発表）    2026年9月に追加された「ウェブ版で最大3つのタイムゾーンを表示」機能の延長にあたる更新です    カスタムラベルが未設定の場合、ユーザーの言語・地域に応じた略称が表",
+    "image": "https://assets.st-note.com/production/uploads/images/343592711/rectangle_large_type_2_29e909cfa9765abfec4ed859051e7f17.png?fit=bounds&quality=85&width=1280",
+    "icon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ジェミニエージェントの登場と、カレンダーの使いやすさの改善が中心でした。",
+   "show": "Geminiエージェントとカレンダー改善"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 114.4,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.032,
+   "show": "あさワークスペース通信です。12月10日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.282,
+   "end": 9.789,
+   "show": "今日は4本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.589,
+   "end": 17.949,
+   "show": "WorkspaceにGeminiエージェント",
+   "part": 1
+  },
+  {
+   "start": 18.199,
+   "end": 26.369,
+   "show": "目標を伝えると作業を進める",
+   "part": 1
+  },
+  {
+   "start": 26.619,
+   "end": 35.238,
+   "show": "AIの同僚「minis」も作れる",
+   "part": 1
+  },
+  {
+   "start": 36.038,
+   "end": 44.305,
+   "show": "Gemini Notebookの利用状況を確認",
+   "part": 2
+  },
+  {
+   "start": 44.555,
+   "end": 49.696,
+   "show": "組織単位とユーザー単位で表示",
+   "part": 2
+  },
+  {
+   "start": 49.946,
+   "end": 55.855,
+   "show": "研修が必要な人の把握にも",
+   "part": 2
+  },
+  {
+   "start": 56.655,
+   "end": 63.599,
+   "show": "他社カレンダーとの連携が改善",
+   "part": 3
+  },
+  {
+   "start": 63.849,
+   "end": 69.204,
+   "show": "ゲスト追加を主催者に自動通知",
+   "part": 3
+  },
+  {
+   "start": 69.454,
+   "end": 76.281,
+   "show": "変更連絡の取り漏れを防ぐ",
+   "part": 3
+  },
+  {
+   "start": 77.081,
+   "end": 85.347,
+   "show": "タイムゾーンにET・PTなどの略称",
+   "part": 4
+  },
+  {
+   "start": 85.597,
+   "end": 91.368,
+   "show": "「Find a time」の現地時刻にも",
+   "part": 4
+  },
+  {
+   "start": 91.618,
+   "end": 99.693,
+   "show": "Scheduled Releaseは今日から",
+   "part": 4
+  },
+  {
+   "start": 100.493,
+   "end": 107.639,
+   "show": "Geminiエージェントとカレンダー改善",
+   "part": 5
+  },
+  {
+   "start": 107.889,
+   "end": 113.404,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.589
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.589,
+   "end": 36.038
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.038,
+   "end": 56.655
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.655,
+   "end": 77.081
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 77.081,
+   "end": 100.493
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 100.493,
+   "end": 114.4
+  }
+ ],
+ "made_at": "2026-12-10T14:24:08"
+}

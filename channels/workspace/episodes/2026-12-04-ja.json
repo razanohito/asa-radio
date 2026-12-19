@@ -1,0 +1,311 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-04",
+ "lang": "ja",
+ "title": "Meetの翻訳が速く、待ち時間2秒未満に",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月四日金曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月4日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は四本のニュースをお届けします。",
+   "show": "今日は4本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Meetの翻訳が高速に",
+   "points": [
+    "新しい翻訳モデルに",
+    "待ち時間が2秒未満に",
+    "管理者の操作は不要"
+   ],
+   "details": [
+    "Google Meetのリアルタイム音声翻訳が、最新の翻訳モデル「Gemini 4 Live Translate」に切り替わる",
+    "翻訳が始まるまでの待ち時間が3秒超から2秒未満に。話す言語の自動判別と、翻訳の正確さも向上する",
+    "管理者の操作は不要で、対象のWorkspaceエディションに自動で展開。音声翻訳は対象エディションで既定でオン"
+   ],
+   "lines": [
+    {
+     "say": "グーグルミートのリアルタイム音声翻訳が、新しいモデル、ジェミニ フォー ライブ トランスレートに切り替わりました。",
+     "show": "Meetの音声翻訳が新モデルに"
+    },
+    {
+     "say": "翻訳が始まるまでの待ち時間が、三秒あまりから二秒未満に短くなり、正確さも上がっています。",
+     "show": "待ち時間が3秒超から2秒未満に"
+    },
+    {
+     "say": "管理者の操作はいらず、対象のエディションに自動で届きます。海外との会議が楽になりそうですね。",
+     "show": "管理者の操作は不要、自動で展開"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+    "title": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "会議の動画まとめ",
+   "points": [
+    "短い動画で会議を振り返り",
+    "AIの語りと録画の場面",
+    "開始時は英語の会議のみ"
+   ],
+   "details": [
+    "録画と「自動メモ作成（Take notes for me）」がオンの会議で、Google Vidsを使った短い動画のまとめが作られる",
+    "リンクは会議後のメールやカレンダーの予定などに付き、動画はドライブに保存。主催者はVidsで編集できる",
+    "開始時は英語の会議のみ。専用の管理者設定はなく、オンオフの設定は2027年初めに追加予定"
+   ],
+   "lines": [
+    {
+     "say": "続いては、出られなかった会議を、短い動画で振り返れる機能です。",
+     "show": "Meetで会議の動画まとめ"
+    },
+    {
+     "say": "録画と自動メモがオンの会議で、エーアイの語りと録画の大事な場面をまとめた動画が作られます。",
+     "show": "AIの語りと録画の場面で要点を紹介"
+    },
+    {
+     "say": "ただ、はじめは英語の会議だけです。管理者向けのオンオフ設定は、二〇二七年の初めに追加される予定です。",
+     "show": "当初は英語のみ、管理設定は2027年初め"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+    "title": "Catch up on missed meetings with video recaps in Google Meet",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "会議室をPCから操作",
+   "points": [
+    "ノートPCで会議室を操作",
+    "既定でオンの管理設定",
+    "1月11日までに確認"
+   ],
+   "details": [
+    "コンパニオンモードで参加した人が、自分のノートPCから会議室のマイクやカメラなどを操作できるようになる",
+    "管理コンソールの「Remote room control」設定は12月3日から。対応するMeetハードウェアで既定でオン",
+    "利用者への展開は2027年1月11日から最大15日かけて。オフにしたい端末は、それまでに管理者が設定する"
+   ],
+   "lines": [
+    {
+     "say": "次は、管理者の方に大事なお知らせです。会議室のミート用の機器を、参加者が自分のノートパソコンから操作できるようになります。",
+     "show": "会議室の機器を自分のノートPCから操作"
+    },
+    {
+     "say": "この設定は、対応する機器で最初からオンになっています。",
+     "show": "管理設定は既定でオン"
+    },
+    {
+     "say": "利用者への提供は来年一月十一日からなので、使わせたくない機器があれば、それまでにオフにしておきましょう。",
+     "show": "1月11日までに設定の確認を"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+    "title": "Google Workspace Updates: Pre-launch admin controls to manage room controls on Google Meet hardware devices from Companion mode (turning on by default starting in January 2027)",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzxZdHIdLPOgN0jIMZ_u0x_KuiGZ6klMYHVY51zSOvQQudZGo96Gx_41L3gLZ-EyDIjfUbSbDoVzxQrQk0lPvp277j7peyL3i_kwT-hZaQ4xlvWzaKSrL26KXDyuBCxPIgGGHRODOLYhsU3dJ_PoqC_oJTI1jDGcxUQxSyHpwmuBKNb9KaSXab5Ix3tHI/w1200-h630-p-k-no-nu/Pre-launch%20admin%20controls%20to%20manage%20room%20controls%20on%20Google%20Meet%20hardware%20devices%20from%20Companion%20mode%20(turning%20on%20by%20default%20starting%20in%20January%202027)%20-%207147.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "会議室の予定が見やすく",
+   "points": [
+    "予定カードを大きく",
+    "空いていればその場で予約",
+    "12月10日から展開"
+   ],
+   "details": [
+    "Meetハードウェアのホーム画面で、今日の会議が大きな予定カードで表示され、題・時刻・主催者が見やすくなる",
+    "録画や配信の有無、会議サービス（Meet、Zoom、Teams、Webex）も表示。空いているときは「Book now」で予約できる",
+    "管理者・利用者の設定はなし。2026年12月10日から展開。Meetハードウェアを使うすべての顧客が対象"
+   ],
+   "lines": [
+    {
+     "say": "最後は、会議室の画面です。ミートの機器のホーム画面で、今日の予定が大きなカードで表示されるようになります。",
+     "show": "会議室の画面で予定が大きなカードに"
+    },
+    {
+     "say": "部屋が空いているときは、その場で予約もできます。",
+     "show": "空いていればその場で予約"
+    },
+    {
+     "say": "設定はいらず、十二月十日から順に届きます。",
+     "show": "設定不要、12月10日から展開"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+    "title": "Redesigned homepage agenda for Google Meet hardware devices",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ミートの翻訳と動画まとめ、そして会議室の機器のお話でした。",
+   "show": "Meetの翻訳、動画まとめ、会議室の機器の話題でした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 122.06,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.096,
+   "show": "あさワークスペース通信です。12月4日金曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.346,
+   "end": 9.853,
+   "show": "今日は4本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.653,
+   "end": 21.703,
+   "show": "Meetの音声翻訳が新モデルに",
+   "part": 1
+  },
+  {
+   "start": 21.953,
+   "end": 29.943,
+   "show": "待ち時間が3秒超から2秒未満に",
+   "part": 1
+  },
+  {
+   "start": 30.193,
+   "end": 38.662,
+   "show": "管理者の操作は不要、自動で展開",
+   "part": 1
+  },
+  {
+   "start": 39.462,
+   "end": 45.574,
+   "show": "Meetで会議の動画まとめ",
+   "part": 2
+  },
+  {
+   "start": 45.824,
+   "end": 52.853,
+   "show": "AIの語りと録画の場面で要点を紹介",
+   "part": 2
+  },
+  {
+   "start": 53.103,
+   "end": 63.375,
+   "show": "当初は英語のみ、管理設定は2027年初め",
+   "part": 2
+  },
+  {
+   "start": 64.175,
+   "end": 75.013,
+   "show": "会議室の機器を自分のノートPCから操作",
+   "part": 3
+  },
+  {
+   "start": 75.263,
+   "end": 79.871,
+   "show": "管理設定は既定でオン",
+   "part": 3
+  },
+  {
+   "start": 80.121,
+   "end": 89.294,
+   "show": "1月11日までに設定の確認を",
+   "part": 3
+  },
+  {
+   "start": 90.094,
+   "end": 99.641,
+   "show": "会議室の画面で予定が大きなカードに",
+   "part": 4
+  },
+  {
+   "start": 99.891,
+   "end": 103.677,
+   "show": "空いていればその場で予約",
+   "part": 4
+  },
+  {
+   "start": 103.927,
+   "end": 108.375,
+   "show": "設定不要、12月10日から展開",
+   "part": 4
+  },
+  {
+   "start": 109.175,
+   "end": 115.298,
+   "show": "Meetの翻訳、動画まとめ、会議室の機器の話題でした",
+   "part": 5
+  },
+  {
+   "start": 115.548,
+   "end": 121.063,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.653
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.653,
+   "end": 39.462
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 39.462,
+   "end": 64.175
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 64.175,
+   "end": 90.094
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 90.094,
+   "end": 109.175
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.175,
+   "end": 122.06
+  }
+ ],
+ "made_at": "2026-12-04T14:21:50"
+}
