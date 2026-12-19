@@ -1,0 +1,173 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-19",
+ "lang": "ja",
+ "title": "ジェミニヘリウムがワークスペースに",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月十九日土曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月19日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は四本のニュースをお届けします。",
+   "show": "今日は4本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ヘリウムが仕事でも",
+   "points": [
+    "ジェミニアプリで提供中",
+    "ドキュメントなどにも",
+    "既存の管理設定に従う"
+   ],
+   "details": [
+    "最新モデルのジェミニヘリウムを、ジェミニアプリと、ドキュメント、スプレッドシート、スライド、アップススクリプトの一部機能に提供する",
+    "ジェミニアプリはすぐに利用可能。各アプリの機能は12月18日から、15日を超えることもある段階的な展開になる",
+    "管理コンソールのジェミニの設定がそのまま適用され、対象のユーザーには自動で届く。ビジネス、エンタープライズ、教育向けの各版などが対象"
+   ],
+   "lines": [
+    {
+     "say": "まずは、グーグルの最新モデル、ジェミニヘリウムがワークスペースでも使えるようになりました。",
+     "show": "ジェミニヘリウムがWorkspaceに"
+    },
+    {
+     "say": "ジェミニアプリではもう使えて、ドキュメントやスプレッドシート、スライドでも順次使えます。",
+     "show": "アプリは今すぐ、各アプリは順次"
+    },
+    {
+     "say": "管理者の方は、今のジェミニの設定がそのまま適用されますよ。",
+     "show": "既存のジェミニ設定が適用される"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+    "title": "Google Workspace Updates: Introducing Gemini Helium in Google Workspace",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "チャットにエージェント欄",
+   "points": [
+    "エージェントを一か所に",
+    "ピン留めや並べ替え",
+    "管理者の設定は不要"
+   ],
+   "details": [
+    "グーグルチャットの会話一覧に、エージェント専用の欄ができた。パソコン、アンドロイド、アイオーエスで使える",
+    "ジェミニエージェントやチームミニ、自社で作ったものや他社のエージェントがここに並ぶ。ピン留めや並べ替えもできる",
+    "管理者向けの設定はない。どのエージェントを使えるかは、これまでの組織の設定で決まる"
+   ],
+   "lines": [
+    {
+     "say": "続いては、グーグルチャットに、エージェントをまとめる専用の欄ができたお知らせです。",
+     "show": "チャットに「エージェント」欄"
+    },
+    {
+     "say": "ジェミニや、チームで使うエージェントとの会話が、ひとつの場所にまとまります。",
+     "show": "エージェントとの会話が一か所に"
+    },
+    {
+     "say": "よく使うエージェントはピン留めしておくと便利ですね。",
+     "show": "ピン留めや並べ替えもできる"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+    "title": "Find and organize your AI agents in the new Agents section in Google Chat",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "ヴィッズの声が増加",
+   "points": [
+    "地域の声を186種追加",
+    "84言語の216種類に",
+    "東京の日本語も"
+   ],
+   "details": [
+    "グーグルヴィッズのナレーションに、地域ごとの声が186種類加わり、47地域、84言語で216種類になった",
+    "言語、地域、声の高さで絞り込め、入れる前に試聴もできる。ドキュメントやスライドからの動画化でも使える",
+    "すぐに利用可能で、管理者の設定はない。ビジネス、エンタープライズの各版や、グーグルエーアイ プロなどが対象"
+   ],
+   "lines": [
+    {
+     "say": "次は、グーグルヴィッズのナレーションの声が、ぐっと増えたお知らせです。",
+     "show": "Vidsのナレーションの声が増加"
+    },
+    {
+     "say": "地域ごとの声が186種類加わって、全部で216種類になりました。東京の日本語の声もあります。",
+     "show": "全216種類、東京の日本語も"
+    },
+    {
+     "say": "研修動画を、見る人に合った声で作れそうですね。",
+     "show": "研修動画に合った声を選べる"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+    "title": "Google Workspace Updates: Choose from 200+ regional voices for voiceovers in Google Vids",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "重い集計も再読み込み",
+   "points": [
+    "30分超えても続きから",
+    "状況確認のボタン",
+    "定期更新は結果を再利用"
+   ],
+   "details": [
+    "コネクテッドシートで、ビッグクエリーの集計が30分を超えて時間切れになっても、状況確認ボタンで実行中の処理につなぎ直せる",
+    "定期更新が時間切れになっても、24時間以内の次の回で、終わった集計の結果を自動で読み込む",
+    "管理者の設定はない。新しい定期更新では最初から有効で、更新オプションの詳細設定でオンとオフを選べる"
+   ],
+   "lines": [
+    {
+     "say": "最後は、スプレッドシートでビッグクエリーの大きなデータを扱う方へのお知らせです。",
+     "show": "コネクテッドシートの改善"
+    },
+    {
+     "say": "30分を超える集計で時間切れになっても、最初からやり直さずに結果を受け取れるようになりました。",
+     "show": "時間切れでも最初からやり直さない"
+    },
+    {
+     "say": "新しい定期更新では、この機能が最初からオンになっています。",
+     "show": "新しい定期更新では最初からオン"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html",
+    "title": "More reliable refreshes for complex BigQuery queries in Connected Sheets",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、新しいモデルやエージェント、動画の声、データ集計と、仕事に役立つ更新がそろいました。",
+   "show": "新モデル、エージェント、声、集計"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0
+}

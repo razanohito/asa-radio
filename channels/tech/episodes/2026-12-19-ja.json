@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-19",
+ "lang": "ja",
+ "title": "えきねっと不正アクセス、ID漏えい",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月十九日土曜日、おはようございます。",
+   "show": "あさテックラジオです。12月19日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "えきねっと不正アクセス",
+   "points": [
+    "1万3336人分が漏えい",
+    "IDでのログイン停止",
+    "Qチケは利用できず"
+   ],
+   "details": [
+    "ジェイアール東日本によると、漏えいしたのはジェイアールイー アイディーとして登録したメールアドレスなど。氏名やカード情報の漏えいは確認されていない",
+    "12月17日に不正アクセスを検知し、18日午前3時30分にジェイアールイー アイディーでのログインを一時停止した。合言葉を設定すればログインできる",
+    "新規会員登録など一部の機能が使えず、えきねっとキューチケも利用できない。きっぷの予約の操作は通常どおり行える"
+   ],
+   "lines": [
+    {
+     "say": "まずは、ジェイアール東日本のきっぷ予約サービス、えきねっとへの不正アクセスです。",
+     "show": "「えきねっと」に不正アクセス"
+    },
+    {
+     "say": "1万3336人分のジェイアールイー アイディーとして登録したメールアドレスなどが漏れました。",
+     "show": "1万3336人分のIDが漏えい"
+    },
+    {
+     "say": "不審なメールが届いても、リンクや添付ファイルは開かないよう呼びかけています。",
+     "show": "不審なメールのリンクは開かないで"
+    }
+   ],
+   "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+    "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
+    "site": "INTERNET Watch",
+    "description": "東日本旅客鉄道株式会社（JR東日本）は12月18日、きっぷ予約サービス「えきねっと」への不正アクセスにより、一部利用者の「JRE ID」が第三者に漏えいしたと発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2166/125/1.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "スターシップ、フロリダへ",
+   "points": [
+    "新しい発射台を初使用",
+    "推進剤の充てん試験",
+    "最短で1月末に打ち上げ"
+   ],
+   "details": [
+    "スペースエックスは、ケネディ宇宙センターの新しいスターシップ用発射台に、スーパーヘビー ブースターを初めて据え付けた",
+    "金曜日の朝に推進剤の一部を入れる試験を始めた。今後、33基のラプターエンジンを付けて燃焼試験を行う予定",
+    "関係者によると、フロリダからの打ち上げは最も早くて1月末。テキサスでは、早ければ日曜日に16回目の飛行を予定している"
+   ],
+   "lines": [
+    {
+     "say": "続いては宇宙の話題です。スペースエックスの大型ロケット、スターシップがフロリダでの初飛行に近づいています。",
+     "show": "スターシップ、フロリダ初飛行へ"
+    },
+    {
+     "say": "ケネディ宇宙センターの新しい発射台で、推進剤を入れる試験が始まりました。",
+     "show": "新しい発射台で推進剤の試験"
+    },
+    {
+     "say": "関係者によると、最も早くて1月末に打ち上げられる見込みです。",
+     "show": "最も早くて1月末に打ち上げ"
+    }
+   ],
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "link": {
+    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+    "site": "Ars Technica",
+    "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  },
+  {
+   "label": "電池をいたわる充電器",
+   "points": [
+    "最大100ワット出力",
+    "充電の上限を設定",
+    "12月25日に発売"
+   ],
+   "details": [
+    "アンカー・ジャパンが、ノートパソコン用のユーエスビー タイプシー充電器、アンカー ラップトップチャージャー プロを発売する",
+    "専用のデスクトップアプリから、ノートパソコンの充電上限を80％などに設定でき、熱によるバッテリーの劣化を抑えられる",
+    "本体の画面に出力状況や温度、充電の進み具合を表示できる。12月25日発売で、直販価格は8990円"
+   ],
+   "lines": [
+    {
+     "say": "次は、ノートパソコンの電池をいたわる充電器です。",
+     "show": "ノートPCの電池をいたわる充電器"
+    },
+    {
+     "say": "アンカーの新しい充電器は最大100ワットで、アプリから充電の上限を決められます。",
+     "show": "最大100W、充電上限を設定できる"
+    },
+    {
+     "say": "12月25日発売で、直販価格は8990円です。",
+     "show": "12月25日発売、直販8990円"
+    }
+   ],
+   "url": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
+    "title": "ノートPCの電池劣化を抑える100W充電器、Ankerから登場",
+    "site": "PC Watch",
+    "description": "アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売する。直販価格は8,990円。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/067/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、サービスの安全、宇宙開発、身近な新製品と、幅広いニュースでした。",
+   "show": "安全、宇宙、新製品のニュース"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
