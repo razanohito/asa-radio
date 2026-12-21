@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 70.77,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.379,
+   "show": "あさAIラジオです。12月21日月曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.629,
+   "end": 7.73,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.53,
+   "end": 13.778,
+   "show": "OpenAIが音声モデル「GPT-Live-1.2」を発表",
+   "part": 1
+  },
+  {
+   "start": 14.028,
+   "end": 18.583,
+   "show": "聞きながら話せて、映像も見られます",
+   "part": 1
+  },
+  {
+   "start": 18.833,
+   "end": 25.147,
+   "show": "有料版ChatGPTで標準の音声モデルに",
+   "part": 1
+  },
+  {
+   "start": 25.947,
+   "end": 30.545,
+   "show": "次はMetaの「Muse Glimmer 1.5」",
+   "part": 2
+  },
+  {
+   "start": 30.795,
+   "end": 36.48,
+   "show": "MacやGPU1基のPCで、オフラインでも動作",
+   "part": 2
+  },
+  {
+   "start": 36.73,
+   "end": 40.005,
+   "show": "動画入力に対応、商用利用も無料",
+   "part": 2
+  },
+  {
+   "start": 40.805,
+   "end": 44.666,
+   "show": "次は京都の旅館運営会社ナズナの話",
+   "part": 3
+  },
+  {
+   "start": 44.916,
+   "end": 51.156,
+   "show": "AI活用の成果で年収を一律約50万円アップ",
+   "part": 3
+  },
+  {
+   "start": 51.406,
+   "end": 57.923,
+   "show": "経費作業は月約160時間→約15時間に",
+   "part": 3
+  },
+  {
+   "start": 58.723,
+   "end": 65.838,
+   "show": "声のAI、手元のAI、給料アップのAI活用",
+   "part": 4
+  },
+  {
+   "start": 66.088,
+   "end": 69.768,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.53
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.53,
+   "end": 25.947
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.947,
+   "end": 40.805
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.805,
+   "end": 58.723
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 58.723,
+   "end": 70.77
+  }
+ ],
+ "made_at": "2026-12-21T14:20:04"
 }
