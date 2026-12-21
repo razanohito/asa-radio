@@ -1,0 +1,65 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-21",
+ "lang": "ja",
+ "title": "海外攻略サイトの12月のティア表",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月二十一日月曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月21日月曜日、おはようございます。"
+  },
+  {
+   "say": "今日は一本のニュースをお届けします。",
+   "show": "今日は1本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "12月のティア表",
+   "points": [
+    "9.4.3反映の評価表",
+    "RTAの強キャラは",
+    "シーズン40の予定"
+   ],
+   "details": [
+    "海外の攻略サイト「GamsGo」が12月18日付で、9.4.3を反映したモンスターの評価表を公開。新しいスターシップの2系統にも触れている",
+    "同サイトの見方では、シーズン39終盤の対人戦で投資先として強いのはシュポルテ、シーホウ、ヘガン、ヴァネッサ、オリバー。12月14日時点のデータ",
+    "同サイトによると、ワールドアリーナのシーズン40は太平洋標準時の2027年1月4日午前0時に始まる予定で、12月2回目の更新で見直しも予定"
+   ],
+   "lines": [
+    {
+     "say": "海外の攻略サイト、ガムズゴーが、9.4.3を反映したモンスターの評価表を、12月18日付で公開しました。",
+     "show": "海外攻略サイトGamsGoが12月の評価表を公開"
+    },
+    {
+     "say": "このサイトの見方では、リアルタイム対戦で強いのは、シュポルテ、シーホウ、ヴァネッサ、オリバーなどだそうです。",
+     "show": "同サイトの評価ではシュポルテ、シーホウなどが上位"
+    },
+    {
+     "say": "また、シーズン40は、アメリカ太平洋の時間で1月4日に始まる予定と書かれています。あくまで攻略サイトの評価なので、参考にしてくださいね。",
+     "show": "シーズン40は1月4日開始予定（同サイト）"
+    }
+   ],
+   "url": "https://www.gamsgo.com/blog/summoners-war-tier-list",
+   "link": {
+    "url": "https://www.gamsgo.com/blog/summoners-war-tier-list",
+    "title": "Summoners War Monster Tier List & Rankings (Dec 2026)",
+    "site": "GamsGo",
+    "description": "GamsGo Team 2026/12/18. Summoners War Tier List (December 2026). Summoners War has been updated to v9.4.3, with Robust (Stark), Oliver, and Shi Hou remaining strong picks in RTA.\nWhat Changed in Summo",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、海外攻略サイトの十二月の評価表を紹介しました。",
+   "show": "海外攻略サイトの12月の評価表を紹介"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0
+}
