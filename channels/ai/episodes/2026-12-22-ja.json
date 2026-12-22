@@ -133,5 +133,119 @@
    "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 72.9,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.155,
+   "show": "あさAIラジオです。12月22日火曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.405,
+   "end": 7.506,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.306,
+   "end": 13.618,
+   "show": "AnthropicがOpusとSonnetを5.6に更新",
+   "part": 1
+  },
+  {
+   "start": 13.868,
+   "end": 18.529,
+   "show": "性能アップ、価格は据え置き",
+   "part": 1
+  },
+  {
+   "start": 18.779,
+   "end": 25.51,
+   "show": "3Dモデルを作る新機能も",
+   "part": 1
+  },
+  {
+   "start": 26.31,
+   "end": 31.227,
+   "show": "次はOpenAIの「OpenAI Voyager」",
+   "part": 2
+  },
+  {
+   "start": 31.477,
+   "end": 38.069,
+   "show": "企業や研究機関に開発中のAIを提供",
+   "part": 2
+  },
+  {
+   "start": 38.319,
+   "end": 44.25,
+   "show": "最初のモデルGPT-Adaはチップ設計も",
+   "part": 2
+  },
+  {
+   "start": 45.05,
+   "end": 50.138,
+   "show": "次はThird Intelligenceの「edama-petit」",
+   "part": 3
+  },
+  {
+   "start": 50.388,
+   "end": 56.031,
+   "show": "一から作った国産モデル",
+   "part": 3
+  },
+  {
+   "start": 56.281,
+   "end": 62.681,
+   "show": "3人で約2.8か月、無料で公開",
+   "part": 3
+  },
+  {
+   "start": 63.481,
+   "end": 67.971,
+   "show": "国内外で新しいモデルが続々登場",
+   "part": 4
+  },
+  {
+   "start": 68.221,
+   "end": 71.901,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.306
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.306,
+   "end": 26.31
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.31,
+   "end": 45.05
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 45.05,
+   "end": 63.481
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 63.481,
+   "end": 72.9
+  }
+ ],
+ "made_at": "2026-12-22T14:23:51"
 }
