@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-23",
+ "lang": "ja",
+ "title": "ユナイテッドアローズ、約542万人分漏えい",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月二十三日水曜日、おはようございます。",
+   "show": "あさテックラジオです。12月23日水曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "約542万人分が漏えい",
+   "points": [
+    "通販の管理・分析に不正侵入",
+    "カード情報の一部も",
+    "対象者にメールで連絡"
+   ],
+   "details": [
+    "ユナイテッドアローズは12月22日、オンラインストアの管理システムと分析システムが12月5日〜6日に不正アクセスを受け、計約542万人の個人情報が漏えいしたと発表した",
+    "管理システムからは氏名や住所、ハッシュ化したパスワード、カードの名義・番号の先頭6桁と末尾2桁・有効期限など。カード番号の全桁とセキュリティコードは含まない",
+    "不正な通信は遮断済み。オンラインストアと公式アプリは別システムで稼働を続けており、対象者には22日から順次メールで連絡している"
+   ],
+   "lines": [
+    {
+     "say": "ユナイテッドアローズが、通販の管理と分析のシステムに不正アクセスを受け、約542万人分の個人情報が漏えいしたと発表しました。",
+     "show": "ユナイテッドアローズで約542万人分漏えい"
+    },
+    {
+     "say": "クレジットカードの名義や番号の一部も含まれますが、番号の全桁とセキュリティコードは含まれないとのことです。",
+     "show": "カード全桁と認証コードは含まず"
+    },
+    {
+     "say": "対象の人には、22日から順にメールで連絡しています。",
+     "show": "22日から順次メールで連絡"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+    "title": "ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
+    "site": "ITmedia NEWS",
+    "description": "第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/23/2000004320/10015708/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "宇宙基地で緊急船外活動",
+   "points": [
+    "冷却の系統の一つが停止",
+    "乗員は安全",
+    "24日から船外活動"
+   ],
+   "details": [
+    "国際宇宙ステーションの2つある主な冷却ループのうち、ループBが月曜に突然止まった。NASAは乗員は安全で、ループAが正常なため運用は続いているとしている",
+    "ポンプモジュールを交換するため、少なくとも2回、もしかすると3回の船外活動を行う",
+    "1回目はクリスマスイブの12月24日、NASAのアニル・メノン飛行士とカナダ宇宙庁のジョシュア・クトリック飛行士が準備作業を行い、2日後に2回目を予定"
+   ],
+   "lines": [
+    {
+     "say": "続いては宇宙の話題です。国際宇宙ステーションで、二つある主な冷却の系統のうち、一つが止まりました。",
+     "show": "続いては宇宙。ISSの冷却系統が停止"
+    },
+    {
+     "say": "ナサによると、乗員は安全で、もう一つの系統が動いているため、運用は続いています。",
+     "show": "乗員は安全、運用は継続"
+    },
+    {
+     "say": "ポンプを交換するため、クリスマスイブの24日から、2回か3回の船外活動を行う予定です。",
+     "show": "24日から2〜3回の船外活動"
+    }
+   ],
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "link": {
+    "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "site": "Ars Technica",
+    "description": "Historically, NASA has moved quickly to address issues with the cooling system.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   }
+  },
+  {
+   "label": "軽量クリエイターPC",
+   "points": [
+    "約1.38kgの14型",
+    "単体GPUを新たに搭載",
+    "42万4,800円から"
+   ],
+   "details": [
+    "マウスコンピューターは12月23日、DAIVの14型ノート「DAIV Z4-I7G60SR-C」を発売。価格は42万4,800円から",
+    "従来のCPU内蔵GPUから、GeForce RTX 5060 Laptop GPU（8GB）に変更。CPUはCore Ultra 7 255H",
+    "2.8K・120Hzの14型非光沢液晶でsRGB比100%。バッテリは99Whで動画再生時約11.5時間、重さは約1.38kg"
+   ],
+   "lines": [
+    {
+     "say": "次は新製品です。マウスコンピューターが、クリエイター向けの14型ノート、ダイブ ゼットフォーの新モデルを発売しました。",
+     "show": "次は新製品。DAIV Z4の新モデル"
+    },
+    {
+     "say": "重さ約1.38キロで、ジーフォース アールティーエックス ゴーマルロクマルを積み、動画編集や3次元の制作にも向くそうです。",
+     "show": "約1.38kgでRTX 5060搭載"
+    },
+    {
+     "say": "価格は42万4800円からです。持ち歩いて作業したい人には気になる一台かもしれません。",
+     "show": "価格は42万4,800円から"
+    }
+   ],
+   "url": "https://pc.watch.impress.co.jp/docs/news/2167138.html",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2167138.html",
+    "title": "約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」",
+    "site": "PC Watch",
+    "description": "約1.38kgの軽さで、単体GPUのGeForce RTX 5060 Laptop GPUを搭載した14型ノートPCが登場した。マウスコンピューターは12月23日、クリエイター向けブランド「DAIV」の新モデル「DAIV Z4-I7G60SR-C」を発売した。価格は42万4,800円から。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/138/1.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、大規模な情報漏えいと、宇宙ステーションの修理の話題が中心でした。",
+   "show": "今日は情報漏えいとISS修理の話題でした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
