@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-24",
+ "lang": "ja",
+ "title": "ドスパラ、727万人超の情報漏えいか",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月二十四日木曜日、おはようございます。",
+   "show": "あさテックラジオです。12月24日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ドスパラに不正アクセス",
+   "points": [
+    "727万5328人分の可能性",
+    "銀行口座情報も対象",
+    "カード情報は含まれず"
+   ],
+   "details": [
+    "サードウェーブが12月23日、システムへの不正アクセスでドスパラ会員などの情報が漏えいした可能性を発表した",
+    "氏名、住所、電話番号、生年月日、銀行口座情報、購入情報などが含まれる。不正アクセスは18〜19日",
+    "クレジットカード情報、会員ログインパスワード、本人確認書類は含まれていないという"
+   ],
+   "lines": [
+    {
+     "say": "パソコン専門店ドスパラを運営するサードウェーブが、不正アクセスで、七百二十七万人を超える顧客の情報が漏えいした可能性があると発表しました。",
+     "show": "ドスパラ、727万人超の情報漏えいか"
+    },
+    {
+     "say": "氏名や住所のほか、銀行口座の情報も含まれる一方、クレジットカードの情報やパスワードは含まれていないそうです。",
+     "show": "口座情報も。カード情報は含まれず"
+    },
+    {
+     "say": "対象の人には、メールや手紙で案内を進めているとのことです。",
+     "show": "対象者にメールや手紙で案内"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+    "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
+    "site": "ITmedia NEWS",
+    "description": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004366/10015858/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "スターリンク速度制限",
+   "points": [
+    "スペースXが制限を認める",
+    "契約外のドローン利用",
+    "政府支配地域では解除"
+   ],
+   "details": [
+    "SpaceXが、ウクライナでStarshieldとStarlinkの速度を制限したことを認めた",
+    "契約は陸上と海上の利用に限っており、端末の移動速度を時速80マイル（約128km）に制限した",
+    "ウクライナ政府支配地域の回線は制限を解除。ロシア支配地域では制限を続けている"
+   ],
+   "lines": [
+    {
+     "say": "次は、スペースエックスが、ウクライナで衛星通信の速度を制限していたことを認めたニュースです。",
+     "show": "SpaceX、ウクライナで速度制限を認める"
+    },
+    {
+     "say": "理由は、契約で認められていないドローンでの利用があったためで、端末が速く動くと通信できないようにしたそうです。",
+     "show": "理由は契約外のドローン利用"
+    },
+    {
+     "say": "政府が支配する地域では制限を解除し、ロシアが支配する地域では続けているとしています。",
+     "show": "政府支配地域では解除"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261224-spacex-restrictions-starlink-in-ukraine/",
+   "link": {
+    "url": "https://gigazine.net/news/20261224-spacex-restrictions-starlink-in-ukraine/",
+    "title": "SpaceXがStarshieldのウクライナでの速度低下措置を行ったことを認める、理由は「ドローンの不正利用」",
+    "site": "GIGAZINE",
+    "description": "SpaceXの提供する衛星インターネットサービス・Starlinkやその軍用版であるStarshieldにウクライナで速度制限がかかっていた問題で、SpaceXが速度制限をかけたことを認めました。理由として、契約で認められていないドローンの使用があったとのことで、SpaceXは「正当な措置だった」と述べています。",
+    "image": "https://i.gzn.jp/img/2026/12/24/spacex-restrictions-starlink-in-ukraine/00_m.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "ハンドルなし車を納車",
+   "points": [
+    "個人へ初の自動運転納車",
+    "価格は2万9995ドル",
+    "商用利用は禁止"
+   ],
+   "details": [
+    "Teslaのハンドルのない2人乗り車「Cybercab」が、工場から自分で走り、テキサス州オースティンの購入者に届いた",
+    "価格は2万9995ドル。動かすには月299ドルの自動運転サブスクリプションが必要",
+    "契約では個人の非商用利用に限られ、配車サービスなどには使えない"
+   ],
+   "lines": [
+    {
+     "say": "最後は、テスラが、ハンドルのない車、サイバーキャブを、初めて個人の購入者に届けたニュースです。",
+     "show": "Tesla、Cybercabを個人に初納車"
+    },
+    {
+     "say": "車は工場から自分で走って、オースティンの購入者の家まで向かいました。価格は二万九千九百九十五ドルです。",
+     "show": "工場から自走。価格は2万9995ドル"
+    },
+    {
+     "say": "ただ、月二百九十九ドルの契約が必要で、商用での利用は認められていないそうです。",
+     "show": "月299ドルの契約が必要、商用は不可"
+    }
+   ],
+   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "link": {
+    "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "site": "The Verge",
+    "description": "Tesla just delivered its first driverless Cybercab directly to a private buyer in Austin — just in time to win a bet with @MKBHD.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C10.737777045019%2C100%2C78.524445909961&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、大規模な情報漏えいに、衛星通信の制限、無人で届く車の話題でした。",
+   "show": "情報漏えい、衛星通信、無人納車"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
