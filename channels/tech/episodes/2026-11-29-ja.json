@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-11-29",
+ "lang": "ja",
+ "title": "ahamo、30日夜に臨時メンテナンス",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十一月二十九日日曜日、おはようございます。",
+   "show": "あさテックラジオです。11月29日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ahamoが臨時メンテ",
+   "points": [
+    "30日夜は新規契約停止",
+    "一部スマホの購入も停止",
+    "12月1日の刷新に伴う"
+   ],
+   "details": [
+    "12月1日のリニューアルに伴い、11月30日20時〜12月1日3時は新規契約、MNP、料金プラン変更ができません。",
+    "11月30日0時〜12月1日10時は、新規契約やMNP時にGalaxy S26など一部スマホを購入できません。",
+    "12月12日3時〜5時はマイナンバーカードでの本人確認が使えません。終了時刻は延びる可能性があります。"
+   ],
+   "lines": [
+    {
+     "say": "まずは、アハモの手続きについてのお知らせです。",
+     "show": "ahamoのお知らせ"
+    },
+    {
+     "say": "十二月一日のリニューアルに伴い、十一月三十日の夜八時から翌朝三時まで、新規契約やプラン変更ができません。",
+     "show": "30日20時〜1日3時は新規契約不可"
+    },
+    {
+     "say": "また、新規契約や乗り換えのときに、一部のスマートフォンを買えない時間帯もあります。",
+     "show": "一部スマホの購入も一時停止"
+    }
+   ],
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2160161.html",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2160161.html",
+    "title": "ahamo、11月30日に臨時メンテナンス　新規契約や一部スマホの購入を一時停止",
+    "site": "ケータイ Watch",
+    "description": "11月30日から12月1日にかけて、ahamoのWebサイトで臨時メンテナンスが実施される。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/161/ahamo.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "Meta前で抗議続く",
+   "points": [
+    "Meta事務所前で抗議",
+    "警察が放水と報道",
+    "野党がMetaと政府を提訴"
+   ],
+   "details": [
+    "インドのハリヤナ州で、Metaの事務所前で抗議する野党・国民会議派に警察が放水したとロイターが報じました。",
+    "国民会議派の青年部は、Metaが与党の圧力に屈し、党のアカウントを制限していると主張しています。",
+    "党はMetaと政府を提訴し、違法コンテンツ削除の新ルールが政治的な表現を抑えつける道具になったと訴えています。"
+   ],
+   "lines": [
+    {
+     "say": "続いては、インドからのニュースです。",
+     "show": "インドからのニュース"
+    },
+    {
+     "say": "メタの事務所の前で抗議していた野党の人たちに、警察が放水したと、ロイターが伝えています。",
+     "show": "Meta前の抗議に警察が放水"
+    },
+    {
+     "say": "野党は、メタが与党の圧力でアカウントを制限していると主張し、メタと政府を訴えました。",
+     "show": "野党がMetaと政府を提訴"
+    }
+   ],
+   "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+   "link": {
+    "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+    "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+    "site": "The Verge",
+    "description": "India’s opposition party continues to pressure Meta over accusations of censorship.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "消えるタトゥー",
+   "points": [
+    "UVで色が浮かぶインク",
+    "1万回超の切り替えに耐性",
+    "医療用の印への応用も"
+   ],
+   "details": [
+    "コロラド大学ボルダー校の研究者らが、UVライトを当てると色が浮かび、やがて消えるタトゥー用インクを開発しました。",
+    "近年の研究で、数カ月色を保ち、1万回以上の切り替えに耐える染料が設計されました。青、マゼンタ、黄を開発。",
+    "治療箇所の印を、不要になったら見えなくする医療用途が考えられています。直射日光で浮かぶ課題もあります。"
+   ],
+   "lines": [
+    {
+     "say": "最後は、化学の研究の話題です。紫外線を当てると浮かび上がる、消えるタトゥーのインクが開発されました。",
+     "show": "UVで浮かぶ、消えるタトゥー"
+    },
+    {
+     "say": "紫外線を二、三秒当てるだけで、無色のインクに色がつく仕組みだそうです。",
+     "show": "2〜3秒のUVで色がつく"
+    },
+    {
+     "say": "治療の場所を示す印を、いらなくなったら見えなくする、という医療での使い道も考えられています。",
+     "show": "医療用の印への応用も"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
+   "link": {
+    "url": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
+    "title": "化学者が消えるタトゥーを考案",
+    "site": "GIGAZINE",
+    "description": "UVライトを当てると浮かび上がり、UVライトを消してもしばらく見え続けるという「一定時間で消えるタトゥー」用のインクが開発されました。タトゥーのほか医療用途への応用も考えられています。",
+    "image": "https://i.gzn.jp/img/2026/11/29/invisivle-tatoo-inks/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、携帯の手続き、ネットと表現の自由、そして新しいインクの研究をお伝えしました。",
+   "show": "手続き、表現の自由、新インク"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 73.93,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.464,
+   "show": "あさテックラジオです。11月29日日曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.714,
+   "end": 7.858,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.658,
+   "end": 11.666,
+   "show": "ahamoのお知らせ",
+   "part": 1
+  },
+  {
+   "start": 11.916,
+   "end": 20.353,
+   "show": "30日20時〜1日3時は新規契約不可",
+   "part": 1
+  },
+  {
+   "start": 20.603,
+   "end": 26.065,
+   "show": "一部スマホの購入も一時停止",
+   "part": 1
+  },
+  {
+   "start": 26.865,
+   "end": 29.105,
+   "show": "インドからのニュース",
+   "part": 2
+  },
+  {
+   "start": 29.355,
+   "end": 35.691,
+   "show": "Meta前の抗議に警察が放水",
+   "part": 2
+  },
+  {
+   "start": 35.941,
+   "end": 42.063,
+   "show": "野党がMetaと政府を提訴",
+   "part": 2
+  },
+  {
+   "start": 42.863,
+   "end": 50.181,
+   "show": "UVで浮かぶ、消えるタトゥー",
+   "part": 3
+  },
+  {
+   "start": 50.431,
+   "end": 55.359,
+   "show": "2〜3秒のUVで色がつく",
+   "part": 3
+  },
+  {
+   "start": 55.609,
+   "end": 61.934,
+   "show": "医療用の印への応用も",
+   "part": 3
+  },
+  {
+   "start": 62.734,
+   "end": 69.177,
+   "show": "手続き、表現の自由、新インク",
+   "part": 4
+  },
+  {
+   "start": 69.427,
+   "end": 72.925,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.658
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.658,
+   "end": 26.865
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.865,
+   "end": 42.863
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 42.863,
+   "end": 62.734
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 62.734,
+   "end": 73.93
+  }
+ ],
+ "made_at": "2026-11-29T14:20:00"
+}

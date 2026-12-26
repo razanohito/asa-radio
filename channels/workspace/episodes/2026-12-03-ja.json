@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-03",
+ "lang": "ja",
+ "title": "スプレッドシートの散布図に線つき4種",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月三日木曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月3日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "散布図に線つき4種",
+   "points": [
+    "線つきの4種類を追加",
+    "系列ごとに見た目を調整",
+    "エクセルとの変換も維持"
+   ],
+   "details": [
+    "なめらかな線とマーカー、なめらかな線、直線とマーカー、直線の4つのサブタイプが加わった",
+    "グラフエディタで、系列ごとに線の種類、色、不透明度、太さ、点の大きさを設定できる",
+    "エクセルとの読み込み・書き出しで線が保たれる。管理者の設定はなし。全ユーザー対象で、即時リリースは11月12日、計画的リリースは11月26日から順次展開"
+   ],
+   "lines": [
+    {
+     "say": "スプレッドシートの散布図で、点を線でつないだ四つの種類が作れるようになりました。",
+     "show": "スプレッドシートの散布図に線つき4種"
+    },
+    {
+     "say": "系列ごとに、線の種類や色、太さ、点の大きさも細かく変えられます。",
+     "show": "系列ごとに線や点の見た目を調整"
+    },
+    {
+     "say": "これまでエクセルから読み込むと線が消えていましたが、これからはそのまま残るそうです。助かりますね。",
+     "show": "エクセルからの読み込みでも線が残る"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html",
+    "title": "Create and import scatter charts with straight and smooth lines in Google Sheets",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Meetに記録中バッジ",
+   "points": [
+    "表示を1つにまとめる",
+    "まとめて確認できる",
+    "管理者の設定は不要"
+   ],
+   "details": [
+    "ウェブ版のGoogle Meetで、録画、文字起こし、自動メモなどの表示が、右上の「Capturing」バッジ1つにまとまる",
+    "バッジにカーソルを合わせると「Meeting activity」が開き、有効な記録機能を一覧できる",
+    "管理者向けの設定はなく、録画などの既存の管理コンソール設定も変わらない。ユーザー側の設定もなく自動で表示される"
+   ],
+   "lines": [
+    {
+     "say": "続いては、グーグルミートです。ウェブ版で、録画や文字起こし、メモ取りの表示が、一つのバッジにまとまります。",
+     "show": "Meetの録画などの表示を1つのバッジに"
+    },
+    {
+     "say": "バッジにカーソルを合わせると、いま動いている記録の機能を、まとめて確かめられます。",
+     "show": "カーソルを合わせると一覧で確認"
+    },
+    {
+     "say": "管理者の設定は必要なく、今の管理コンソールの設定もそのままです。",
+     "show": "管理者の設定は不要、既存設定も変わらず"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+    "title": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "車でGmailを声で",
+   "points": [
+    "アンドロイドオートで",
+    "メールの要約やスター",
+    "予定の変更も声で"
+   ],
+   "details": [
+    "12月のAndroid Dropの一部として、Android Auto のGeminiがGmailとより深く連携する",
+    "運転中に声で受信トレイを確認し、長いメールの要約や、大事なメールへのスター付けができる",
+    "メールの内容をもとに、カレンダーの予定を声で変更することもできる。すでに使えるようになっているはずとしている"
+   ],
+   "lines": [
+    {
+     "say": "次は、車の中での使い方です。アンドロイドオートのジェミニが、ジーメールと連携するようになりました。",
+     "show": "Android AutoのGeminiがGmailと連携"
+    },
+    {
+     "say": "運転しながら、声で受信トレイを確かめたり、長いメールを要約したり、大事なメールにスターを付けたりできます。",
+     "show": "声で要約やスター付けができる"
+    },
+    {
+     "say": "メールで予定の変更が届いたら、カレンダーの予定も声で変えられるそうです。",
+     "show": "カレンダーの予定変更も声で"
+    }
+   ],
+   "url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
+   "link": {
+    "url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
+    "title": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more",
+    "site": "9to5Google",
+    "description": "Google is bringing a new feature for Gemini on Android Auto, giving users the ability to triage their inbox, reschedule...",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-email-android-auto.jpg?quality=82&strip=all&resize=1200,628",
+    "icon": "https://9to5google.com/wp-content/uploads/sites/4/2017/03/favicon-bg-none-face-white.png?w=180"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、スプレッドシートの散布図、ミートの記録表示、そして車でのジーメールのお話でした。",
+   "show": "散布図、Meetの表示、車でのGmailの話題でした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 99.71,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.064,
+   "show": "あさワークスペース通信です。12月3日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.314,
+   "end": 9.767,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.567,
+   "end": 17.042,
+   "show": "スプレッドシートの散布図に線つき4種",
+   "part": 1
+  },
+  {
+   "start": 17.292,
+   "end": 24.396,
+   "show": "系列ごとに線や点の見た目を調整",
+   "part": 1
+  },
+  {
+   "start": 24.646,
+   "end": 32.753,
+   "show": "エクセルからの読み込みでも線が残る",
+   "part": 1
+  },
+  {
+   "start": 33.553,
+   "end": 44.198,
+   "show": "Meetの録画などの表示を1つのバッジに",
+   "part": 2
+  },
+  {
+   "start": 44.448,
+   "end": 51.445,
+   "show": "カーソルを合わせると一覧で確認",
+   "part": 2
+  },
+  {
+   "start": 51.695,
+   "end": 57.711,
+   "show": "管理者の設定は不要、既存設定も変わらず",
+   "part": 2
+  },
+  {
+   "start": 58.511,
+   "end": 67.45,
+   "show": "Android AutoのGeminiがGmailと連携",
+   "part": 3
+  },
+  {
+   "start": 67.7,
+   "end": 77.215,
+   "show": "声で要約やスター付けができる",
+   "part": 3
+  },
+  {
+   "start": 77.465,
+   "end": 83.257,
+   "show": "カレンダーの予定変更も声で",
+   "part": 3
+  },
+  {
+   "start": 84.057,
+   "end": 92.942,
+   "show": "散布図、Meetの表示、車でのGmailの話題でした",
+   "part": 4
+  },
+  {
+   "start": 93.192,
+   "end": 98.707,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.567
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.567,
+   "end": 33.553
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.553,
+   "end": 58.511
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 58.511,
+   "end": 84.057
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 84.057,
+   "end": 99.71
+  }
+ ],
+ "made_at": "2026-12-03T14:22:35"
+}

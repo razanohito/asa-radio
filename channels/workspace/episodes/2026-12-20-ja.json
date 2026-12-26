@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-20",
+ "lang": "ja",
+ "title": "ジェミニノートブックで漫画と音声解説",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月二十日日曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月20日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ノートで漫画と音声",
+   "points": [
+    "没入型の音声解説",
+    "資料から漫画を作成",
+    "18歳以上が対象"
+   ],
+   "details": [
+    "ジェミニノートブックの音声解説に、音楽や効果音、複数の話し手などを選べる没入型の形式がベータ版で加わった",
+    "画像モデルのナノバナナ3を使い、選んだ資料をもとに漫画を作れる。絵柄や言語、長さを選べ、ウェブとスマホで使える",
+    "どちらも18歳以上が対象。これらの機能に専用の管理者設定はない"
+   ],
+   "lines": [
+    {
+     "say": "まずは、ジェミニノートブックに、学び方を広げる二つの新機能が加わりました。",
+     "show": "ジェミニノートブックに新機能"
+    },
+    {
+     "say": "音楽や効果音を交えた没入型の音声解説と、資料をもとに漫画を作る機能です。",
+     "show": "没入型の音声解説と、漫画の作成"
+    },
+    {
+     "say": "むずかしい資料も、通勤中に耳で聞いたり、漫画で読んだりできそうですね。",
+     "show": "資料を耳や漫画で学べる"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+   "link": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+    "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+    "site": "Google Workspace Updates",
+    "description": "",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "外部AIの許可を管理",
+   "points": [
+    "タスクとチャットに道具",
+    "許可の履歴を確認",
+    "保存した許可を取消"
+   ],
+   "details": [
+    "外部のAIエージェント向けのMCPとCLIに、タスクで3つ、チャットで5つの新しい操作が加わった",
+    "ワークスペーススタジオで、過去の許可の履歴を見たり、「常に許可」を取り消したりできる。保存した許可は90日で自動で切れる",
+    "すべてのワークスペースのお客様と個人アカウントが対象で、即時リリース・計画的リリースとも提供中"
+   ],
+   "lines": [
+    {
+     "say": "続いては、外部のエーアイエージェントが使える操作が、タスクとチャットで増えました。",
+     "show": "外部AIが使える操作が増加"
+    },
+    {
+     "say": "あわせて、ワークスペーススタジオで、これまでの許可の履歴を見たり、常に許可の設定を取り消したりできます。",
+     "show": "許可の履歴確認と取り消しが可能に"
+    },
+    {
+     "say": "保存した許可は九十日で自動的に切れるので、管理者の方も安心ですね。",
+     "show": "保存した許可は90日で失効"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+    "title": "Google Workspace Updates: New Workspace MCP and CLI updates and Workspace Studio approval controls",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzUq6cefKBl8-y9OztJCBDkKbMXbP71Y2cI9ynCP1IaS7TfayjhMMAwGezomlXZ8BL2jiqd7VyH5Cq-18xMkZsZn2JQUGWgPSxNBcDGu7MOZlrpDwOaDEqqUzb5VpdCXOllcePOhy18skPBKA2aOcS8bH9lYeDX9KSeNKVzvAPZy-DifCxjIMN4ff8a-I/w1200-h630-p-k-no-nu/New%20Workspace%20MCP%20and%20CLI%20updates%20and%20Workspace%20Studio%20approval%20controls%20-%207115.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "別の時間帯で予定表示",
+   "points": [
+    "一時的に切り替え",
+    "主な設定は変えない",
+    "再読み込みも不要"
+   ],
+   "details": [
+    "ウェブ版のカレンダーで、別のタイムゾーンでの表示に一時的に切り替えられるようになった",
+    "主なタイムゾーンの設定を変える必要はなく、ページを再読み込みする必要もない",
+    "12月18日の週のまとめで紹介された更新のひとつ"
+   ],
+   "lines": [
+    {
+     "say": "次は、ウェブ版のカレンダーで、予定を別のタイムゾーンで一時的に表示できるようになりました。",
+     "show": "カレンダーを別のタイムゾーンで表示"
+    },
+    {
+     "say": "ふだんのタイムゾーンの設定は変えずに、ページの再読み込みもいらないそうです。",
+     "show": "設定変更や再読み込みは不要"
+    },
+    {
+     "say": "海外の方との打ち合わせを決めるときに便利そうですね。",
+     "show": "海外との予定調整に便利"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html",
+    "title": "Google Workspace Updates: Google Workspace Weekly Recap - December 18, 2026",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、学び方を広げる新機能と、エーアイの許可の管理、カレンダーの便利な表示をお届けしました。",
+   "show": "学び、AIの許可管理、カレンダー表示"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 89.85,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.096,
+   "show": "あさワークスペース通信です。12月20日日曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.346,
+   "end": 9.799,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.599,
+   "end": 17.618,
+   "show": "ジェミニノートブックに新機能",
+   "part": 1
+  },
+  {
+   "start": 17.868,
+   "end": 25.111,
+   "show": "没入型の音声解説と、漫画の作成",
+   "part": 1
+  },
+  {
+   "start": 25.361,
+   "end": 31.622,
+   "show": "資料を耳や漫画で学べる",
+   "part": 1
+  },
+  {
+   "start": 32.422,
+   "end": 39.035,
+   "show": "外部AIが使える操作が増加",
+   "part": 2
+  },
+  {
+   "start": 39.285,
+   "end": 48.32,
+   "show": "許可の履歴確認と取り消しが可能に",
+   "part": 2
+  },
+  {
+   "start": 48.57,
+   "end": 54.629,
+   "show": "保存した許可は90日で失効",
+   "part": 2
+  },
+  {
+   "start": 55.429,
+   "end": 63.247,
+   "show": "カレンダーを別のタイムゾーンで表示",
+   "part": 3
+  },
+  {
+   "start": 63.497,
+   "end": 69.257,
+   "show": "設定変更や再読み込みは不要",
+   "part": 3
+  },
+  {
+   "start": 69.507,
+   "end": 73.177,
+   "show": "海外との予定調整に便利",
+   "part": 3
+  },
+  {
+   "start": 73.977,
+   "end": 83.086,
+   "show": "学び、AIの許可管理、カレンダー表示",
+   "part": 4
+  },
+  {
+   "start": 83.336,
+   "end": 88.851,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.599
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.599,
+   "end": 32.422
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.422,
+   "end": 55.429
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 55.429,
+   "end": 73.977
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.977,
+   "end": 89.85
+  }
+ ],
+ "made_at": "2026-12-20T14:26:50"
+}

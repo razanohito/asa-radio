@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-22",
+ "lang": "ja",
+ "title": "アンソロピック、新モデル「5.6」を公開",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月二十二日火曜日、おはようございます。",
+   "show": "あさAIラジオです。12月22日火曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "クロード5.6が登場",
+   "points": [
+    "オーパスとソネットが5.6に",
+    "価格はそのまま",
+    "3Dモデルを作る新機能"
+   ],
+   "details": [
+    "アンソロピックは月曜、SonnetとOpusを5.6に更新。9月の5.5から約3か月で、コーディングや法務の評価で前の版を大きく上回った",
+    "価格は両モデルとも据え置き。サイバーセキュリティや生物学、LLMの事前学習などに関わる作業では安全対策が強化された",
+    "新しいアーティファクト「3D build」で、編集・共有でき、CADソフトにも書き出せる3Dモデルを作れる"
+   ],
+   "lines": [
+    {
+     "say": "アンソロピックが、クロードのオーパスとソネットを、バージョン5.6に更新しました。",
+     "show": "AnthropicがOpusとSonnetを5.6に更新"
+    },
+    {
+     "say": "コーディングなどの評価で前の版を大きく上回り、価格はそのままだそうです。",
+     "show": "性能アップ、価格は据え置き"
+    },
+    {
+     "say": "編集や書き出しができる、3Dモデルを作る新機能も加わりました。ものづくりが身近になりそうですね。",
+     "show": "3Dモデルを作る新機能も"
+    }
+   ],
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "link": {
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills | TechCrunch",
+    "site": "TechCrunch",
+    "description": "Pricing will remain the same for both models.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+    "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180"
+   }
+  },
+  {
+   "label": "新プログラム発表",
+   "points": [
+    "企業や研究機関向け",
+    "最初のモデルはエイダ",
+    "CPUの設計にも挑戦"
+   ],
+   "details": [
+    "OpenAI Voyagerは、企業や研究機関に開発中のAIの力を提供し、一緒に新しい能力も作っていくプログラム",
+    "最初に提供するのは「GPT-Ada」。社内では、1人のエンジニアが2日でJavaScriptエンジンを作ったという",
+    "仕様書から64ビットのRISC-VのCPUコアを設計させたところ、合格した設計の処理能力は基準のコアの平均5.0倍だった"
+   ],
+   "lines": [
+    {
+     "say": "続いては、オープンエーアイが発表した、オープンエーアイボイジャーというプログラムです。",
+     "show": "次はOpenAIの「OpenAI Voyager」"
+    },
+    {
+     "say": "企業や研究機関に、開発中のエーアイの力を提供して、一緒に新しい使い道を探します。",
+     "show": "企業や研究機関に開発中のAIを提供"
+    },
+    {
+     "say": "最初のモデル、ジーピーティーエイダは、コンピューターの頭脳にあたるチップの設計もこなしたそうです。",
+     "show": "最初のモデルGPT-Adaはチップ設計も"
+    }
+   ],
+   "url": "https://openai.com/index/voyager",
+   "link": {
+    "url": "https://openai.com/index/voyager/",
+    "title": "Introducing OpenAI Voyager",
+    "site": "OpenAI",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "国産モデルを公開",
+   "points": [
+    "一から作った国産モデル",
+    "3人で約2.8か月",
+    "無料で手軽に試せる"
+   ],
+   "details": [
+    "Third Intelligenceが公開した「edama-petit-0.1-31b-a3b」は、事前学習から自社で開発。日本語と英語がおもな対象",
+    "総パラメーター312億のMoEモデル。開発メンバーは3人、期間は約2.8か月で、開発の大部分にAIエージェントを使った",
+    "Apache License 2.0でHugging Faceで配布。GGUF版もあり、LM Studioなどのアプリで手軽に動かせる"
+   ],
+   "lines": [
+    {
+     "say": "次は、日本のサードインテリジェンスが公開した、エダマプチというエーアイモデルです。",
+     "show": "次はThird Intelligenceの「edama-petit」"
+    },
+    {
+     "say": "既存のモデルを手直しせず、一から作った国産モデルで、日本語と英語が得意です。",
+     "show": "一から作った国産モデル"
+    },
+    {
+     "say": "開発はわずか三人で約二・八か月。無料で配られていて、手元のパソコンでも試せるそうです。",
+     "show": "3人で約2.8か月、無料で公開"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
+   "link": {
+    "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
+    "title": "国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる",
+    "site": "GIGAZINE",
+    "description": "日本企業のThird IntelligenceがAIモデル「edama-petit-0.1-31b-a3b」をオープンウェイトモデルとして公開しました。既存モデルのファインチューニングではなく、事前学習も含めてフルスクラッチで開発された独自開発モデルです。",
+    "image": "https://i.gzn.jp/img/2026/12/22/third-intelligence-edama-petit/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、新しいモデルが国の内外から続々と登場した一日でした。",
+   "show": "国内外で新しいモデルが続々登場"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 72.9,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.155,
+   "show": "あさAIラジオです。12月22日火曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.405,
+   "end": 7.506,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.306,
+   "end": 13.618,
+   "show": "AnthropicがOpusとSonnetを5.6に更新",
+   "part": 1
+  },
+  {
+   "start": 13.868,
+   "end": 18.529,
+   "show": "性能アップ、価格は据え置き",
+   "part": 1
+  },
+  {
+   "start": 18.779,
+   "end": 25.51,
+   "show": "3Dモデルを作る新機能も",
+   "part": 1
+  },
+  {
+   "start": 26.31,
+   "end": 31.227,
+   "show": "次はOpenAIの「OpenAI Voyager」",
+   "part": 2
+  },
+  {
+   "start": 31.477,
+   "end": 38.069,
+   "show": "企業や研究機関に開発中のAIを提供",
+   "part": 2
+  },
+  {
+   "start": 38.319,
+   "end": 44.25,
+   "show": "最初のモデルGPT-Adaはチップ設計も",
+   "part": 2
+  },
+  {
+   "start": 45.05,
+   "end": 50.138,
+   "show": "次はThird Intelligenceの「edama-petit」",
+   "part": 3
+  },
+  {
+   "start": 50.388,
+   "end": 56.031,
+   "show": "一から作った国産モデル",
+   "part": 3
+  },
+  {
+   "start": 56.281,
+   "end": 62.681,
+   "show": "3人で約2.8か月、無料で公開",
+   "part": 3
+  },
+  {
+   "start": 63.481,
+   "end": 67.971,
+   "show": "国内外で新しいモデルが続々登場",
+   "part": 4
+  },
+  {
+   "start": 68.221,
+   "end": 71.901,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.306
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.306,
+   "end": 26.31
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.31,
+   "end": 45.05
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 45.05,
+   "end": 63.481
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 63.481,
+   "end": 72.9
+  }
+ ],
+ "made_at": "2026-12-22T14:23:51"
+}
