@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-26",
+ "channel": "tech",
+ "name": "あさテックラジオ",
+ "news": {
+  "topic": "スマホ・PC・半導体・ネットサービス・セキュリティ・宇宙などのテクノロジーの新しい発表や出来事（AIが主役の話題は別番組なので控えめに）",
+  "count": 3,
+  "min": 2,
+  "hours": 36,
+  "caster_name": "ミライ",
+  "persona": "知的で落ち着いた、めがねの女の子",
+  "tone": "落ち着いていて、わかりやすく",
+  "pick_rules": [
+   "AIが主役の記事は、とても大きな話題のとき1本までにする",
+   "新製品、サービスの変更、セキュリティ事故、業界の大きな動きなど、話題がかたよらないように",
+   "単なるセール情報・レビュー・コラムは選ばない"
+  ],
+  "write_rules": [
+   "製品の値段や発売日は、本文にあるときだけ言う"
+  ]
+ },
+ "candidates": [
+  {
+   "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+   "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+   "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+   "published": "2026-12-26T09:30:00+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+    "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+    "site": "ITmedia NEWS",
+    "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。（1/2 ページ）",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/26/2000004313/10015688/2048",
+    "icon": null
+   },
+   "body": "2026年も終わりが近づきました。仕事での生成AIの使い方を改めて見直す機会として、今春公開した新入社員向けの漫画連載を再掲します（初出は4月28日、文中の記述は掲載当時のまま）。\nいよいよ新生活シーズン。期待と不安を胸に、新たな一歩を踏み出した新社会人の方も多いでしょう。多くの企業はいまAI一色。いかにAI活用を進め、業務を効率化するかに執心しています。新卒社員にもAIの活用を求める会社も少なくありません。\nすでに就職活動などで生成AIに触れたことがある人もいるでしょうし、中には一般的な社会人より使いこなしている人もいるかもしれません。一方でまだなじみがない人もいるはず。そもそも「個人で使う」のと「会社で使う」のとではワケが違います。\n本連載では、とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を4コマ漫画形式で紹介します（原作：ITmedia NEWS編集部 吉川大貴 画：庶務課）。\n偉い人も参加する懇親会に出席した自称スーパー新人・ニイジマ。顔と名前を覚えてもらおうと、自信満々に経営者の名言を引用した自己紹介をしますが……。\n3話でも触れましたが、テキスト生成AIには正しくない情報をもっともらしく出力する「ハルシネーション」という問題があります。AIとWeb検索を組み合わせたサービスや、事前に情報を参照させることでハルシネーションを抑止する仕組みもありますが、そもそも得た情報の解釈を間違って提示することも……。適切なレビューは欠かせません。\nプログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？\n月間7万人利用の人気アプリなのに、毎月赤字――SNSバズで請求額100倍超、家系ラーメンアプリ開発者が直面した現実\n「AI導入したのに、仕事が楽にならないんだが？」の正体 虚空に消えるあなたの“削減時間”、その行き先は……\n個人で契約したChatGPTに、会社の情報を入力していいの？ 超初心者向けAI解説\nロボットと人の恋愛を規制？ 中国政府がガイドライン提案 「感情的な依存」を危惧\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\nIT業界の最新動向から話題のテクノロジー解説、注目企業の戦略分析など、ビジネスの今を読み解く情報が手に入ります。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\n千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n刑事手続きデジタル化の新システム 弁護士の利用開始を延期 最高裁が追加でサイバー対策\nセカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可\n老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表\nAIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\nなぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」\nドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も\nチューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象\nMicrosoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者"
+  },
+  {
+   "title": "マウスが初売り開催、1月2日から。ゲーミングPCやデバイスなどが特価",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2168109.html",
+   "summary": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
+   "published": "2026-12-25T17:12:33+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2168109.html",
+    "title": "マウスが初売り開催、1月2日から。ゲーミングPCやデバイスなどが特価",
+    "site": "PC Watch",
+    "description": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2168/109/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。\n期間中は、ゲーミングPCやノートPCが数量限定で特価となる。対象製品の例として、16型ゲーミングノート「NEXTGEAR J6-A7G50WT-B/EX」は、各店舗10台限定(秋葉原のみ20台限定)で6万4,100円引きの24万9,800円にて販売される。Ryzen 7 255、16GBメモリ、1TB SSD、GeForce RTX 5050 Laptop GPUなどを搭載している。\nまた、ゲーミングキーボード、マウス、23.8型モニターをセットにした「ゲーミングデバイス福袋」も数量限定で販売する。スターターセット、パフォーマンスセット、G TUNEデバイスセットを用意し、価格は順に2万6,800円、3万9,800円、3万4,800円。モニターはホワイトモデルも選べる。セット内容は以下の通り。\niiyamaの23.8型モニター「G-MASTER GB2471HSU-B1」\nロジクールのキーボード「G316 X 75」\nロジクールのマウス「G304 X SUPERLIGHT」\niiyamaの23.8型モニター「G-MASTER GB2471HSU-B1」\nG TUNEオリジナルラピッドトリガーキーボード\nG TUNEオリジナルワイヤレスゲーミングマウス\niiyamaの23.8型モニター「G-MASTER GB2471HSU-B1」\n「デスク」関連アイテムAmazonで購入"
+  },
+  {
+   "title": "「楽メール」のセキュリティ強化、「Rakuten Link」からの利用は要アップデート",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168137.html",
+   "summary": "楽天モバイルは、セキュリティ強化を目的に、楽メールの認証システムのアップグレードを実施した。",
+   "published": "2026-12-25T18:12:09+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168137.html",
+    "title": "「楽メール」のセキュリティ強化、「Rakuten Link」からの利用は要アップデート",
+    "site": "ケータイ Watch",
+    "description": "楽天モバイルは、セキュリティ強化を目的に、楽メールの認証システムのアップグレードを実施した。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/137/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "楽天モバイルは、セキュリティ強化を目的に、楽メールの認証システムのアップグレードを実施した。\nこれに伴い、「Rakuten Link」アプリから「楽メール」を使っている人は、「Rakuten Link」アプリのバージョンアップが必要となる。\n12月25日時点での「Rakuten Link」アプリのバージョンは、iOS向けがバージョン4.1.0、Google Playのアプリは最終更新日が2026年12月1日となっている。"
+  },
+  {
+   "title": "「OCN」が30周年、ユーザー向けに最大3000ポイントのdポイントが当たるキャンペーンも実施",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2168199.html",
+   "summary": "株式会社NTTドコモとNTTドコモビジネス株式会社が提供するインターネット接続サービス「OCN」は、12月25日にサービス開始30周年を迎えた。30周年を記念した「OCN30周年感謝祭」が実施され、OCNの歩みやインターネットの進化を振り返る特設サイトの公開も予定されている。",
+   "published": "2026-12-25T17:00:00+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2168199.html",
+    "title": "「OCN」が30周年、ユーザー向けに最大3000ポイントのdポイントが当たるキャンペーンも実施",
+    "site": "INTERNET Watch",
+    "description": "株式会社NTTドコモとNTTドコモビジネス株式会社が提供するインターネット接続サービス「OCN」は、12月25日にサービス開始30周年を迎えた。30周年を記念した「OCN30周年感謝祭」が実施され、OCNの歩みやインターネットの進化を振り返る特設サイトの公開も予定されている。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2168/199/01a.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "株式会社NTTドコモとNTTドコモビジネス株式会社が提供するインターネット接続サービス「OCN」は、12月25日にサービス開始30周年を迎えた。30周年を記念した「OCN30周年感謝祭」が実施され、OCNの歩みやインターネットの進化を振り返る特設サイトの公開も予定されている。\n1996年当時のインターネット接続は「ダイヤルアップ接続」が一般的だった。電話回線を使い、必要なときに接続し、利用が終わったら切断するスタイルで、常時接続できる専用線は高額のため、利用できる人や企業は限られていたという。こうした中、OCNは1996年12月にサービスを開始し、それまで高額だったインターネットへの常時接続を、より利用しやすい料金で実現した。\n動画配信やクラウドサービスの利用拡大に伴い、通信量は大きく増加してきた。OCNでは、需要に対応するため、国内外のバックボーンネットワークの増強を継続しているという。なお、2026年時点のバックボーン回線容量は、約2万9000Gbpsに達している。\nNTTドコモはOCN30周年を記念し、これまでOCNを利用したユーザーへの感謝を込めて、12月25日午前10時から「OCN30周年感謝祭」を開始した。\n同キャンペーンでは、対象となるOCNサービスを契約中のユーザーに、抽選で30万人以上に最大3000ポイントのdポイント（期間・用途限定）が贈られる。また、OCNの契約期間が10年以上の利用者は当選確率が3倍となるという。\nまた、1996年のサービス開始から現在までの歩みを、インターネットの進化や当時の利用体験とともに振り返る「OCN30周年特設サイト」公開の準備を進めているとしている。\n「通信回線の進化は、この先30年も止まらない」～NTT東日本・NTTドコモビジネスデジタルツインによるライブ中継や「AIが勝手にやってくれる世界」も支えるインフラへ"
+  },
+  {
+   "title": "1人で過ごす休暇を楽しむための5つのヒント",
+   "url": "https://gigazine.net/news/20261226-alone-holidays-5-ways-enjoy/",
+   "summary": "世間では年末年始や長期休暇に誰かと旅行したり遊んだりするのが一般的ですが、中には特に予定もなく孤独に過ごす人もいます。そんな1人で過ごす休暇を楽しむための「5つのヒント」について、カナダ・カールトン大学の発達心理学博士課程に在籍するアンナ・ストーン氏が解説しました。   続きを読む...",
+   "published": "2026-12-26T12:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261226-alone-holidays-5-ways-enjoy/",
+    "title": "1人で過ごす休暇を楽しむための5つのヒント",
+    "site": "GIGAZINE",
+    "description": "世間では年末年始や長期休暇に誰かと旅行したり遊んだりするのが一般的ですが、中には特に予定もなく孤独に過ごす人もいます。そんな1人で過ごす休暇を楽しむための「5つのヒント」について、カナダ・カールトン大学の発達心理学博士課程に在籍するアンナ・ストーン氏が解説しました。",
+    "image": "https://i.gzn.jp/img/2026/12/26/alone-holidays-5-ways-enjoy/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "世間では年末年始や長期休暇に誰かと旅行したり遊んだりするのが一般的ですが、中には特に予定もなく孤独に過ごす人もいます。そんな1人で過ごす休暇を楽しむための「5つのヒント」について、カナダ・カールトン大学の発達心理学博士課程に在籍するアンナ・ストーン氏が解説しました。 Alone for the holidays? Here are 5 ways to embrace solitude and enjoy your own company https://theconversation.com/alone-for-the-holidays-here-are-5-ways-to-embrace-solitude-and-enjoy-your-own-company-298081 ◆1：「1人で過ごす時間」についての考え方を変える 年末年始や夏休みが近づくと、長期休暇を「家族や友人と集まる機会」と捉えている多くのメディアや広告を見ることになります。こうしたメッセージに繰り返し触れることで、「休みを1人で過ごす自分はダメな人間だ」と思い込んでしまうこともあります。 これに対しストーン氏は、1人で過ごす時間はゆっくりと自分自身を振り返ったり、エネルギーを充電したり、リラックスする機会にもなると主張。孤独をポジティブなものとして捉え直すことで1人の時間を有意義なものに感じられるという研究結果もあることから、孤独を楽しむにはポジティブな心構えでいることが重要だとアドバイスしています。 ◆2：孤独を有効活用する 誰との予定も入っていないということは、時間の使い方は自分次第だとも言えます。その時間から何かを得られている場合、孤独は有益なものに感じられるという研究結果もあることから、ストーン氏は自分の興味を優先して大切なものに時間を費やすことを推奨しました。 ◆3：自分自身と向き合う 年末年始は過去1年間に学んだことを振り返る良い機会であり、人と関わらない孤独な時間はじっくり内省するのにうってつけの時間といえます。ストーン氏は、「1人で過ごす時間は自分のアイデンティティを深め、興味・価値観・優先事項に基づく人生を築く機会を与えてくれます。自己省察は自分にとって何が大切なのか、そしてどのように前進したいのかをより深く理解するのに役立ちます」と述べました。\n◆4：有意義な何かを見つける 自己を省みることは有益なものの、あまり没頭しすぎるとネガティブな出来事を何度も考える反芻(すう)思考に陥り、孤独感や悲しみが増加してしまう場合もあります。そのためストーン氏は、1人で過ごす時間が長すぎる時は何か有意義な活動をすることをオススメしています。 有意義な活動といっても、必ずしも自分を高めたり何かしらの成果を得られたりするものである必要はありません。お気に入りの映画を見たり、お祝いに普段は作れないような焼き菓子を作ったり、外を散歩したりすることも有意義な活動のひとつです。もちろんクリエイティブなものに取り組んだり、新しい知識やスキルを学んだりすることも、有意義な時間を過ごす方法といえます。 ◆5：1人旅に出かける 1人旅は孤独な長期休暇を最大限有効活用する方法のひとつです。2015年の研究では、他人に束縛されることなく新しい場所を探索できる1人旅により、人は自由と発見の感覚を得られると報告されています。見知らぬ土地を旅することには不安もつきまといますが、うまく旅を終えられたら大きな達成感も得られます。 ストーン氏は、「1人旅のメリットを味わうためには、必ずしも遠くまで出かける必要はありません。近くのカフェに立ち寄ったり、行ったことのない近所を散策したり、地元のクリスマスマーケットを訪れてみたりしましょう。ちょっとした冒険でも、気分転換にはぴったりです」とアドバイスしました。\nなお、今回ストーン氏が紹介したヒントは、あくまで休暇を1人で過ごすことになった場合に時間を有効活用するためのもの。孤独を感じてつらい時は昔の友人に連絡を取ったり、地元のボランティア活動に参加してみたり、地域コミュニティのグループに参加したりすることを検討した方がいいとのことです。\n「クリスマス」に孤独を感じたらどうすればいいのか？\n休暇中はソファでぐったりするより活発に動いた方がいいかもしれない\n職場で良い1日を過ごすための5つのヒント\n誰かと一緒に時間を過ごした方がエネルギーが高まって疲労が軽減されるとの研究結果\nジムに行けない長期休みの間も筋肉や健康を維持する方法とは？\n新年の抱負を三日坊主にしないために知っておくべき7つの科学的戦略\n幸福に生きるために重要な「人生の意味」を手に入れるコツとは？\n睡眠不足の日に仕事をうまくこなすための4つの方法\nYou can read the machine translated English article 5 tips for enjoying a solo vacation…."
+  },
+  {
+   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+   "published": "2026-12-25T08:00:00-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "site": "The Verge",
+    "description": "Seriously though, seven ingredients?",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "It is, I’m sorry to say, excellent.\nIt is, I’m sorry to say, excellent.\nI was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks.\nAdam Mosseri, Meta’s head of Instagram, was the author of the post. He and his friends, it said, had been working on a “dialed” Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. It has three ingredients in equal portions: gin, sweet vermouth, and Campari. Adam Mosseri’s Negroni, as described by the recipe in the post, contains seven ingredients — none of which are Campari.\nI took a screenshot and moved on, but the seven ingredient, Campari-less Negroni continued to haunt me throughout the rest of the year. What would it taste like, I wondered? Why so many ingredients? How does one dial in a Negroni? By December I couldn’t take it any more — I had to know.\nA Negroni — and maybe more specifically, Campari — is an acquired taste. If you’re not a fan of bitter drinks, you’ll probably agree with Verge managing editor Kara Verlaney who describes them as “vile.” For a long time, I agreed. I ordered one at a work happy hour sometime around 2016 and spent the next 30 minutes regretting it. But some combination of pregnancy, parenthood, and aging altered my brain chemistry over the past five years and I started liking them. Seeking them out, even.\nThe Negroni is Italian by birth, and according to my copy of 3-Ingredient Cocktails by cocktail writer Robert Simonson, was named after “a bibulous, globetrotting, rodeo-riding Florentine count who liked his Americanos strong… a crazy origin story that nonetheless seems to be true.” Simonson’s book includes a handful of Negroni variations, but as you might guess they’re all…. three ingredients. So I turned to the best Negroni expert I know: Richard Butler, managing editor at DPReview. What can I say? I guess managing editors are an opinionated bunch.\nI asked him his read on Mosseri’s recipe. “Sounds rather overwrought and unable to make its mind up whether it’s trying be a ‘perfect’ version or a version with a Campari substitute,” was his first reaction over text (Richard happened to be overseas when I finally got around to making the drink). This made sense to me: a perfect Manhattan uses both sweet and dry vermouth. I went through a serious phase with them years ago and they do live up to the name. Richard also noted that the bitter Italian liqueurs included in the recipe “should work” as a Campari substitute. His overall assesment: “Probably good, but does it only seem worth the effort because you’ve had too many classic Negronis?”\nUsing Meta’s AI agent to buy the ingredients for a Meta executive’s cocktail recipe wasn’t something I expected to be doing with my time\nNone of the ingredients in his Negroni riff are particularly exotic or expensive. It’s just that there are a lot of them, and I didn’t happen to have any on hand already. I also had Muse track down all the ingredients for me, just to keep going with the Meta theme. It found them all in stock at a local shop and hit me with the total: $286 before Washington state’s infamous liquor tax. All-in I was looking at well over $300. I winced, but had Muse go through with it and place my order for pickup the next day.\nI gotta admit, using Meta’s AI agent to buy the ingredients for a Meta executive’s cocktail recipe wasn’t something I expected to be doing with my time — let alone for work. But Muse happily obliged, and even piled on Mosseri when I expressed shock over the price of the ingredients. “Right? A $300 Negroni. Three ingredients, Adam. The drink was already dialed — in 1919.” Ice cold, Muse.\nAs I was picking up my order at the bottle shop, the clerk commented on the size of my order. It was an experiment, I explained, and asked him what he would do with them. His advice was to use more of whichever was my favorite and adjust from there — amplifying what I liked and then complementing it with other notes.\nIt’s hard to suss out a hero flavor from Mosseri’s recipe. It calls for equal parts sweet and dry vermouth in that “perfect” style. There’s the half ounce of Bruto Americano, a California-made bitter aperitivo, and then a quarter ounce each of two more bitter liqueurs: Grand Classico and China-China. Also, there’s an ounce and a half of gin, which is half an ounce more than the standard Negroni. And Mosseri calls for Old Raj, which is infused with saffron, and a dash of orange bitters. Instead of a Negroni’s ruby red, the drink was a warm amber color as it came together in a mixing glass.\nAnd damn did it taste good. It’s immediately more complex than the usual Negroni before it hits you with its bitter edge — floral and piney, like a walk through the woods. There’s a definite citrus note emphasized by the orange bitters. But it still tastes like it belongs in the Negroni family. I had one other taste tester try it, who is admittedly not a Negroni fan. “Tastes expensive,” he said.\nI think I agree. Maybe it’s the kind of drink that could only thrill someone who has had a lot of standard Negronis, as my friend Richard wondered. Even if you fit that description, I wouldn’t recommend going out and buying every one of these bottles just to try it. But there’s nothing wrong with trying to change up something familiar and make it your own. Chances are, there’s already something in my liquor cabinet I could have tried swapping into the standard Negroni recipe to have a little fun with it. And it wouldn’t have cost anywhere near $300.\nPhotography by Allison Johnson / The Verge\nVolkswagen is the canary in China’s automotive coal mine\nI tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good\nClaude is refusing to do a ton of math now\nJensen Huang and the dark side of the founder myth\nThere is no ethical consumption of HBO’s Harry Potter series\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "summary": "This holiday season, give the gift of repairability.",
+   "published": "2026-12-25T11:00:28+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "site": "Ars Technica",
+    "description": "This holiday season, give the gift of repairability.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm.\nIn September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out. To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement.\nSo, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life.\nThe sensor is a small electrochemical cell, soldered directly onto the main circuit board. I found a potential replacement online for under $10, but I did not install it. Soldering a new sensor into a device that is meant to save your life is a bad idea, even for someone handy with tools.\nMy $120 alarm is a small piece of a much larger household bill. American households spend about $1,767 a year on new electronics.\nThe consumer group PIRG estimates that repairing instead of replacing devices when parts wear out could cut what families spend on electronics and appliances by 21.6%, saving about $382 a year.\nThe alarm was the third household device I tried to fix this year. My microwave was the success story. When it stopped heating this summer, I safely discharged its capacitor, watched more YouTube tutorials than I would like to admit, and traced the fault to two of the door’s three microswitches and a fuse. The parts cost $11.89, with spares for future repair.\nMy electric toothbrush was less fortunate. When its battery died, I pried open what seemed like a screwless case and could not find a way to replace the battery or to close it again without water leaking inside. I bought a new one with the same motor, controller and case.\nThree ordinary devices had three different outcomes. One I fixed, one I could open but not reassemble, and one I could open but should not touch. The outcome was decided by how each was designed.\nAs a researcher who studies digital equity, I look at how people can gain more control over everyday technology. When a $12 fix is engineered out of a product, and people are left with little option but to replace a $120 alarm or an even more expensive microwave, the cost can be a genuine budget shock. The power to decide what lasts is in the hands of companies that choose which parts can be replaced and governments that set regulations around them.\nWhy one worn-out part sends a whole device to the trash\nDebates about disposable electronics often circle around intent, with people wondering whether companies build products to fail. But intent is hard to prove, and I believe it misses the point.\nMy alarm’s sensor really does degrade, and the 10-year limit is meant to protect people. The waste comes from the design decision to seal the one part with a known lifespan inside a unit that is certified as a whole.\nIt didn’t have to be designed that way. Detectors wired into commercial fire alarm systems use carbon monoxide sensors that technicians swap out when they expire. A home version could be designed with a snap-in sensor cartridge, much like a camera battery, paired with built-in self-test diagnostics that trigger an alert if the module is not seated properly.\nInstead, my alarm has to be thrown out whole, joining the more than 68 million tons of e-waste the world produces annually.\nWhat repair laws cover, and what they miss\nRight-to-repair laws could help in cases like these.\nIn the U.S., nine states have passed right-to-repair laws for consumer electronics, and lawmakers proposed dozens more in 2026. Most would require companies to make parts, tools and manuals available for electronics as they are currently built. That would help with my microwave but do little for my alarm or toothbrush, because the laws do not change how devices are designed.\nhttps://www.gettyimages.com/detail/news-photo/massachusetts-lawmakers-hold-a-hearing-regarding-the-states-news-photo/1229089385?phrase=right%20to%20repair%20&adppopup=true\nA review of repair policies in the U.S. and Europe in 2021 listed product design among the basic obstacles to customers repairing their electronics. Pairing the right-to-repair concept with what European policymakers call “ecodesign,” in which products are built to be repaired, could help remove that obstacle. Essentially, if a device carries an expiration date tied to one part, that part must be replaceable. A teardown could confirm that, with no need to prove anyone’s intent.\nEurope is taking a step in this direction: Starting Feb. 18, 2027, the European Union will require batteries in most portable products, such as laptops and phones, to be replaceable by users.\nThe U.S. has mostly focused on what happens after purchase. California now charges a recycling fee on products with batteries that can’t be removed with common household tools. A Californian buying an electric toothbrush pays a little extra to cover its disposal, but the battery stays sealed inside.\nTo have less e-waste and lower household bills requires better designs.\nWhat you can do this holiday season\nTeaching people how to repair their devices and changing public expectations about durability are also important.\nAt repair cafés and similar community events, neighbors sit down with screwdrivers and soldering irons to demystify sealed-up gadgets. About half of the electronics people bring to community repair events get fixed on the spot, one study found.\nRepair is a quiet form of care, and we can bring some of it to the gifts we give this year.\nBefore you buy a gadget for someone, take a few minutes to find out how it can be fixed. Ask the store, check the maker’s website, or look the model up on iFixit, a repair advice site, and"
+  },
+  {
+   "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+   "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。",
+   "published": "2026-12-25T18:00:00+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+    "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+    "site": "ITmedia NEWS",
+    "description": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004421/10007638/2048",
+    "icon": null
+   },
+   "body": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2\n【本記事は、2026年に特に反響の大きかった記事を再掲したものです。初出は2026年9月29日で、内容は掲載当時から変更していません。】\n米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。\nクレジットカードの有効期限が切れると、そのカードは一切使えなくなるのが一般常識だ。しかし、この常識を覆し、期限切れのカードを復活させて非接触決済を成功させる「ゾンビカード攻撃」の実態が明らかになった。\nそもそも、カードのICチップに組み込まれた暗号鍵や決済機能そのものは、券面に印字された期限を過ぎても死滅するわけではなく機能し続けている。決済の際、このカードが期限内かどうかを判定しているのは、カード自体ではなく店舗のPOS端末（レジ）。つまり、端末側のチェックさえやり過ごすことができれば、システム上は決済を通すことができてしまう。\n研究チームが実証した攻撃手法は、特殊な装置を必要とせず、NFC（近距離無線通信）機能を搭載した一般的なスマートフォン2台で実行できる。1台を標的の期限切れカードに、もう1台をPOS端末にかざして通信を中継する。その通信の途中で、カードから端末へ送られる有効期限のデータを傍受し、未来の日付に書き換える。このデータ改ざんによって、POS端末はカードが現在も有効であると誤認し、決済手続きを進めてしまう。\n実際に行われた検証では、Visa（Kernel 3）の非接触決済規格においてのみ成功した。通信経路上で有効期限のデータが書き換えられていないかを暗号技術で検知する仕組みが不十分だったためだ。なお、Mastercard、American Express、Discoverでは改ざんが検知され失敗した。\nさらに深刻なのは、決済を最終承認する銀行（カード発行会社）側のシステム対応だ。処理スピードを重視する一部の銀行は、POS端末が有効だと判断した情報をうのみにし、自社のシステム側でカードの有効期限を再確認する工程を省いていた。その結果、端末を騙しただけの期限切れカードが、最終的に銀行側でも正規の決済として承認されてしまった。\nSource and Image Credits: Raja Hasnain Anwar, Gerard DeCunha, Muhammad Taqi Raza. “Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments”, Proceedings of the 35th USENIX Security Symposium, 2026. https://www.usenix.org/conference/usenixsecurity26/presentation/anwar\n2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説している。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。\n2014年から幅広い分野の研究論文をピックアップして解説しているメディア「Seamless」（シームレス）を主宰している。\nタッチ決済時の「〇〇Pay」の音をこっそり盗聴し、決済アプリを乗っ取る攻撃 韓国の研究チームが指摘\nスマホの指紋センサーから“指紋”を復元する攻撃 3Dプリンタで偽物を作成、被害者になりすまし\n強まる「クレカの表現規制」 “アダルトと決済”のこれからはどうなる？\n「イオンカード」の不正利用が急増した根本原因 なぜここまで返金対応が遅れているのか\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\nIT業界の最新動向から話題のテクノロジー解説、注目企業の戦略分析など、ビジネスの今を読み解く情報が手に入ります。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\n千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n刑事手続きデジタル化の新システム 弁護士の利用開始を延期 最高裁が追加でサイバー対策\nセカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可\n老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表\nAIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\nなぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」\nドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も\nチューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象\nMicrosoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者"
+  },
+  {
+   "title": "パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2168048.html",
+   "summary": "ユニットコムは、パソコン工房およびグッドウィルにて、2027年1月1日から1月11日にかけて「超 笑門来福 初売りセール」を実施する。これに先立って「組立キット福袋」の抽選販売を2026年12月24日より順次開始した。",
+   "published": "2026-12-25T16:45:45+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2168048.html",
+    "title": "パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も",
+    "site": "PC Watch",
+    "description": "ユニットコムは、パソコン工房およびグッドウィルにて、2027年1月1日から1月11日にかけて「超 笑門来福 初売りセール」を実施する。これに先立って「組立キット福袋」の抽選販売を2026年12月24日より順次開始した。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2168/048/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "ユニットコムは、パソコン工房およびグッドウィルにて、2027年1月1日から1月11日にかけて「超 笑門来福 初売りセール」を実施する。これに先立って「組立キット福袋」の抽選販売を2026年12月24日より順次開始した。\nパソコン工房Webサイトの場合、応募期間は2026年12月24日15時から12月30日9時59分まで。当落発表は12月30日15時で、購入期限は2027年1月4日9時59分まで。\n店舗の場合、応募期間は2026年12月26日11時から12月31日15時まで。当落発表は12月31日17時で、購入期間は2027年1月1日から1月4日の閉店まで。\n組立キット福袋は、「インテル 9点セット 組立キット福袋」と「AMD 9点セット 組立キット福袋」の2種類を用意。各150セット限定での販売となり、価格はそれぞれ34万9,980円、37万9,980円。セットの内訳は以下の通り。\nCore Ultra 7 270K Plus\n360mm水冷クーラー(Cooler Master製)\n16GB×2 DDR5-5600メモリ(Team製)\n1TB PCIe 4.0対応M.2 SSD(MSI製)\nZ890チップセット搭載ATXマザーボード(ASUS製)\nGeForce RTX 5070 12GB(MSI製)\n1,000W 80PLUS Gold認証電源(FSP製)\n360mm水冷クーラー(Cooler Master製)\n16GB×2 DDR5-5600メモリ(ADATA製)\n1TB PCIe 4.0対応M.2 SSD(ADATA製)\nX870チップセット搭載ATXマザーボード(ASUS製)\nRadeon RX 9070 XT 16GB(ASUS製)\n1,000W 80PLUS Gold認証電源(FSP製)\n加えて、ゲーミングデバイス福袋として、ロジクールの「G515 RAPID TKL」「PRO X2 SUPERSTRIKE」にノベルティが付いた「松」セット(3万4,800円)、「G316 X 75」「G304 X SUPERLIGHT」「G321」とノベルティが付いた「竹」セット(2万4,800円)も用意している。\nそのほか、お年玉パソコンの販売、自作PCパーツや周辺機器のセールなども実施する。\n「ゲーミングデスク」関連アイテムAmazonで購入"
+  },
+  {
+   "title": "MVNO向け「5G SA」開放を促進、総務省がガイドライン改正",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168224.html",
+   "summary": "総務省は、「MVNOに係る電気通信事業法及び電波法の適用関係に関するガイドライン」の改正案で募集していたパブリックコメントと、それに対する総務省の考え方を公表するとともに、ガイドライン改正の内容を12月25日付けで発表した。改正版のガイドラインは同日より運用が行われる。",
+   "published": "2026-12-25T18:11:48+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168224.html",
+    "title": "MVNO向け「5G SA」開放を促進、総務省がガイドライン改正",
+    "site": "ケータイ Watch",
+    "description": "総務省は、「MVNOに係る電気通信事業法及び電波法の適用関係に関するガイドライン」の改正案で募集していたパブリックコメントと、それに対する総務省の考え方を公表するとともに、ガイドライン改正の内容を12月25日付けで発表した。改正版のガイドラインは同日より運用が行われる。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/224/Soumu_main.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "総務省は、「MVNOに係る電気通信事業法及び電波法の適用関係に関するガイドライン」の改正案で募集していたパブリックコメントと、それに対する総務省の考え方を公表するとともに、ガイドライン改正の内容を12月25日付けで発表した。改正版のガイドラインは同日より運用が行われる。\n今回のガイドライン改正では、「開放を促進すべき機能」として、新たに「5GC連携機能」が加えられた。\n「5GC連携機能」は、MVNOとMNOの5G Core Network（5GC）を、5Gの標準インターフェイスのSBI（Service Based Interface）で連携させることで、MVNOがMNOの5G無線アクセス網を利用して「5G SA」方式のサービスを実現するための機能。\n2026年10月時点では、その具体的な方法として、MVNOがUDM等の主要機能を保有する「ローミング方式」と、MNOが保有するUDM等をMVNOが活用する「Proxy方式」が想定されるが、これらの2つの方式に限定するものではない。\nまた、既にMNOは「5G SA」サービスを提供しており、少なくとも現行のMVNOサービスと同様の自由度や柔軟性を確保した形で機能開放を可能な限り速やかに実現することが望まれる。\n5GC連携機能の開放に向けた協議については、MNOが総務省にその状況および機能開放の時期について四半期報告を行うことで、事業者間の協議を促進する方針を示している。\n一方、「5G SA」で可能となるネットワークスライシングなどの高度な機能については今後の継続検討事項とされ、今回のガイドライン改正で「開放を促進すべき機能」には含まれていない。\nこのほか、「携帯電話のEメール転送機能」および「パケット着信機能」については「開放を促進すべき機能」から削除された。これは、MNOおよび主要なMVNOの意見を踏まえ総合的に判断した結果、既に別の方法で実現されているほか、今後もMVNOから要望が見込まれないため。\n接続料算定における固定資産の配賦基準の見直し\n接続料算定における固定資産の配賦基準の見直しでは、リース資産をネットワーク資産額比の算出に含めるほか、回線数比を期首・期末の平均による稼働回線数比に基づいて算出することなどがガイドラインに盛り込まれた。"
+  },
+  {
+   "title": "マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
+   "summary": "デジタル庁は12月25日、マイナポータルで発生した不正アクセスにおいて、個人情報が漏えいした可能性があるとして情報を発表した。",
+   "published": "2026-12-25T14:03:28+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
+    "title": "マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性",
+    "site": "INTERNET Watch",
+    "description": "デジタル庁は12月25日、マイナポータルで発生した不正アクセスにおいて、個人情報が漏えいした可能性があるとして情報を発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2168/096/01.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "デジタル庁は12月25日、マイナポータルで発生した不正アクセスにおいて、個人情報が漏えいした可能性があるとして情報を発表した。\n本件は12月19日に不正アクセスが検知されたとして、古川俊治デジタル大臣が12月22日の記者会見で発表していたもの。今回のデジタル庁の発表によれば、マイナポータルから利用可能な申請システムにおいて複数のエラーが検知され、調査の結果、不正アクセスが判明した。その後の調査により、個人情報の漏えいの可能性が確認されたという。\n漏えいした可能性があるのは、自治体への電子申請システムと、法人設立等ワンストップサービスに関連する申請データが主で、申請を完了せずに中断した際のデータ等の一部であると説明されている。\n総数は約30万人分。項目ごとの件数は次のように発表されている。なお、メールアドレスや電話番号などについては集計中で、今後の調査により、これらの数値は変動する可能性があるとしている。\n同庁では、対象者を特定のうえ、順次通知するとしている。マイナポータルでは調査のために複数のサービスを停止中で、急ぐ場合は自治体の窓口や郵送申請を利用し、期限が迫っているなどの場合は申請先に問い合わせるようにとしている。"
+  },
+  {
+   "title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
+   "url": "https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/",
+   "summary": "人気オンラインゲームのファイナルファンタジーXIVは数年ごとに大型パッチをリリースしており、2027年2月13日には「ファイナルファンタジーXIV: 白銀のワンダラー」がリリースされる予定です。ゲーム本編のリリースに先駆けて、自分のPCでどれだけ快適にプレイできるか確かめられるベンチマークソフト「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」が無料公開されているのでダウンロードから実行までの手順をまとめてみました。FF14のファンだけでなくPC愛好家にとっても便利なツールです。   続きを読む...",
+   "published": "2026-12-26T10:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/",
+    "title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
+    "site": "GIGAZINE",
+    "description": "人気オンラインゲームのファイナルファンタジーXIVは数年ごとに大型パッチをリリースしており、2027年2月13日には「ファイナルファンタジーXIV: 白銀のワンダラー」がリリースされる予定です。ゲーム本編のリリースに先駆けて、自分のPCでどれだけ快適にプレイできるか確かめられるベンチマークソフト「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」が無料公開されているのでダウンロードから実行までの手順をまとめてみました。FF14のファンだけでなくPC愛好家にとっても便利なツールです。",
+    "image": "https://i.gzn.jp/img/2026/12/26/finalfantasyxiv-benchmark-evercold/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "人気オンラインゲームのファイナルファンタジーXIVは数年ごとに大型パッチをリリースしており、2027年2月13日には「ファイナルファンタジーXIV: 白銀のワンダラー」がリリースされる予定です。ゲーム本編のリリースに先駆けて、自分のPCでどれだけ快適にプレイできるか確かめられるベンチマークソフト「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」が無料公開されているのでダウンロードから実行までの手順をまとめてみました。FF14のファンだけでなくPC愛好家にとっても便利なツールです。 ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク https://jp.finalfantasyxiv.com/benchmark/ ベンチマークソフトは以下のリンク先からダウンロードできます。 ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク https://jp.finalfantasyxiv.com/benchmark/download/\nダウンロードページの記載内容をよく読んで最下部の「同意する」をクリックすると5.09GBのZIPファイルのダウンロードが始まります。\nダウンロードが完了したらWindows標準機能や対応アーカイバーを使ってZIPファイルを展開します。\n「ffxiv-evercold-bench.exe」をダブルクリックしてベンチマークソフトを起動します。\n初回起動時は使用許諾契約書が表示されます。よく読んで「次回起動時から表示しない」にチェックを入れて「同意する」をクリック。\nこれが「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」のメイン画面です。右下の「スタート」をクリックするとベンチマークテストが始まります。\nベンチマーク中はゲームの映像が描画され、画面左下にリアルタイムでスコアが加算されていきます。\nベンチマーク完了後にしばらく待つとメイン画面に戻ります。メイン画面の右上には直近のベンチマークスコアが表示されています。Ryzen 5 7600XとGeForce RTX 5070 Tiを搭載したPCで「3840×2160」「高品質(デスクトップPC)」という設定でテストを実行した結果、スコアは1万1940で評価は「とても快適」でした。\nベンチマーク実行中にはテストの一環として画面のスクリーンショットが撮影されます。撮影済みの画像はベンチマークソフトと同じフォルダ内の「screenshots」に保存されています。\nスクリーンショットは6枚保存されていました。ベンチマーク最終盤のスコア表示画面も自動撮影されるので後から見返したりスコア報告したりする際に便利です。\n「レポートを出力」をクリックすると結果の詳細をTXT形式で出力可能。\nレポートの中身はこんな感じ。「テストした日時」「平均フレームレート」「最低フレームレート」「シーンごとのローディングタイム」「映像設定」などが詳しく記されています。\n画質設定などを変更するには「設定変更」をクリック。\n「グラフィック設定1」のタブでプリセットを選択できるほか、各設定を自分で細かくカスタムすることもできます。\nウィンドウモードとフルスクリーンモードの切り替えは「ディスプレイ設定」から設定可能。この画面で解像度も指定できます。\n「キャスティング・キャラクター作成」をクリックするとキャラメイク画面を表示できます。\nキャラメイクは製品版と同等の機能を使用可能。この画面で作成したキャラクターを製品版で使うこともできます。\nPCの性能をサクッと測定可能＆ゲームのキャラメイクも可能な「BLUE PROTOCOL」の無料ベンチマークソフトを使ってみた\n簡単設定でPCの性能をサクッと測定可能なベンチマークソフト「FINAL FANTASY XV WINDOWS EDITION ベンチマーク」を使ってみた\nPCの性能を簡単に測定可能で設定やキャラメイクも自由自在な「ファイナルファンタジーXIV: 黄金のレガシー ベンチマーク」を使ってみた\nクリック一発でWindows 7のログイン画面の画像を変更するフリーソフト「Windows 7 Logon Background Changer」\n軽量高速ノートPC「Surface Laptop 5」でベンチマークを行って「Surface Laptop 4」と比較してみた\nGeForce RTX 4090 Laptop搭載ゲーミングノートPC「Razer Blade 16」のゲーミング性能＆高負荷時の騒音や温度などいろんな性能を検証してみたよレビュー、性能を底上げする方法もあり\n「Geekbench 6」リリース、ビデオ会議の背景ボカシや写真からの不要物除去など実用的なベンチマークが可能になったので実際に試してみた\n毛皮でもこもこふわふわのOpenGLベンチマークソフト「FurMark」\nYou can read the machine translated English article A summary of how to use 'Final Fantasy X…."
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "published": "2026-12-25T07:00:00-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "site": "The Verge",
+    "description": "The founder class backed Jensen Huang. Now what?",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "Jensen Huang stars as… the key man risk!﻿\nJensen Huang stars as… the key man risk!﻿\nIt was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it — his post about being willing to come back signaled his regret at resigning, and he got a hero’s welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.\nNvidia, founded in 1993, actually has two other cofounders, microchip designers Chris Malachowsky and Curtis Priem. Malachowsky is still a member of Nvidia’s executive staff; Priem retired in 2003 and sold all his Nvidia shares. But as Nvidia’s CEO, the most public-facing position at the company, Huang has acquired mascot status. He’s the founder.\nIt was in this capacity that other Silicon Valley notables such as SpaceX founder and CEO Elon Musk, Epic Games founder and CEO Tim Sweeney, and Travis Kalanick, the founder and former CEO of Uber, began to agitate on Huang’s behalf. Huang had, after all, resigned from Nvidia, after two affairs — one with a businesswoman who had ties to the Chinese intelligence community and one with a subordinate — came to public attention. Now, CEOs have been fired before for sleeping with subordinates; last year, the CEO of Nestlé, and more recently, the CEO of Accenture were both ousted for these affairs. But a founder? Surely the rules couldn’t apply to him.\nLet us all now genuflect before St. Steven Jobs\nThe centrality of founders is practically a religion in Silicon Valley: the man, the garage, and the holy spirit, amen. In this mythos, an obsessive, technically inclined genius starts a company somewhere humble — the canonical garage is, in Huang’s case, a Denny’s restaurant — and in so doing, drives forward American innovation. (Pay no attention to the military-industrial complex behind the curtain; noting that Silicon Valley’s existence is the result of public policy is the kind of thing that will get you put on Peter Thiel’s enemies list.)\nLet us all now genuflect before St. Steven Jobs, whose garage has been preserved as a shrine. (Never mind that the company was actually developed in the kitchen, according to early Apple employee Daniel Kottke.) Though Jobs himself did not code, and didn’t assemble the circuit boards for the early personal computers, he became the face of the company through media appearances. He got rich young, got booted from Apple after a series of bad decisions, and then staged a triumphant return in 1997, revitalizing the company after a decade of struggles.\nOnce, becoming rich was considered enough of a reward for the successful entrepreneur. Having started the company, the founder was then removed and replaced by a professional — someone who knew how to actually run a company. Jobs’ celebrity status and successful revival of Apple changed that; here was a new icon to worship. Not a suit or a manager: a founder.\nOne of the reasons this founder mythos is useful to VCs is that it encourages a specific kind of young psychopath\nIn 2009, a new venture capital firm called Andreessen Horowitz capitalized on techies’ resentment of the “suits” and marketed itself as a “founder-friendly” firm. The idea was that an entrepreneur would never need to give up control of the company he founded. This kicked off a competition among venture capitalists, giving away more board seats and more voting rights to founders as a way of lassoing a “unicorn” into the VC’s portfolio. Effectively, the founder went from being a quirky weirdo with an idea to a kind of god-king ruling over his company with an iron fist.\nOne of the reasons this founder mythos is useful to VCs is that it encourages a specific kind of young psychopath, the kind who in the 1980s might have tried to get a career going on Wall Street, to found a company. Jobs himself pointed the way: A founder didn’t actually have to be good at tech; rather, he needed to be absolutely ruthless and willing to sacrifice anything in his life, including his relationship with his children, for his status. Most startups fail, of course, as the VCs well know. But if winning means getting your own permanent fiefdom — in addition to world-changing wealth, of course — there will be a steady stream of wannabes creating companies for VCs to invest in and promote. What’s more, there’s a whole ecosystem of founder hustle culture, from podcasts to… honestly, mostly podcasts that allow VCs to shape what they want from would-be entrepreneurs.\nBut make no mistake. Even though founders had the upper hand, the tension between the “founders” and the “suits” never really resolved itself. After all, didn’t Mark Zuckerberg have to hire Google alumna Sheryl Sandberg in 2008 to be taken seriously as the boy king of Facebook? And when she left, in 2022, hadn’t Zuckerberg made her the sin-eater for the Cambridge Analytica scandal?\nSo when Huang resigned, the founder-promoters revolted\nThis tension becomes apparent whenever a company says it will “flatten” its structure and lay off middle managers. This is even called going “founder mode” by Paul Graham. (Nvidia is cited by Airbnb’s Brian Chesky as a prototypical example of the “flat” structure of founder mode, along with — you guessed it! — Apple under Jobs.) A middle manager, of course, is a “suit,” a kind of pleasant bureaucrat who specializes in setting goals, getting obstacles out of individual contributors’ way, and scheduling and coordinating interaction with other teams. As such, the middle manager’s loyalty is usually to the company, not to the founder. Such suits might also have their own ambitions, such as becoming CEO themselves one day.\nYou can see why a founder might think this "
+  },
+  {
+   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's  Underdogs",
+   "published": "2026-12-24T18:44:38+00:00",
+   "source": "Ars Technica",
+   "link": {
+    "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+    "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "site": "Ars Technica",
+    "description": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs...",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+    "icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-300x300.png"
+   },
+   "body": "One of the best animal documentaries last year was National Geographic’s Underdogs. Narrated with hilarious irreverence by Ryan Reynolds—the anti-Richard Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory courtship rituals.” It was like The Suicide Squad or Thunderbolts*, except these creatures actually exist.\nReynolds has teamed up again with National Geographic for a fun new docuseries, Animal Oddballs. It’s not exactly a sequel to Underdogs, and it’s shorter, with just three episodes. But it captures the same free spirit, striking the perfect balance between scientific revelation and accurate natural history, all delivered with Reynolds’ trademark edgy comic tone. It’s perfect fare for combatting that post-holiday malaise. “Of all the miracles we witnessed making Animal Oddballs, watching our whole family agree on what to watch might be the most impressive,” Reynolds said in a statement. “It’s literally the only time anyone listens to me.”\nAs before, the episodes organize the various oddball creatures according to themes: “Daringly Different,” “Terrible Kids,” and “Scrappy Eaters.” The film crew spent over 700 days, across five continents, capturing the behavior of these very unusual creatures, employing underwater drones, motion-controlled robotics, and custom-built macro camera systems to do so.\nWe are introduced to a self-decapitating sea slug; a father-and-son pair of marmots battling over territory; rock penguins sliding down a steep cliff; a baby baboon throwing a tantrum; a species of “vegetarian” jumping spider that eats plants instead of insects; and (showcased in the clip below) a mother black lace-weaver spider letting her many spiderlings consume her for sustenance so they can survive.\nEntomologist Mark Eastburn served as a science consultant for the jumping spider segments, focusing on an unusual vegetarian species called Bagheera kiplingi. Eastburn calls this switch in dietary preference a niche shift, comparing Bagheera to a related species in Texas and Oklahoma and to another jumping spider he discovered on acacia plants in Panama, called Frigga crocuta. “Bagheera seems to be very much like a typical jumping spider,” he said. “I’ve kept them in Mexico in cups feeding them fruit flies. They can survive on a diet of insects, but they can also now process the plant material. And if the Bagheera are left for a time not eating plants, they actually stop becoming vegetarian.”\n“It’s one of the very few situations where you have two closest relatives with completely different diets,” said Eastburn. “The closest other example are bears. You have the polar bear, which is primarily carnivorous, and then you have the panda, which is primarily herbivorous. It’s like having one type of lion being a plant eater and one type of lion being a meat eater. You don’t find that very often in nature.”\nThe vegetarian spiders do cheat occasionally, consuming ant larvae to get certain key nutrients. “I really think a lot of it is based on a bacterial shift,” said Eastburn. “That’s the hypothesis and we’re still trying to build to a definitive conclusion. It seems like there are associations between certain bacteria that live inside the ant larvae and certain bacteria that live on the spider. But distinguishing between bacteria can be quite challenging, especially if they only live within the guts of arthropods like ants and spiders.”\nIronically, Eastburn was a bit of an arachnophobe growing up—particularly after serving in the Peace Corps in Panama. “If I left a piece of furniture in one spot for too long, I knew if I moved it, I’d find a tarantula,” he told Ars. “There’s also this creature called a tailless whip scorpion, a mix between a crab and a spider. They’d be on my walls at night and I’d use my machete to flick them out of the house.”\nWait… they do WHAT?!?\nIt was during his graduate studies at Villanova University that he discovered jumping spiders and even went on a research trip to Mexico to study them. “They [exhibit] complex fascinating behaviors,” said Eastburn. “They are clearly quite intelligent. They’re very good at evading ant patrols. They fulfill very valuable ecosystem services.” These days he wonders why more people don’t want to study jumping spiders and still does his part to evangelize on the creatures’ behalf.\nAs a former arachnophobe, he has thoughts on why so many people hate spiders. “Probably in our evolutionary history, there’s some genetic predisposition to be afraid of spiders and snakes, which seem to be the two that people have the most phobias about,” said Eastburn. “I’ve noticed that most people who are afraid of spiders are not afraid of snakes, and most people who are afraid of snakes are not afraid of spiders. If you ask people [why they’re scare of] spiders, it’s that they have too many legs. If you ask about snakes, [it’s because] they don’t have any legs.”\n“There are some spiders that are dangerous, that are venomous, but I think [the phobia] is way out of proportion,” he continued. “In Eastern North America where I live, we have the black widow. That’s it. That’s the only dangerous spider. If you go to the Midwest, you have the brown recluse, but they don’t look to hurt people. My particular jumping spider, Bagheera, lives in Central America. They just don’t cause any harm and the spider being a plant eater is even less offensive.”\nJumping spiders are tiny and actually kind of cute, with two very large eyes up front. “They have a face you can relate to,” said Easterburn. “It’s a good gateway to get people to rethink their attitudes towards spiders. That’s the key. For so long, it’s been okay to hate on spiders and to be afraid of them. If someone’s afraid of a dog, we see that as something maybe that needs to be addressed. But if someone’s afraid of a spider, we don’t challenge or question it. I think Bagheera ki"
+  },
+  {
+   "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+   "summary": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
+   "published": "2026-12-25T16:24:00+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+    "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
+    "site": "ITmedia NEWS",
+    "description": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004411/10016017/2048",
+    "icon": null
+   },
+   "body": "千葉県松戸市は12月25日、市役所の仮庁舎への分散移転に伴って、市長をモデルとした総合案内用の「AI市長」の操作端末を設置する実証実験を行うと発表した。庁舎内の担当窓口や必要な手続きなども案内。来庁者の利便性向上や窓口の負担軽減を目指す。\n松戸隆政市長をモデルとしたアバター「DHまつど」は、市の公式Webサイトの情報を学習。15言語の外国語にも対応し、対話形式で利用者の質問に答える。\nDHとは「デジタルヒューマン」の意味で、現庁舎の建て替えに伴い2027年1月4日から市民課や高齢者支援課などが移転するキテミテマツド1階共用スペースや5階待合スペースに設置される。3月末まで、実証実験として来庁者を出迎える。松戸市長は「5年から10年先を見据えると、人手不足の中で窓口にデジタル技術を活用するのは1つの選択肢だ」と述べた。\n「時給1280円～」「在宅勤務」 ローソンが募集する「アバターオペレーター」という謎のお仕事\nデジタル庁、政府職員18万人にAIエージェント環境を展開──「源内」で提供開始、独自の安全基準も\nGoogle、リアルタイムで表情豊かに話すAIアバター「Gemini 3.8 Live with Live Avatar」提供開始 画像1枚で独自アバターも\n「AI都知事ユリコ」登場 AIアバターが都政の情報発信\n日本年金機構、チャットbotに生成AI活用 多言語対応と運用負荷軽減へ\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\nIT業界の最新動向から話題のテクノロジー解説、注目企業の戦略分析など、ビジネスの今を読み解く情報が手に入ります。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\n千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n刑事手続きデジタル化の新システム 弁護士の利用開始を延期 最高裁が追加でサイバー対策\nセカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可\n老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表\nAIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\nなぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」\nドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も\nチューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象\nMicrosoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者"
+  },
+  {
+   "title": "ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2167992.html",
+   "summary": "ドスパラを運営するサードウェーブは12月23日、同社のシステムが不正アクセスを受け、約727万人分の顧客情報が漏洩した可能性があると報告した。",
+   "published": "2026-12-25T12:07:56+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2167992.html",
+    "title": "ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで",
+    "site": "PC Watch",
+    "description": "ドスパラを運営するサードウェーブは12月23日、同社のシステムが不正アクセスを受け、約727万人分の顧客情報が漏洩した可能性があると報告した。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/992/01.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "ドスパラを運営するサードウェーブは12月23日、同社のシステムが不正アクセスを受け、約727万人分の顧客情報が漏洩した可能性があると報告した。\n報告によれば、同社のシステムに対し、12月18日から19日の間に第三者による不正アクセスが発生。12月21日から23日にかけて不正アクセスの痕跡を発見し、当該システムを遮断した上で調査を開始した。その結果、システムで管理していた情報が閲覧された形跡を確認し、その中に顧客の個人情報が含まれている可能性があることが判明したという。\n本事案の対象期間は2000年6月16日から2026年12月19日まで。対象となる顧客は727万5,328名。ドスパラ会員、セーフティサービス・モバイルセーフティサービス加入者、見積もりおよび買い物をした顧客、中古買取および中古商品に関する問い合わせをした顧客、第2回/3回AIアートグランプリ応募者が含まれる。\n漏洩した可能性のある情報は、ドスパラ会員番号、氏名、メールアドレス、電話番号、FAX番号、生年月日、性別、郵便番号、住所、銀行口座情報、見積もり・購入情報など。法人の場合、法人会員番号、法人名、部署名なども対象となる。なお、クレジットカード情報、会員ログインパスワード、本人確認書類などは含まれない。\n同社では今後、調査結果を踏まえ、技術的なセキュリティ対策のほか情報管理体制や運用全般に関する検証も実施し、必要な改善措置を講じていくと説明。関係各所への報告や対象となる顧客への案内を進めている。あわせて、顧客に対して、本件に便乗した不審なメールやSMSへの注意も呼びかけている。\nGALLERIA RL5C-R35-5N"
+  },
+  {
+   "title": "ドコモ、百貨店で「dポイント」をためると最大1万ポイント",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168029.html",
+   "summary": "NTTドコモは、髙島屋グループや小田急百貨店などを対象に「【百貨店】ハズレなし！dポイント最大10,000ポイント当たるキャンペーン」を開始した。期間は12月25日～2027年1月17日。",
+   "published": "2026-12-25T18:11:44+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168029.html",
+    "title": "ドコモ、百貨店で「dポイント」をためると最大1万ポイント",
+    "site": "ケータイ Watch",
+    "description": "NTTドコモは、髙島屋グループや小田急百貨店などを対象に「【百貨店】ハズレなし！dポイント最大10,000ポイント当たるキャンペーン」を開始した。期間は12月25日～2027年1月17日。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/029/01.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "NTTドコモは、髙島屋グループや小田急百貨店などを対象に「【百貨店】ハズレなし！dポイント最大10,000ポイント当たるキャンペーン」を開始した。期間は12月25日～2027年1月17日。\n参加するには、期間中にキャンペーンサイトでエントリーし、対象の百貨店でdポイントカードなどを提示して合計10ポイント以上ためる必要がある。期間内であれば、ポイントをためた後にエントリーしてもよい。\n抽選にハズレはなく、条件を満たした全員に1～3等のいずれかが当たる。\n対象の百貨店は、井筒屋、小田急百貨店、川徳、京王百貨店、佐賀玉屋、ジェイアール東海髙島屋、髙島屋グループ、福屋、藤崎、山形屋。\nドコモは、今回のキャンペーンで提示できるカードとして「dポイントカード」「モバイルdポイントカード」「dカード PLATINUM」「dカード GOLD」「dカード GOLD U」「dカード」を挙げている。\n物産展など一部の催事やブランド、商品はdポイントの対象外となる場合がある。一部の優待や割引とは併用できない場合もある。対象百貨店の詳細はキャンペーンサイトで確認できる。"
+  },
+  {
+   "title": "老舗ISP「ベッコアメ」「3Web」が相次いでサービス終了を発表。32年の歴史に幕【やじうまWatch】",
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167995.html",
+   "summary": "ダイヤルアップ接続時代からの老舗ISPである「ベッコアメ」「3Web」が相次いでサービス提供終了を発表した。",
+   "published": "2026-12-25T12:12:15+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167995.html",
+    "title": "老舗ISP「ベッコアメ」「3Web」が相次いでサービス終了を発表。32年の歴史に幕【やじうまWatch】",
+    "site": "INTERNET Watch",
+    "description": "ダイヤルアップ接続時代からの老舗ISPである「ベッコアメ」「3Web」が相次いでサービス提供終了を発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/995/yajiuma-watch_4.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "ダイヤルアップ接続時代からの老舗ISPである「ベッコアメ」「3Web」が相次いでサービス提供終了を発表した。\n1994年設立のベッコアメ・インターネットは、個人向けインターネット接続サービスを「ベッコアメ」で、ホスティングサービスを「3WEB」で提供し、ダイヤルアップ接続が主流だった1990年代に「リムネット」などと並んで一世を風靡した。その後、これら個人向けサービスなどはGMOインターネットに譲渡され、同社グループのサービスブランドとしてそれぞれサービスなどを提供してきた。なお、ベッコアメ・インターネットの会社自体は現在、フリービットの子会社になっており、ホスティングサービスなどの法人向け事業を継続している。\nサービス終了日時は、ベッコアメ、3Webともに2027年3月31日23時59分。インターネット接続とメール、さらに付随する全てのオプション・付帯サービスの提供を終了するとしている。終了の理由は両ブランドともに「サービス提供に使用している設備の老朽化や、今後の安定的なサービス提供の維持が困難であること」を挙げており、GMOグループ内のサービス統廃合の一環とみられる。\nしばらく前から新規契約はできなくなっていたとはいえ、老舗ISPとしての両ブランドの名前が消えるのは、1つの時代の終わりを告げていると言えそうだ。\n【重要】BEKKOAME/INTERNET サービス提供終了のお知らせ（BEKKOAME//INTERNET）https://www.bekkoame.jp/support/oshirase_20261223.html\n【重要】3Web インターネットサービス 提供終了のお知らせ（3Web）https://3web.ne.jp/topics/20261223.html"
+  },
+  {
+   "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+   "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+   "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。   続きを読む...",
+   "published": "2026-12-26T09:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+    "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+    "site": "GIGAZINE",
+    "description": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。",
+    "image": "https://i.gzn.jp/img/2026/12/26/860000-exposed-ai-assisted-hack-korea/00_m.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 (LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site | Yonhap News Agency https://en.yna.co.kr/view/AEN20261225002551320\nSouth Korea says suspected AI hack exposes data of 860,000 travellers | Reuters https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/ 韓国関税庁の発表によると、2026年12月22日(火)に同庁が運営する旅行者向け税関申告サイトへの不審なアクセスを検知。その後、直ちにセキュリティ対策を講じ、不審なアクセスを遮断したとのことです。\n不正アクセスの被害にあったのは、旅行者向け税関申告サイトの「Korea Customs Declaration for Travelers」です。実際に当該サイトにアクセスすると、「韓国関税庁は2026年12月22日17時頃に旅行者税関申告ウェブサイトに対するAIを利用した異常なアクセスを確認し、直ちに異常接続を遮断しセキュリティ対策を完了しましたが、当該ウェブシステムに保管中だった個人情報の一部が流出した事実を確認しました。国民の皆様には多大な心配をおかけした点を心からお詫び申し上げます。現在、当該ウェブサイトに対するすべての緊急措置を完了しました。今後、徹底したセキュリティ強化と再発防止に最善を尽くします」という謝罪文が掲載されていました。 여행자 휴대품 전자신고 언어선택 https://m.customs.go.kr/tms/html/mos/psnr/MOS4001001Q.do\n漏えいした可能性のあるデータは約5年間にわたって収集された、ユーザーの氏名・生年月日・パスポート番号の最初の3桁・旅行に同行する家族の人数などであると報じられています。韓国関税庁はデータ漏えいの全容と事件を取り巻く状況について調査を行っていると説明していますが、記事作成時点で詳細は明らかになっていません。 韓国関税庁は個人情報が漏えいした可能性のあるすべての利用者に対して、25日中にカカオトークを通じて通知を送付したと説明しています。 また、韓国の国家安保室が、年末年始の休暇期間中のサイバー攻撃を阻止するため、国家情報院およびその他の関連機関と協力し、政府・軍・民間部門全体でサイバーセキュリティ対策を強化していることを発表しました。\nロイターの報道によると、ここ数カ月で韓国では銀行やその他の金融機関、国営電力会社、法務省などを標的としたサイバー攻撃が相次いで発生しています。\nJPモルガン・チェース銀行がハッキングされ46万5000人分の情報にアクセスされた可能性が判明\n日本の内閣サイバーセキュリティセンターが受けたサイバー攻撃の背後には中国政府がいるという報道\nFacebookをソロモン諸島が一時的に全面禁止へ\n中国がイギリス国防総省の給与システムをハッキングし軍人の名前や銀行口座などの情報に不正アクセスした可能性\n老舗MMORPGの「RuneScape」がハッキングされ数百万件の個人情報が流出、開発元はパスワードの更新を呼びかけ\n金融庁がAppleとGoogleに仮想通貨取引所5社のアプリの削除を依頼、Appleはアプリを削除\nマルウェア感染のため大学が3万8000人分の新規パスワードを手渡し配布\n仮想通貨取引所大手「Coinbase」が顧客データを盗まれるも身代金約29億円の支払いを拒否、損害は最大600億円以上にのぼると予測\nYou can read the machine translated English article The Korea Customs Service announced that…."
+  },
+  {
+   "title": "Volkswagen is the canary in China’s automotive coal mine",
+   "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+   "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+   "published": "2026-12-25T07:00:00-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "title": "Volkswagen is the canary in China’s automotive coal mine",
+    "site": "The Verge",
+    "description": "Volkswagen survived Dieselgate’s $33.3 billion fallout— but a $6.5 billion loss, collapsing China sales, and slow software are a whole different threat.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "It survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿\nIt survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿\nVolkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss — and facing an existential threat that money alone can’t fix. Some have even questioned whether it will live to see its 90th anniversary next year.\nGiven this is a corporation that breezed through Dieselgate and the $33.3 billion in penalties that came along with it, that’s truly saying something. That regulatory debacle, stemming from the EPA’s 2015 discovery that VW’s diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW’s core business. This new situation is far more pervasive.\n“The underlying economic engine of Volkswagen was still functioning,” says Ambrose Conroy, auto supply chain expert and founder of consulting firm Seraph. “Dieselgate threatened Volkswagen’s reputation and balance sheet. The current crisis threatens its relevance.”\nUntil this year, VW had stayed profitable in the decade since Dieselgate.\nBut in Q3 of 2026, the automaker posted a €5.8 billion (about $6.5 billion) loss. Christoph Oemisch, a spokesperson for finance and sales at VW Group, attributes this to a few key factors: “The very weak market environment in China, increasing global pricing and competitive pressure, the increased share of lower-margin electric vehicles in vehicle sales, and U.S. tariffs also weighed on earnings.”\nIt’s the Chinese market situation that has been particularly problematic of late.\n“In 2019, Volkswagen delivered more than 4.2 million vehicles in China, and its Chinese joint ventures generated approximately €4.4 billion in proportional operating profits,” Seraph’s Conroy says. So far in 2026, those sales are down 30 percent, and those businesses are losing money.\nThis decline has been devastating to Porsche; VW Group’s highest-margin brand wooed buyers with a prestigious, historic brand and then presented them with a thick catalog full of expensive options. Where wealthy Chinese buyers formerly coveted the sleek, stylish machines from Stuttgart, they’re increasingly wooed by homegrown powerhouses like BYD.\n“Dieselgate threatened Volkswagen’s reputation and balance sheet. The current crisis threatens its relevance.”\n“The consumers in the market have shifted to a clear preference towards native brands,” says Stephanie Brinley, associate director of auto intelligence at Mobility Global.\n“It may be that the Chinese brands have become so competitive that legacy brands have turned into marketing baggage,” says Adam Bernard, founder and principal at AutoPerspectives, and former head of competitor intelligence at General Motors.\nVW’s collection of familiar brands certainly carry more weight elsewhere in the world. However, those brands are often building too many of the wrong cars, especially for the US market. “VW needs hybrids, Audi needs momentum, and the Group lacks exposure to some of the large SUVs and pickups that generate substantial profits here,” says Erin Keating, executive analyst and senior director of economic and industry insights at Cox Automotive.\n“VW Group of America is now on its fifth CEO in the past 10 years, which seems to reflect their failure to grasp what American buyers want,” Bernard says.\nThat includes a major push toward electrification, which stems from the earlier Dieselgate settlement to a degree.\nThe launch of EV charging subsidiary Electrify America, plus a wave of EV optimism, saw many VW Group brands pledge to be fully electric by 2030. The result was a few iconic EVs, like the Porsche Taycan, mixed in with a whole raft of middling ones. A major problem in developing many of these uncompetitive EVs was speed — not acceleration, but time to market.\nThe company’s Cariad software division has received the bulk of the blame. Intended to be an in-house technology leader that would usher the brand into a bold new generation of electrified, software-defined vehicles, it instead floundered, burdened by the need to support too many cars in too many places.\nIncomplete software delayed new vehicle launches for years at a time when upstart Chinese brands were wholly rebooting their product lines every few months. VW’s products looked dated as soon as they hit dealership lots.\nBig cuts, big launches\nTo fix its broader financial situation, Volkswagen Group announced a sweeping proposal of cuts and changes called Future Plan 2030. Its name is reminiscent of the optimistic 2030 EV goals the Group’s various brands were pledging a decade ago, but the details here are more bleak.\nFuture Plan 2030 calls for cutting VW Group’s model portfolio in half, reducing overall model complexity (options packages, trims, etc.) by 75 percent, and eliminating 50,000 jobs. If the plan goes through, it would be one of the largest mass layoffs in corporate history.\n“They are theoretically making the right moves to compete,” Bernard says. “However, they’ve done that before, so the question now is how well they’ll be able to execute their plans.”\nVolkswagen has given a name to its pain, and it is “software”\nSome parts will be harder than others. Cost-cutting negotiations with its labor union are going nowhere, raising the potential of a strike in the new year. VW will somehow need to get the local government on board as well. The German region of Lower Saxony carries 20 percent of VW’s voting rights and more than 10 percent equity, a legacy of the brand’s origins as part of the German state in the lead-up to WWII before its eventual privatization in 1960. Bernard says this, plus the company’s union relationship and high labor costs, “put the company in a corner.”\nBeyond limiting models and options packages, VW Group’s his"
+  },
+  {
+   "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+   "summary": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
+   "published": "2026-12-25T15:35:00+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+    "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+    "site": "ITmedia NEWS",
+    "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004415/10016043/2048",
+    "icon": null
+   },
+   "body": "デジタル庁は12月25日、行政手続きのオンライン窓口「マイナポータル」から利用できる電子申請システムなどが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性があると発表した。氏名や住所に加え、一部の申請者についてはマイナンバーや口座番号も含むという。\n漏えいした可能性があるのは、主に自治体への電子申請システムと、法人設立の手続きを一括で申請できる「法人設立等ワンストップサービス」に関連する申請データだ。申請を完了せずに中断した際のデータなどの一部が該当する。\nこのうち、マイナンバーを含むのは約9000人分、口座番号を含むのは約1万1000人分。口座番号は本人が申請書に記載したもので、預金額などの情報は流出していないという。メールアドレスや電話番号も漏えいした可能性があり、人数を集計している。いずれの人数も今後の調査で変わる可能性がある。\n対象者には、特定でき次第、デジタル庁が順次通知する予定だ。25日時点で悪用などの二次被害は確認していないものの、同庁や関係機関を装った不審なメール、電話、SMSに注意するよう呼び掛けている。同庁がパスワードやクレジットカード情報をメールや電話で尋ねることはなく、マイナンバーだけで税や年金などの個人情報を引き出すこともできないとしている。\n今回の不正アクセスは、デジタル庁が19日に申請システムで複数のエラーを検知し、調査を始めた結果判明したもの。同日中に電子申請システムと法人設立等ワンストップサービスを停止した。古川俊治デジタル大臣は22日の会見で不正アクセスを発表していたが、漏えいの有無は明らかにしていなかった。原因は現在も調査中だ。\nマイナポータル本体やマイナ保険証の仕組みへの不正アクセスはないという。マイナンバーカードとマイナ保険証は引き続き使えるほか、医療費や税などの情報もマイナポータルで確認できる。デジタル庁は登録済みの公金受取口座にも影響はないと説明している。\n一方、引っ越しやパスポート、年金などの申請と、公金受取口座の登録・変更は停止が続いている。復旧するまでは自治体の窓口や郵送で、パスポートは旅券窓口で手続きするよう求めている。申請済みの内容もマイナポータルでは確認できないため、期限が迫っている場合などは申請先の窓口に問い合わせるよう呼び掛けている。\nデジタル庁は2027年1月のできるだけ早い時期の復旧を目指す。\nマイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに\n国税庁サイトが3日ぶり再開 「不審な通信」で一時停止、「電子入札システム」は停止続く\nマイナアプリに脆弱性 不正リンクからフィッシングサイトに誘導される恐れ 最新版に更新を\n文部科学省の入札システムに不正アクセス 最大16万件漏えいか\nデジ庁、政府機関向けファイル共有サービスで漏えいか 7月末から第三者がアクセス\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\nIT業界の最新動向から話題のテクノロジー解説、注目企業の戦略分析など、ビジネスの今を読み解く情報が手に入ります。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\n千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n刑事手続きデジタル化の新システム 弁護士の利用開始を延期 最高裁が追加でサイバー対策\nセカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可\n老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表\nAIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\nなぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」\nドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も\nチューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象\nMicrosoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者"
+  },
+  {
+   "title": "“ホログラムファン”搭載のROG 20周年ゲーミングPCは重さ40kgで220万円",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2167976.html",
+   "summary": "ケースの前面と側面に映像が浮かび上がる、重量約40kgのゲーミングPCが登場する。ASUS JAPANは、ROGブランドの設立20周年を記念したフルタワーゲーミングPC「ROG G1000 Edition 20(GM1000TY-E20-9950X2007X)」を2027年1月7日に発売する。価格は220万円。",
+   "published": "2026-12-25T12:05:10+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2167976.html",
+    "title": "“ホログラムファン”搭載のROG 20周年ゲーミングPCは重さ40kgで220万円",
+    "site": "PC Watch",
+    "description": "ケースの前面と側面に映像が浮かび上がる、重量約40kgのゲーミングPCが登場する。ASUS JAPANは、ROGブランドの設立20周年を記念したフルタワーゲーミングPC「ROG G1000 Edition 20(GM1000TY-E20-9950X2007X)」を2027年1月7日に発売する。価格は220万円。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/976/1.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "ケースの前面と側面に映像が浮かび上がる、重量約40kgのゲーミングPCが登場する。ASUS JAPANは、ROGブランドの設立20周年を記念したフルタワーゲーミングPC「ROG G1000 Edition 20(GM1000TY-E20-9950X2007X)」を2027年1月7日に発売する。価格は220万円。\nこの製品は、2026年1月のCESで発表された「ROG G1000」の20周年記念モデル。最大の特徴は、LEDを備えたファンを回転させ、残像で映像を表示するホログラムファン「AniMe Holo」の搭載。側面に1基、前面に2基搭載し、ユーティリティ「Armoury Crate」を通して、MP4/GIF/JPEG/PNGの画像/動画を表示できる。数量限定モデルで、本体には1台ごとに固有のシリアルナンバーが付与される。\n冷却面では、ケース内部を3つの領域に分け、それぞれのエアフローを個別に管理する設計を採用。CPUの冷却には420mmラジエータの簡易水冷クーラーを使用し、専用の吸気室「ROG サーマル・アトリウム」から外気を直接取り込む。ASUSによれば、同社の「ROG G700」と比べて吸気温度は最大16℃低く、風量は約2倍になるという。ボタン1つで風量を最大にする機能も備える。\n主な仕様は、CPUがRyzen 9 9950X3D2、メモリが64GB(最大128GB)、チップセットがAMD X870、ビデオカードがGeForce RTX 5090(32GB)、ストレージが2TB NVMe SSD×2(計4TB)、電源が80PLUS GOLD認証の1,000W、OSがWindows 11 Pro。\nインターフェイスは、USB4 2基、USB 3.2 Gen 2 Type-C、USB 3.2 Gen 2、USB 3.2 Gen 1 5基、USB 2.0 4基、DisplayPort 3基、HDMI 2基、2.5Gigabit Ethernet、Wi-Fi 7、Bluetooth 5.4、音声入出力などを備える。本体サイズは290×582.7×614.8mm、重量は約40kg。本体色はブラック。\n「ゲーミングマウス」関連アイテムAmazonで購入"
+  },
+  {
+   "title": "「マイナポータル」への不正アクセス、約30万人の個人情報漏えいの可能性",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168134.html",
+   "summary": "デジタル庁は25日、マイナポータルから利用できる電子申請システムと法人設立等ワンストップサービスへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると明かした。同庁は2027年1月の早期復旧を目指す。",
+   "published": "2026-12-25T15:35:03+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168134.html",
+    "title": "「マイナポータル」への不正アクセス、約30万人の個人情報漏えいの可能性",
+    "site": "ケータイ Watch",
+    "description": "デジタル庁は25日、マイナポータルから利用できる電子申請システムと法人設立等ワンストップサービスへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると明かした。同庁は2027年1月の早期復旧を目指す。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/134/20261225_01.png",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "デジタル庁は25日、マイナポータルから利用できる電子申請システムと法人設立等ワンストップサービスへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると明かした。同庁は2027年1月の早期復旧を目指す。\nデジタル庁は12月19日、マイナポータルから利用できる申請システムで複数のエラーを検知した。同庁が調査を開始したところ、外部からの不正アクセスを確認したため、予防的な対応を含め、同日中に電子申請システムと法人設立等ワンストップサービスを停止した。\n不正アクセスを確認した対象はインターネット側から接続する電子申請システムと法人設立等ワンストップサービス。同庁は、マイナ保険証や公金受取口座、確定申告などを扱う情報提供等記録開示システムなどとの間を遮断した。\nまた、これらのシステムと自治体をつなぐマイナポータル申請管理と、各府省庁とつなぐ省庁連携機能についても、閉域網との接続部分をそれぞれ遮断した。このほか、各種バックエンドシステムは平常どおり稼働している。\n漏えいの可能性があるデータは、主に自治体への電子申請システムと法人設立等ワンストップサービスに関する申請データで、申請を完了せずに中断した際などのデータの一部。\n対象は総数で約30万人で、このうち氏名や住所などの情報が含まれる対象者も約30万人に上る。このほか、マイナンバーは0.9万人、口座番号は1.1万人。\n口座番号は利用者本人が自治体などへ提出する申請書に記載したもので、預金額などの情報は漏えいしていない。なお、メールアドレスや電話番号などは現在集計中で、今後の調査次第で数値が変わる可能性もあるとしている。\nデジタル庁は漏えいの可能性がある対象者を特定したうえで、順次通知を予定している。現時点で、今回の不正アクセスに関連する個人情報の悪用などの二次被害は確認していない。同庁は今後の案内として、漏えいの可能性を確認した場合に通知とあわせて専用の問い合わせ窓口を用意する方針。\nデジタル庁は同庁や関係機関を装った不審なメール、電話、SMSへの注意を呼びかける。身に覚えのない連絡のリンクや添付ファイルは開かず、認証情報やクレジットカード情報などを入力しないよう求める。\nまた、デジタル庁がパスワードなどの認証情報やクレジットカード情報などの個人情報を、メールや電話で尋ねることはない。なお、マイナンバーを利用して、本人確認の実施や個人情報の引き出しはできない。\n25日時点で、デジタル庁は調査のため国民向けサービスや機能を停止している。対象はマイナポータルの一部機能のうち、引っ越しの各種申請、手続き・電子申請、運転免許の本籍変更手続き、公金受取口座の登録・変更など。\nパスポートの各種申請や申請用の顔写真作成機能、「やること」も停止中。戸籍電子証明書の利用、医療等分野の電子署名の利用申請、年金の各種申請、ハローワーク（離職票交付）、法人設立ワンストップサービスの各種申請・照会も同様。\n事業者・自治体向けでは、手続きの検索・電子申請機能とマイナポータル申請管理が停止している。加えて、法人設立手続き申請API、社会保険・税手続き申請API、在留手続き申請API、電子申請等API、電子申請等情報受取等APIの各連携窓口も止めている。\n一方、マイナポータルでの健康保険証や医療費など自分の情報の確認は利用できる。停止中は自治体などの窓口や郵送で申請を行う。申請済みの内容もマイナポータルに表示されないため、申請期限が迫っている場合などは申請先の窓口へ問い合わせるよう案内している。\nデジタル庁は現在、予防的措置を含めた調査と被害防止の対応を進めている。不正アクセスと情報漏えい全容を把握し次第、2027年1月のできるだけ早い時期にサービスを復旧させる方針。同庁は今回の不正アクセスに関するFAQページも公開している。"
+  },
+  {
+   "title": "「iPhone Handoff」がAndroidにも？ 1つの電話番号を2台のAndroid端末で共有する機能が開発中【やじうまWatch】",
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167993.html",
+   "summary": "Androidで、2台の端末で1つの電話番号を共有する機能が開発中であることが明らかになった。",
+   "published": "2026-12-25T12:11:07+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167993.html",
+    "title": "「iPhone Handoff」がAndroidにも？ 1つの電話番号を2台のAndroid端末で共有する機能が開発中【やじうまWatch】",
+    "site": "INTERNET Watch",
+    "description": "Androidで、2台の端末で1つの電話番号を共有する機能が開発中であることが明らかになった。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/993/yajiuma-watch_1.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "Androidで、2台の端末で1つの電話番号を共有する機能が開発中であることが明らかになった。\n「Android Fast Switch」と呼ばれるこの機能では、1つの電話番号を共有している2台のAndroid端末において、ロック解除状態にあるほうの端末に自動的に回線を切り替えることができるという。GoogleのSIMマネージャーアプリのアップデートのコードの中から同機能を示す記述が見つかった。\niPhoneでは、すでにiOS 27で「iPhone Handoff」なる同様の機能が提供されており、2台のiPhoneで同じ電話番号が使えるのはもちろん、同期についても自動的に行われる。今回見つかったAndroid Fast Switchも、ほぼ同じ機能をサポートするようだ。\nただし、この件を報じている「Android Authority」では、Android 18のコードの中からもこの機能に関する詳しい情報を見つけたものの、テストでは動作しなかったことから、今すぐ実装されるものではないとし、「今後のAndroidアップデートでこの機能についてより詳しい情報が得られることを期待しましょう」と期待を込めて記事を結んでいる。\nAndroid 18 reveals more about Google's Fast Switch（Android Authority）https://www.androidauthority.com/android-18-fast-switch-multi-device-handling-teardown-3749271/\nAndroid Fast Switch looks like Google’s answer to iPhone Handoff（Android Authority）https://www.androidauthority.com/android-fast-switch-handoff-3735737/\niPhone Handoffを設定する（Apple サポート (日本)）https://support.apple.com/ja-jp/127274"
+  },
+  {
+   "title": "なぜクリスマスソングは頭から離れなくなるのか",
+   "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+   "summary": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。冬の訪れを感じさせて気分が高揚するかもしれませんが、聞きすぎるとしばしばメロディーが頭から離れなくなってしまうことも。こうした曲が耳に残ってしまう理由と、頭から追い出す方法を専門家が解説しました。   続きを読む...",
+   "published": "2026-12-26T08:00:00+09:00",
+   "source": "GIGAZINE",
+   "link": {
+    "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+    "title": "なぜクリスマスソングは頭から離れなくなるのか",
+    "site": "GIGAZINE",
+    "description": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。冬の訪れを感じさせて気分が高揚するかもしれませんが、聞きすぎるとしばしばメロディーが頭から離れなくなってしまうことも。こうした曲が耳に残ってしまう理由と、頭から追い出す方法を専門家が解説しました。",
+    "image": "https://i.gzn.jp/img/2026/12/26/holiday-song-stuck-heads/00.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   },
+   "body": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。冬の訪れを感じさせて気分が高揚するかもしれませんが、聞きすぎるとしばしばメロディーが頭から離れなくなってしまうことも。こうした曲が耳に残ってしまう理由と、頭から追い出す方法を専門家が解説しました。 Q&A: Why do holiday songs get stuck in our heads? | Penn State University https://www.psu.edu/news/research/story/qa-why-do-holiday-songs-get-stuck-our-heads 耳に残って離れなくなるメロディーのことを「イヤーワーム」と呼びます。ペンシルベニア州立大学で音楽教育学を教えるブライアン・ニコルズ氏によると、世の中の90％以上の人がイヤーワームを経験したという研究もあるそうで、多くの人が一度はイヤーワームで悩んだことがあるといいます。\nイヤーワームが耳に残るのは、科学者が「認知的かゆみ(cognitive itch)」と呼ぶ現象に関係しているとのこと。これは、アイデアや誰かから言われた意見、好きな曲など何かを思い浮かべたときに、「考えたくない」と思うほどかえって頭から離れなくなる現象です。イヤーワームを頭から追い出そうとすればするほど離れにくくなるのはこの現象が理由です。 特にクリスマスソングはメロディーが非常に耳に残りやすく作られているそうです。大抵はメロディーが短く音域も狭いため、歌いやすく繰り返しやすいのです。 例えば「ジングルベル」であれば「ジングルベル♪ ジングルベル♪」と歌うサビの部分がそれ。音域の狭い同じフレーズが繰り返されるため耳に残ります。 Jingle Bells with Lyrics | Christmas Songs HD | Christmas Songs and Carols - YouTube\n「歓喜の歌」というタイトルで知られる、ベートーヴェンの交響曲第9番第4楽章で歌われる歌も当てはまるそうです。ニコルズ氏は「この曲はシンプルで音域が狭く、少し異なる終わり方をする繰り返しの要素も組み込まれています。こうした要素も、イヤーワームにとって非常に重要なもう1つの側面です」と述べました。\nニコルズ氏は「もろびとこぞりて」がよく頭の中で流れるとのこと。ニコルズ氏は「リズムがシンプルでありながら、メロディーが一般的な予想とは反対の、珍しい動きをするからだと思います。メロディーは高い音から始まり、音階をまっすぐ下降していきますが、これは多くの曲とは逆の動きです。ファンファーレのような効果を生み出し、耳に残るのだと思います」と指摘しています。 Joy to the World with Lyrics | Christmas Carol & Song - YouTube\nイヤーワームを消すにはいくつか方法があるとのこと。1つは曲を最初から最後まで聞くことです。曲のループが始まったら、そのループを閉じてあげることが重要だそうで、ニコルズ氏は「一緒に歌って楽しみながら、最後まで聴いてください」とアドバイスしました。もう1つは別の曲を聴くこと、最後の1つは他の作業をしながら簡単に繰り返しできる小さな作業に集中することです。 ニコルズ氏は「私はイヤーワームは普遍的なものだと考えています。音楽は人類に共通する体験です。誰もがまったく同じというわけではありませんが、誰もが音楽を持っており、他のことをしながら音楽を聴いているものです。すると、何も音楽を聞いていないときに脳が私たちのために曲を再生したがることもあり得ます」と述べました。\nどの音がドでどの音がレなのか驚くほど分かるようになる音感マスターツール「音感トレーニング」\n集中力が最大に高まって作業がはかどりまくる「フロー」状態に入る方法とは？\nYouTubeの再生リストをストリーミング配信のようなライブ感で再生できる「Stream Forever」\n眠りやすくなるということでYouTubeで500万回以上も再生されている音楽\n4000人もの人がイヤフォンから流れる指令に従って一斉に謎の行動を起こす「The Mp3 Experiment 9」\nキーボードで言葉をタイピングするだけで誰でもドラマーになれる「typedrummer」\n物悲しい短調の曲をハッピーな長調に変換するとものすごい破壊力を発揮することが判明\n愛犬が欲しがるクリスマスプレゼントとは一体何か？\nYou can read the machine translated English article Why do Christmas songs get stuck in our …."
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "published": "2026-12-24T13:00:00-05:00",
+   "source": "The Verge",
+   "link": {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "site": "The Verge",
+    "description": "The update brings better battery life, multiple agents, and improved vibe-coding.﻿",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   },
+   "body": "The update brings better battery life, multiple agents, and improved vibe-coding.﻿\nThe update brings better battery life, multiple agents, and improved vibe-coding.﻿\nRabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware. OS3 — which it calls an “agentic operating system” — arrives on the R1 having previously launched on macOS, Windows, and Linux in September.\nWhen the R1 was released in 2024 it underwhelmed — The Verge gave it 3/10 in our review, calling it “underpowered and undercooked.” OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit’s ambitions.\nWhile the R1 launched as a mostly standalone AI gadget, Rabbit founder and CEO Jesse Lyu now sees it as just one device in a network of hardware running OS3. With up to 20 devices now enabled per account, it’s possible to run OS3 agents — called Rabbits — across every computer you own, with their own access to the files and apps on each, and all the context about you that entails. The R1 then becomes a remote voice interface to not only manage those agents on-the-go, but also direct them to use the files and apps across your other devices.\nIf you’re wondering if all that couldn’t be achieved with a smartphone app instead of the R1, so did I (in fact, Lyu himself proved the point by setting up OS3 interfaces via landline phone and ham radio, so it really is pretty hardware-agnostic). Lyu showed me a work-in-progress version of a mobile app, which is on the way, but not launching yet. That’s because Lyu is worried that users of an app will expect direct access to an agent running in the cloud, while R1 owners will be more willing to install OS3 and its agents on a computer first, and understand that “the best use of OS3 is connected to 20 of your devices.”\nThe crux of Lyu’s new vision for Rabbit is that local agents, running on your device with access to your files, are cheaper, more private, and more useful than agents like Muse or Instinct that run in a virtual machine. That said, the model behind it will likely run in the cloud anyway — Rabbit offers its own hosted models, from $20 per month, or will let you plug in the API key for third-party models, or connect a local model if you have one.\nThe update does more than just turn the R1 into a portal for OS3 agents though. You can also use the OS to vibe-code apps and games to run natively on the R1, using natural language prompts and stick figure sketches, which you can preview and update live from your computer on a small visualization of the bright orange hardware. Lyu mostly shows me little games — one with swimming koi, another a side-scrolling beat ‘em up — but in theory it opens up the possibility of more complex day-to-day apps than the basic Spotify and Uber integrations the R1 first launched with, which Lyu says were “basically web apps.”\nMore mundanely, OS3 fixes battery life too. Lyu tells me the R1 should now get “30 to 40 hours” of standby time, a marked step up from the meager six it managed at launch.\nFor all the talk of a rebirth, Rabbit isn’t about to start manufacturing new R1 hardware. Lyu tells me there’s a “limited inventory left,” and the reception to the new software will determine whether they make more. It doesn’t sound likely though. Instead the hardware team’s focus is on a planned cyberdeck. The design I see is essentially a chunky, colorful miniature laptop with a 40 percent keyboard and full-size keys, which Lyu says was inspired by the Sony Vaio P — a device we’ve called both “stunningly unusable” and “the sickest laptop of the late 2000s,” so all bets are off. Further afield Rabbit is looking at a compact, stick-shaped AI voice tool, and whatever the R2 might become if and when it arrives.\nLyu says the R1 was never really intended to replace your phone, and the OS3 update doesn’t change that. In a sense, its ambition has become smaller: a portable tool to talk to your AI agents, a little more like Meta’s Muse Charm (though Lyu also points out that at $199, the R1 was a bargain compared to the $299 Charm). But install those agents — and OS3 — across enough other devices, and Lyu envisions a level of hardware interconnectivity that even Apple can’t offer in its iOS ecosystem. It’s not a bad pitch — but then the original R1 sounded pretty great too. Let’s wait and see how the rebirth turns out.\nVolkswagen is the canary in China’s automotive coal mine\nI tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good\nClaude is refusing to do a ton of math now\nJensen Huang and the dark side of the founder myth\nThere is no ethical consumption of HBO’s Harry Potter series\nThis is the title for the native ad\nThis is the title for the native ad"
+  },
+  {
+   "title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+   "summary": "最高裁は24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の令和9年3月から延期すると明らかにした。",
+   "published": "2026-12-25T14:07:07+09:00",
+   "source": "ITmedia NEWS 最新記事一覧",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+    "title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
+    "site": "ITmedia NEWS",
+    "description": "最高裁は24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の令和9年3月から延期すると明らかにした。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004410/10016015/2048",
+    "icon": null
+   },
+   "body": "最高裁は12月24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の2027年3月から延期すると明らかにした。生成人工知能（AI）を悪用したサイバー攻撃の高度化などを踏まえ、追加の安全対策を講じる。刑事手続きデジタル化が全国の全ての事件に適用される7月12日までの利用開始を目指す。\n開発中の新システムは、刑事・少年事件の記録管理や手続きを電子化する「リンケージ」。最高裁によると、弁護士らがインターネット上のWebサイトを経由して行う保釈請求や証拠提出、裁判記録の閲覧・謄写などの機能について、追加の安全対策を講じる。利用開始までは、従来通り紙の書面でやりとりすることを想定している。\n一方、警察、検察との間では、ネットを経由しない通信網を利用するため、逮捕状や捜索令状の請求などは予定通り3月29日から段階的に新システムに移行する。\n現時点で重大な脆弱（ぜいじゃく）性は見つかっていないといい、追加対策は「予防的な措置」としている。\nマイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに\n年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる\n政府、サイバー攻撃の「緊急対策パッケージ」来週中に策定へ 高市首相がサイバー閣僚会議の初会合で指示\n裁判書類のオンライン提出システム「mints」で障害 サインインできず\n法務省、刑事手続きのデジタル化目指し検討会立ち上げ 法的課題を整理\nITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。\nIT業界の最新動向から話題のテクノロジー解説、注目企業の戦略分析など、ビジネスの今を読み解く情報が手に入ります。\n国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。\nAIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\n千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n刑事手続きデジタル化の新システム 弁護士の利用開始を延期 最高裁が追加でサイバー対策\nセカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」\n「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も\n「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可\n老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表\nAIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報\n“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証\nなぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」\nドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も\nチューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象\nMicrosoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者"
+  },
+  {
+   "title": "Windowsのファイル共有に未修正の脆弱性。ファイルの盗み見や削除の恐れ",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2167954.html",
+   "summary": "Windowsのファイル共有に、修正プログラムがまだ提供されていない脆弱性が見つかった。Microsoftは12月23日(米国時間)、SMB 3.1.1の署名に関する脆弱性「CVE-2026-126983」のセキュリティアドバイザリ「ADV260003」を公開した。深刻度は「Important」(重要)で、CVSS 3.1の基本値は7.4。脆弱性情報は公開済みだが、アドバイザリの公開時点で悪用は確認されておらず、Microsoftは悪用の可能性を低いと評価している。",
+   "published": "2026-12-25T11:10:19+09:00",
+   "source": "PC Watch",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2167954.html",
+    "title": "Windowsのファイル共有に未修正の脆弱性。ファイルの盗み見や削除の恐れ",
+    "site": "PC Watch",
+    "description": "Windowsのファイル共有に、修正プログラムがまだ提供されていない脆弱性が見つかった。Microsoftは12月23日(米国時間)、SMB 3.1.1の署名に関する脆弱性「CVE-2026-126983」のセキュリティアドバイザリ「ADV260003」を公開した。深刻度は「Important」(重要)で、CVSS 3.1の基本値は7.4。脆弱性情報は公開済みだが、アドバイザリの公開時点で悪用は確認されておらず、Microsoftは悪用の可能性を低いと評価している。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/954/1.jpg",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "Windowsのファイル共有に、修正プログラムがまだ提供されていない脆弱性が見つかった。Microsoftは12月23日(米国時間)、SMB 3.1.1の署名に関する脆弱性「CVE-2026-126983」のセキュリティアドバイザリ「ADV260003」を公開した。深刻度は「Important」(重要)で、CVSS 3.1の基本値は7.4。脆弱性情報は公開済みだが、アドバイザリの公開時点で悪用は確認されておらず、Microsoftは悪用の可能性を低いと評価している。\nSMBはWindowsのファイル共有などに使われる通信プロトコルで、SMB署名はその通信内容が途中で書き換えられていないことを確認する仕組み。今回の脆弱性は、SMBトラフィックを傍受できる攻撃者が、そのセッションに対して有効な署名付きSMBリクエストとレスポンスを偽造できてしまうというもの。サインイン中のユーザーがアクセスできるファイルの読み取りや変更、削除などが可能になってしまう。\n影響を受けるのは、署名アルゴリズムに「AES-GMAC」を使用する通信だ。AES-GMACでは、同じ鍵で同じノンス(1度だけ使う値)を繰り返さないことで安全性を確保する。\nしかしSMB 3.1.1では、GMAC署名ノンスはSMBメッセージIDから生成される。そのメッセージID自体は単一接続では一意だが、セッションが新しい接続にひも付けられると、署名の鍵はそのままで番号だけが振り出しに戻る。このため同じ鍵とノンスの組み合わせが再び使われ、署名の偽造に必要な鍵の情報を割り出される可能性がある。\n対象OSは、Windows 11のバージョン23H2/24H2/25H2/26H1/26H2、およびWindows Server 2022/2025。ちなみにこの脆弱性はSMBの仕様に起因しているため、Windows以外のSMB実装も影響を受ける可能性がある。オープンソースのSMB実装「Samba」では、修正版の4.25.3/4.24.10/4.23.14がすでに公開されており、AES-128-GMACによる署名機能自体が削除された。\nMicrosoftは更新プログラムを開発中で、提供までの暫定策として以下の3つの緩和策を示している。いずれも性能や互換性に影響がある。\nMicrosoftが推奨する対応策は、SMB over RDMAを使用するシステムではSMB暗号化の必須化のみ、それ以外のシステムではSMB暗号化の必須化かAES-GMACの除外だ。"
+  },
+  {
+   "title": "「OCN」30周年、抽選で30万人以上に「dポイント」　契約10年以上で当選確率3倍",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168056.html",
+   "summary": "NTTドコモとNTTドコモビジネス（旧NTTコミュニケーションズ）が提供するインターネット接続サービス「OCN」は25日、サービス開始から30周年を迎えた。",
+   "published": "2026-12-25T13:28:07+09:00",
+   "source": "ケータイ Watch",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168056.html",
+    "title": "「OCN」30周年、抽選で30万人以上に「dポイント」　契約10年以上で当選確率3倍",
+    "site": "ケータイ Watch",
+    "description": "NTTドコモとNTTドコモビジネス（旧NTTコミュニケーションズ）が提供するインターネット接続サービス「OCN」は25日、サービス開始から30周年を迎えた。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/056/nttdocomo.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "NTTドコモとNTTドコモビジネス（旧NTTコミュニケーションズ）が提供するインターネット接続サービス「OCN」は25日、サービス開始から30周年を迎えた。\n両社は同日10時、記念キャンペーン「OCN30周年感謝祭」のエントリー受付を開始した。対象のOCNサービスを契約している人の中から、抽選で30万人以上に期間・用途限定のdポイントを最大3000ポイント進呈する。\nOCNの契約期間が10年以上のユーザーは、当選確率が3倍になる。キャンペーンの詳細は「OCN30周年感謝祭」のサイトで確認できる。\n両社は30周年を記念した特設サイトの公開も予定している。サイトでは、インターネットの使われ方がどう変わったかを、OCNの歩みとともに振り返る。\nバックボーンの回線容量は約2万9000Gbpsに\n1996年当時は、インターネットを使うたびに電話回線で接続するのが一般的だった。その都度の接続操作が不要な「常時接続」も可能だったが、専用線の料金が高く、利用できる個人や企業は限られていた。\n同年12月に始まったOCNでは、それまでの専用線よりも利用しやすい料金でインターネットに常時接続できるようになった。\nその後、ADSLや光回線によるブロードバンド接続が広がり、スマートフォンも普及した。インターネットの用途はメールや情報検索から動画配信、クラウドサービス、生成AIの活用へと拡大した。\nOCNでは、通信量の増加にあわせて、インターネット接続事業者同士などを結ぶ大容量の基幹ネットワーク「バックボーン」を国内外で増強してきた。2026年時点で、バックボーンの回線容量は約2万9000Gbpsに達した。\n災害や通信障害に備え、通信設備や回線を複数用意する「冗長化」や、ネットワーク構成の見直しも進められてきた。"
+  },
+  {
+   "title": "日本のインターネットの発展を牽引してきたWIDEプロジェクトの40周年記念書「俺たちのインターネットをすべての人へ」、インプレスが発売",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2167967.html",
+   "summary": "株式会社インプレスは12月25日、産学連携研究組織「WIDEプロジェクト」の40周年記念書となる「俺たちのインターネットをすべての人へ WIDEプロジェクト40年の挑戦とAI前提社会への展望」（編者：WIDEプロジェクト）を発売した。小売希望価格（税別）は、電子書籍版が2800円、印刷書籍版（B5判／322ページ）が3800円。",
+   "published": "2026-12-25T11:40:29+09:00",
+   "source": "INTERNET Watch",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2167967.html",
+    "title": "日本のインターネットの発展を牽引してきたWIDEプロジェクトの40周年記念書「俺たちのインターネットをすべての人へ」、インプレスが発売",
+    "site": "INTERNET Watch",
+    "description": "株式会社インプレスは12月25日、産学連携研究組織「WIDEプロジェクト」の40周年記念書となる「俺たちのインターネットをすべての人へ WIDEプロジェクト40年の挑戦とAI前提社会への展望」（編者：WIDEプロジェクト）を発売した。小売希望価格（税別）は、電子書籍版が2800円、印刷書籍版（B5判／322ページ）が3800円。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/967/01.jpg",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   },
+   "body": "株式会社インプレスは12月25日、産学連携研究組織「WIDEプロジェクト」の40周年記念書となる「俺たちのインターネットをすべての人へ WIDEプロジェクト40年の挑戦とAI前提社会への展望」（編者：WIDEプロジェクト）を発売した。小売希望価格（税別）は、電子書籍版が2800円、印刷書籍版（B5判／322ページ）が3800円。\nWIDEプロジェクトは、1986年に“日本のインターネットの父”と呼ばれる村井純氏（慶應義塾大学名誉教授）によって創設された、産官学連携によるインターネット研究コンソーシアム。以来、日本のインターネットの発展を牽引し、広域分散環境における技術研究、運用、標準化、普及に貢献してきた。\n本書は同プロジェクトの創設40周年にあたって出版されるもので、広域インターネットの構築から、生活や産業への応用、研究・教育環境の変革に至るまで、幅広い分野での研究開発の経緯とその社会的意義を、プロジェクトのメンバー自身が解説する。また、プロジェクト40年年表や世界のインターネットのパイオニアからのメッセージなどを収録。\n日本のインターネットの歴史を記録した貴重な資料であるとともに、これからの技術開発や研究のあり方を考える上でも、多くの示唆を与えるとしている。\n俺たちのインターネットをすべての人へ：WIDEプロジェクト40周年シンポジウム講演録\n第1章 自律分散協調アーキテクチャが導くAI前提社会\n第2章 人の生活に溶け込んだインターネット環境\n第3章 経済社会を牽引するインターネットサービスの進化と信頼\n第4章 自由な移動を支えるデジタルテクノロジー\n第5章 研究と教育の改革におけるWIDEの役割と責任\n第6章 研究コミュニティが切り拓くインターネット文明\n俺たちのインターネットをすべての人へ WIDEプロジェクト40年の挑戦とAI前提社会への展望"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-26",
+ "channel": "workspace",
+ "name": "あさワークスペース通信",
+ "news": {
+  "topic": "Google Workspace（Gmail、カレンダー、ドライブ、ドキュメント、スプレッドシート、スライド、Meet、Chat、フォーム、Vids、Apps Script、管理コンソール、Workspace の Gemini など）の新機能・変更・提供開始の発表",
+  "count": 4,
+  "min": 2,
+  "hours": 168,
+  "caster_name": "シオリ",
+  "persona": "明るくて面倒見のいい、事務職の先輩風の女の子",
+  "tone": "ていねいで親しみやすく、仕事で使う人の目線で",
+  "pick_rules": [
+   "一般のユーザーに関わる変更と、管理者が知っておくべき変更を両方取り上げる",
+   "同じ機能の続報は1本にまとめる"
+  ],
+  "write_rules": [
+   "対象のエディション（例：Business Standard 以上）、展開の時期、管理者の設定が必要かどうかが本文にあれば、details に必ず書く",
+   "製品名は Google の日本語の呼び方（ドキュメント、スプレッドシート、スライド、ドライブ、カレンダー）にする"
+  ]
+ },
+ "candidates": [
+  {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "published": "2026-12-21T16:00:00+00:00",
+   "source": "Google Workspace",
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "site": "Google",
+    "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-tips-2784x1566.width-1300.jpg",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+   },
+   "body": "Here are some of the best tips, prompts, and ideas we shared this year for using Gemini, Search, and other Google tools. Try them to plan trips, turn ideas into working apps, and more.\nMolly McHugh-Johnson\nConsider this a year's worth of tips all in one place. We spent 2026 sharing ways to get more out of our latest Gemini models, AI Mode in Search, Ask Maps, Gemini in Chrome, and more, and here are 70 of the most helpful. Read on to get help with whatever's on your plate, like prototyping a working web app, planning a trip on a budget, organizing dense research, and plenty of other day-to-day tasks.\n1. Turn rough notes into a polished resume with Gemini.Share your raw accomplishments and a target job description in the Gemini app to tighten action verbs, quantify results, and align your experiences with the role. Try a prompt like: “Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.”\n2. Draft docs and search your inbox hands-free with Workspace voice features.Get work and life admin done, no hands needed. Speak naturally across Gmail, Google Docs, and Google Keep to dictate rough drafts, pull key details from your inbox, and jot down quick ideas while moving around.\n3. Speak across 63 languages in real time during Google Meet calls.Powered by Gemini 4 Live Translate, real-time speech translation in Google Meet now works across any combination of 63 languages during one-on-one and team meetings. Any attendee can turn on translated spoken audio and captions in their preferred language in a few clicks without interrupting everyone else.\n4. Fill up to 3,000 spreadsheet cells with clickable web citations in Google Sheets.Use Fill with Gemini and the =AI function in Google Sheets to populate, categorize, or research up to 3,000 cells per request, complete with cell-level web source citations so you can double-check facts quickly.\n5. Coauthor AI prompts and docs in Markdown in Google Docs and Drive.Markdown (.md) is the backbone of AI prompting and technical documentation, and now you can preview, edit, and collaborate on Markdown files natively in Google Docs and Google Drive, complete with real-time comments, version history, and rendered previews — no file conversions required.\n6. Turn your best AI prompts into one-click Skills in Chrome.Tired of retyping the same prompt on every page? With Skills in Chrome on desktop, you can save a prompt you love from your Gemini in Chrome chat history, or pick one from the built-in Skills library, and rerun it anytime by typing slash ( / ) or clicking plus ( + ). Use a Skill to calculate protein macros on any recipe page or pull side-by-side spec comparisons across open shopping tabs in one click.\n7. Search your inbox in plain language and summarize long threads with Gemini in Gmail.Instead of using keywords, ask natural-language questions right in the Gmail search bar to get instant AI Overviews from emails. Or catch up on long threads with AI-generated summaries, available to personal Gmail accounts.\n8. Wrap up calls faster with Quick notes and one-click follow-ups in Google Meet.“Take notes for me” in Google Meet now defaults to concise one-page Quick notes capturing key decisions and next steps (with full transcripts still saved in document tabs). Your post-call screen lets you draft follow-up emails and sync action items to Google Tasks in one click via Workspace Studio.\n9. Generate longer and more AI video clips with Omni 1.2 in Google Vids.Built with Gemini Omni 1.2 Flash, Google Vids now supports longer, higher-quality AI video clips with precise editing capabilities and 1080p upscaling. From now until January 31, 2027, anyone with a Google Account can generate 6 times more AI videos, jumping from 4 to 25 videos per month.\n10. Keep track of projects, files, and ongoing chats with notebooks in the Gemini app.Click “new notebook” in the Gemini app side panel to create a dedicated space for a class, job search, or trip. Move past chats in, add PDFs and study notes, and set custom instructions so notebooks in Gemini keep your project context in one place alongside web search.\n11. Bring your chat history and preferences with you when you switch to Gemini.If you’re new to Gemini, you can bring your AI chat history with you so you don’t have to start from scratch. Head to Gemini import settings, copy the built-in preference prompt into your previous AI assistant, and upload your exported ZIP archive so Gemini picks up right where you left off.\n12. Get help with anything you can see using Gemini Live.Tap the Live icon in the Gemini app and select the camera, then point your phone at whatever you need help with, like a complex manual or a blinking error code, and ask for step-by-step instructions. You can also share your screen to get help with a confusing app. Gemini can also act on what you show it, like scanning items in a store into a wish list or turning products you’re comparing online into a Google Doc or Sheet. It keeps working after you hang up and notifies you when your doc is ready to review.\n13. Hear a rundown of your day and sort your inbox by voice in Gemini Live.Say “What emails and events do I need to know about today?” in Gemini Live to hear a spoken summary of your most important updates from Gmail and Calendar. You can also search, summarize, star, archive, or delete emails hands-free by asking something like “Are there any urgent emails from the kids’ school today?”\n14. Create custom widgets right on your Pixel home screen.Say you’d like a widget dedicated to your 2027 goals. If you use a Pixel, you can create one in a few taps. Just touch and hold your Pixel home screen, tap “Widgets,” then “Create,” and describe a personalized widget, like a monthly spending tracker, a trip countdown, or in this case, a 2027 goal tracker that sends milestone "
+  }
+ ]
+}
