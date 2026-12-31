@@ -97,5 +97,95 @@
    "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 78.72,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.768,
+   "show": "あさワークスペース通信です。12月31日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 8.018,
+   "end": 10.407,
+   "show": "今日は2本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.207,
+   "end": 20.829,
+   "show": "Gmailの「send as」は継続",
+   "part": 1
+  },
+  {
+   "start": 21.079,
+   "end": 32.993,
+   "show": "GmailifyとPOP受信は2027年1月終了予定",
+   "part": 1
+  },
+  {
+   "start": 33.243,
+   "end": 39.665,
+   "show": "具体的な日付は未発表",
+   "part": 1
+  },
+  {
+   "start": 40.465,
+   "end": 49.211,
+   "show": "Android版Gmailの設定画面が一新",
+   "part": 2
+  },
+  {
+   "start": 49.461,
+   "end": 58.293,
+   "show": "項目をまとまりごとに整理",
+   "part": 2
+  },
+  {
+   "start": 58.543,
+   "end": 63.919,
+   "show": "iOSでも同じ変更",
+   "part": 2
+  },
+  {
+   "start": 64.719,
+   "end": 71.951,
+   "show": "Gmailの機能の継続・終了と、新しい設定画面",
+   "part": 3
+  },
+  {
+   "start": 72.201,
+   "end": 77.716,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 3
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.207
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.207,
+   "end": 40.465
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 40.465,
+   "end": 64.719
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 64.719,
+   "end": 78.72
+  }
+ ],
+ "made_at": "2026-12-31T14:21:20"
 }
