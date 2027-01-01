@@ -133,5 +133,119 @@
    "show": "今年もよろしくお願いします。あさテックラジオでした。"
   }
  ],
- "highlight": 0
+ "highlight": 0,
+ "seconds": 72.85,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.816,
+   "show": "あさテックラジオです。1月1日金曜日、あけましておめでとうございます。",
+   "part": 0
+  },
+  {
+   "start": 6.066,
+   "end": 8.21,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.01,
+   "end": 15.293,
+   "show": "Macで動くLinux「Aurora Silicon」",
+   "part": 1
+  },
+  {
+   "start": 15.543,
+   "end": 20.14,
+   "show": "M1〜M6、複数のLinuxに対応",
+   "part": 1
+  },
+  {
+   "start": 20.39,
+   "end": 24.379,
+   "show": "Windows用ドライバーも開発中",
+   "part": 1
+  },
+  {
+   "start": 25.179,
+   "end": 29.307,
+   "show": "続いてはソフトバンクの年頭所感",
+   "part": 2
+  },
+  {
+   "start": 29.557,
+   "end": 35.115,
+   "show": "上期は過去最高の業績",
+   "part": 2
+  },
+  {
+   "start": 35.365,
+   "end": 42.063,
+   "show": "3月にMWCへ初出展",
+   "part": 2
+  },
+  {
+   "start": 42.863,
+   "end": 46.799,
+   "show": "最後はネット銀行の金利",
+   "part": 3
+  },
+  {
+   "start": 47.049,
+   "end": 53.172,
+   "show": "普通預金は年0.60％に",
+   "part": 3
+  },
+  {
+   "start": 53.422,
+   "end": 58.499,
+   "show": "ハイブリッド預金も引き上げ",
+   "part": 3
+  },
+  {
+   "start": 59.299,
+   "end": 65.955,
+   "show": "Mac、ソフトバンク、ネット銀行",
+   "part": 4
+  },
+  {
+   "start": 66.205,
+   "end": 71.848,
+   "show": "今年もよろしくお願いします。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.01
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.01,
+   "end": 25.179
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.179,
+   "end": 42.863
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 42.863,
+   "end": 59.299
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 59.299,
+   "end": 72.85
+  }
+ ],
+ "made_at": "2027-01-01T14:20:36"
 }
