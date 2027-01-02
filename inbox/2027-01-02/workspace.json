@@ -1,0 +1,23 @@
+{
+ "date": "2027-01-02",
+ "channel": "workspace",
+ "name": "あさワークスペース通信",
+ "news": {
+  "topic": "Google Workspace（Gmail、カレンダー、ドライブ、ドキュメント、スプレッドシート、スライド、Meet、Chat、フォーム、Vids、Apps Script、管理コンソール、Workspace の Gemini など）の新機能・変更・提供開始の発表",
+  "count": 4,
+  "min": 2,
+  "hours": 168,
+  "caster_name": "シオリ",
+  "persona": "明るくて面倒見のいい、事務職の先輩風の女の子",
+  "tone": "ていねいで親しみやすく、仕事で使う人の目線で",
+  "pick_rules": [
+   "一般のユーザーに関わる変更と、管理者が知っておくべき変更を両方取り上げる",
+   "同じ機能の続報は1本にまとめる"
+  ],
+  "write_rules": [
+   "対象のエディション（例：Business Standard 以上）、展開の時期、管理者の設定が必要かどうかが本文にあれば、details に必ず書く",
+   "製品名は Google の日本語の呼び方（ドキュメント、スプレッドシート、スライド、ドライブ、カレンダー）にする"
+  ]
+ },
+ "candidates": []
+}
