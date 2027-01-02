@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-31",
+ "lang": "ja",
+ "title": "スナップチャット、10代は1日90分まで",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月三十一日木曜日、おはようございます。",
+   "show": "あさテックラジオです。12月31日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "10代は1日90分まで",
+   "points": [
+    "州との和解で新ルール",
+    "3億5000万ドル支払い",
+    "夜間の制限なども"
+   ],
+   "details": [
+    "スナップチャットは、全米の州との子どもの安全をめぐる和解で、10代の利用を1日90分までにする制限を入れることに合意した",
+    "参加する39の州と地域に3億5000万ドルを支払う。さらに多くの州が加われば最大5億ドルになる可能性がある",
+    "夜間の制限、おすすめフィードの管理、年齢確認も加える。22分を超える長い動画やメッセージ、設定は90分の対象外"
+   ],
+   "lines": [
+    {
+     "say": "スナップチャットが、10代の利用を一日90分までに制限することになりました。アメリカの州との、子どもの安全をめぐる和解の一部です。",
+     "show": "Snapchat、10代は1日90分まで"
+    },
+    {
+     "say": "39の州と地域に、3億5000万ドルを支払い、ほかに夜間の制限や、年齢の確認も取り入れます。",
+     "show": "3億5000万ドル支払い、夜間制限も"
+    },
+    {
+     "say": "メタも八月に同じような和解をしていて、こうした制限が業界に広がりつつあるようです。",
+     "show": "Metaも8月に同様の和解"
+    }
+   ],
+   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "link": {
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "site": "The Verge",
+    "description": "Snap will let teens turn off a personalized feed.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "死に賭ける予測市場禁止",
+   "points": [
+    "大統領が法律に署名",
+    "人の死にかかわる契約を禁止",
+    "スポーツが取引の86%"
+   ],
+   "details": [
+    "ホワイトハウスは、大統領がデス・ベッツ法に署名したと発表した。カルシやポリマーケットなど登録済みの予測市場が対象",
+    "上場の時点で、主に人の死によって結果が決まると見込まれる契約を提供できなくなる",
+    "商品先物取引委員会の報告では、今年9月までの予測市場の取引量の約86%がスポーツの賭けだった"
+   ],
+   "lines": [
+    {
+     "say": "続いては、アメリカの予測市場の話題です。人の死にかかわる賭けを禁じる法律に、大統領が署名しました。",
+     "show": "人の死に関わる賭けを禁じる法律に署名"
+    },
+    {
+     "say": "カルシやポリマーケットといったサービスは、主に人の死で結果が決まる契約を、出せなくなります。",
+     "show": "Kalshiなどが対象"
+    },
+    {
+     "say": "議会では、スポーツの賭けを禁じる法案も出ていて、予測市場の議論は続きそうです。",
+     "show": "スポーツの賭けを禁じる法案も"
+    }
+   ],
+   "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "link": {
+    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "site": "The Verge",
+    "description": "The Death Bets Act passed the Senate and House unanimously",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "環境保護庁の記録は存続",
+   "points": [
+    "12月31日の閉鎖を延期",
+    "見直し中も検索できる",
+    "広報資料3万ページは削除"
+   ],
+   "details": [
+    "アメリカの環境保護庁は、12月31日に閉じる予定だった、検索できるウェブの記録庫を当面残すと決めた",
+    "サイトでは「記録庫は見直し中で、その間も利用・検索できる」としている。新しい閉鎖日は示していない",
+    "ほかのページでも見られる約3万ページの報道発表は、すぐに記録庫から削除する。維持や移行の費用を減らすためとしている"
+   ],
+   "lines": [
+    {
+     "say": "最後は、アメリカの環境保護庁の話題です。30年分の記録を集めたウェブの記録庫を、きょう閉じる予定でしたが、延期しました。",
+     "show": "米環境保護庁、記録庫の閉鎖を延期"
+    },
+    {
+     "say": "見直しのあいだも検索できますが、約3万ページの報道発表は削除されるそうです。",
+     "show": "報道発表約3万ページは削除"
+    },
+    {
+     "say": "健康や環境の団体などから、反対の声が出ていました。公開された記録をどう残すかは、大切な問題ですね。",
+     "show": "健康・環境団体などが反対していた"
+    }
+   ],
+   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+   "link": {
+    "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "title": "The EPA won’t pull the plug on its online archive just yet",
+    "site": "The Verge",
+    "description": "The EPA is delaying plans to take down 30 years of environmental records.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、子どもを守るルールと、ネットのサービスや記録をめぐる動きでした。",
+   "show": "子どもを守るルールと、ネットの記録"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 86.13,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.539,
+   "show": "あさテックラジオです。12月31日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.789,
+   "end": 7.933,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.733,
+   "end": 17.917,
+   "show": "Snapchat、10代は1日90分まで",
+   "part": 1
+  },
+  {
+   "start": 18.167,
+   "end": 25.569,
+   "show": "3億5000万ドル支払い、夜間制限も",
+   "part": 1
+  },
+  {
+   "start": 25.819,
+   "end": 31.462,
+   "show": "Metaも8月に同様の和解",
+   "part": 1
+  },
+  {
+   "start": 32.262,
+   "end": 39.921,
+   "show": "人の死に関わる賭けを禁じる法律に署名",
+   "part": 2
+  },
+  {
+   "start": 40.171,
+   "end": 46.187,
+   "show": "Kalshiなどが対象",
+   "part": 2
+  },
+  {
+   "start": 46.437,
+   "end": 52.09,
+   "show": "スポーツの賭けを禁じる法案も",
+   "part": 2
+  },
+  {
+   "start": 52.89,
+   "end": 61.861,
+   "show": "米環境保護庁、記録庫の閉鎖を延期",
+   "part": 3
+  },
+  {
+   "start": 62.111,
+   "end": 67.721,
+   "show": "報道発表約3万ページは削除",
+   "part": 3
+  },
+  {
+   "start": 67.971,
+   "end": 75.811,
+   "show": "健康・環境団体などが反対していた",
+   "part": 3
+  },
+  {
+   "start": 76.611,
+   "end": 81.379,
+   "show": "子どもを守るルールと、ネットの記録",
+   "part": 4
+  },
+  {
+   "start": 81.629,
+   "end": 85.128,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.733
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.733,
+   "end": 32.262
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.262,
+   "end": 52.89
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.89,
+   "end": 76.611
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 76.611,
+   "end": 86.13
+  }
+ ],
+ "made_at": "2026-12-31T14:20:38"
+}

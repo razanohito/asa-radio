@@ -1,0 +1,191 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-31",
+ "lang": "ja",
+ "title": "ジーメール、「別のアドレスから送信」は継続",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月三十一日木曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月31日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は二本のニュースをお届けします。",
+   "show": "今日は2本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "別アドレス送信は継続",
+   "points": [
+    "送信元の変更は残る",
+    "Gmailifyは終了へ",
+    "POPの受信も終了"
+   ],
+   "details": [
+    "グーグルは、Gmailで別の承認済みアドレスとして送信できる「send as」の機能を今後も残すと確認した。今の設定は変えなくてよい",
+    "他社のメールにGmailの機能を使えるGmailifyは、2027年1月に終了する予定。具体的な日付はまだ発表されていない",
+    "POPでほかのアカウントのメールを受信する機能も同じ時期に終わる。新規の設定は2026年1月からできなくなっている"
+   ],
+   "lines": [
+    {
+     "say": "ジーメールで、ほかのメールアドレスから送信する機能は、これからも使えることになりました。グーグルが確認しています。",
+     "show": "Gmailの「send as」は継続"
+    },
+    {
+     "say": "一方で、他社のメールにジーメールの機能を使える、ジーメーリファイと、ポップでの受信は、2027年1月に終わる予定です。",
+     "show": "GmailifyとPOP受信は2027年1月終了予定"
+    },
+    {
+     "say": "具体的な日付はまだ決まっていないので、使っている方は早めに準備しておきましょうね。",
+     "show": "具体的な日付は未発表"
+    }
+   ],
+   "url": "https://9to5google.com/2026/12/28/gmail-will-keep-send-as-feature-as-gmailify-shutdown-approaches/",
+   "link": {
+    "url": "https://9to5google.com/2026/12/28/gmail-will-keep-send-as-feature-as-gmailify-shutdown-approaches/",
+    "title": "Gmail will keep 'send as' feature as Gmailify shutdown approaches",
+    "site": "9to5Google",
+    "description": "Despite shutting down some key features early next year, Google has confirmed that Gmail will keep its “send as” feature...",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Gmail-logo-generic-1.jpg?quality=82&strip=all&resize=1200,628",
+    "icon": "https://9to5google.com/wp-content/uploads/sites/4/2017/03/favicon-bg-none-face-white.png?w=180"
+   }
+  },
+  {
+   "label": "スマホの設定画面を一新",
+   "points": [
+    "アイコン付きで分類",
+    "機能は減っていない",
+    "iOSでも同じ変更"
+   ],
+   "details": [
+    "アンドロイド版Gmailの設定画面が新しいデザインになった。項目を通知、受信トレイ、作成と返信などに分け、アイコンを付けた",
+    "この数週間でゆっくり広がり、バージョン2026.12.07.xで全面的に使えるようになった。調べた範囲では機能は減っていない",
+    "iOSでも同じ変更が見られる。Meetの設定も最近新しくなったが、ドキュメントやドライブ、スプレッドシートなどはまだ"
+   ],
+   "lines": [
+    {
+     "say": "次は、スマホのジーメールの話題です。アンドロイド版の設定画面が、新しいデザインになりました。",
+     "show": "Android版Gmailの設定画面が一新"
+    },
+    {
+     "say": "通知や受信トレイ、作成と返信などのまとまりに分けられ、アイコンも付いて、探しやすくなっています。",
+     "show": "項目をまとまりごとに整理"
+    },
+    {
+     "say": "機能は減っていないそうで、アイフォーンでも同じ変更が見られるとのことです。",
+     "show": "iOSでも同じ変更"
+    }
+   ],
+   "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+   "link": {
+    "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+    "title": "Gmail for Android gets big M3 Expressive settings redesign",
+    "site": "9to5Google",
+    "description": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined experience.",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gmail-1.jpg?quality=82&strip=all&resize=1200,628",
+    "icon": "https://9to5google.com/wp-content/uploads/sites/4/2017/03/favicon-bg-none-face-white.png?w=180"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ジーメールの機能の続けると終わる話と、設定画面の新しいデザインでした。",
+   "show": "Gmailの機能の継続・終了と、新しい設定画面"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 78.72,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.768,
+   "show": "あさワークスペース通信です。12月31日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 8.018,
+   "end": 10.407,
+   "show": "今日は2本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.207,
+   "end": 20.829,
+   "show": "Gmailの「send as」は継続",
+   "part": 1
+  },
+  {
+   "start": 21.079,
+   "end": 32.993,
+   "show": "GmailifyとPOP受信は2027年1月終了予定",
+   "part": 1
+  },
+  {
+   "start": 33.243,
+   "end": 39.665,
+   "show": "具体的な日付は未発表",
+   "part": 1
+  },
+  {
+   "start": 40.465,
+   "end": 49.211,
+   "show": "Android版Gmailの設定画面が一新",
+   "part": 2
+  },
+  {
+   "start": 49.461,
+   "end": 58.293,
+   "show": "項目をまとまりごとに整理",
+   "part": 2
+  },
+  {
+   "start": 58.543,
+   "end": 63.919,
+   "show": "iOSでも同じ変更",
+   "part": 2
+  },
+  {
+   "start": 64.719,
+   "end": 71.951,
+   "show": "Gmailの機能の継続・終了と、新しい設定画面",
+   "part": 3
+  },
+  {
+   "start": 72.201,
+   "end": 77.716,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 3
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.207
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.207,
+   "end": 40.465
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 40.465,
+   "end": 64.719
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 64.719,
+   "end": 78.72
+  }
+ ],
+ "made_at": "2026-12-31T14:21:20"
+}

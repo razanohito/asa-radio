@@ -1,0 +1,191 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-27",
+ "lang": "ja",
+ "title": "韓国関税庁、86万人分の情報流出か",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月二十七日日曜日、おはようございます。",
+   "show": "あさテックラジオです。12月27日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は二本のニュースをお届けします。",
+   "show": "今日は2本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "韓国関税庁で流出",
+   "points": [
+    "推定86万人分が流出",
+    "AIを使った不正アクセス",
+    "旅行者の申告サイト"
+   ],
+   "details": [
+    "韓国関税庁は12月25日、旅行者向けの税関申告サイトが侵害され、推定86万人の個人情報が流出したとみられると発表しました。",
+    "12月22日の17時ごろ、AIを利用した異常なアクセスを確認し、すぐに遮断してセキュリティ対策を行ったとしています。",
+    "氏名、生年月日、パスポート番号の最初の3桁、同行する家族の人数などが流出した可能性があると報じられています。"
+   ],
+   "lines": [
+    {
+     "say": "韓国の関税庁が、旅行者向けの税関申告サイトから、推定八十六万人分の個人情報が流出したとみられる、と発表しました。",
+     "show": "韓国関税庁、推定86万人分流出か"
+    },
+    {
+     "say": "十二月二十二日に、エーアイを使ったとみられる、異常なアクセスを確認したそうです。",
+     "show": "12月22日にAI利用の異常アクセス"
+    },
+    {
+     "say": "対象の人には、二十五日のうちに、カカオトークで通知を送ったとのことです。",
+     "show": "対象者にカカオトークで通知"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+   "link": {
+    "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+    "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+    "site": "GIGAZINE",
+    "description": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。",
+    "image": "https://i.gzn.jp/img/2026/12/26/860000-exposed-ai-assisted-hack-korea/00_m.jpg",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "深海採掘が一歩前進",
+   "points": [
+    "米政府が計画を認定",
+    "電池の原料を海底から",
+    "許可はまだ先"
+   ],
+   "details": [
+    "アメリカの海洋大気庁が、ザ・メタルズ・カンパニーの深海採掘の申請を認定しました。次は環境影響の審査に進みます。",
+    "対象はハワイとメキシコの間の太平洋の約6万5000平方キロで、充電池に使う重要鉱物を含む団塊があります。",
+    "同社は新しい許認可の法律で将来の政権が許可を取り消しにくくなると主張していますが、法律の専門家は疑問視しています。"
+   ],
+   "lines": [
+    {
+     "say": "次は、海の底から電池の原料をとる、深海採掘の話です。",
+     "show": "次は、深海採掘の話"
+    },
+    {
+     "say": "アメリカ政府が、ザ・メタルズ・カンパニーという会社の計画を認定し、環境の審査に進むことになりました。",
+     "show": "米政府がTMCの計画を認定"
+    },
+    {
+     "say": "ただ、採掘を始めるための許可は、まだ出ていないそうです。",
+     "show": "採掘の許可はまだ"
+    }
+   ],
+   "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+   "link": {
+    "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "title": "One company says Congress just gave it a green light for deep-sea mining",
+    "site": "The Verge",
+    "description": "But it might not be the golden ticket the company sells it as.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、海外の情報流出と、深海の資源をめぐる動きをお届けしました。",
+   "show": "海外の情報流出と深海資源の動きでした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 58.03,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.475,
+   "show": "あさテックラジオです。12月27日日曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.725,
+   "end": 7.773,
+   "show": "今日は2本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.573,
+   "end": 18.141,
+   "show": "韓国関税庁、推定86万人分流出か",
+   "part": 1
+  },
+  {
+   "start": 18.391,
+   "end": 24.012,
+   "show": "12月22日にAI利用の異常アクセス",
+   "part": 1
+  },
+  {
+   "start": 24.262,
+   "end": 29.435,
+   "show": "対象者にカカオトークで通知",
+   "part": 1
+  },
+  {
+   "start": 30.235,
+   "end": 34.907,
+   "show": "次は、深海採掘の話",
+   "part": 2
+  },
+  {
+   "start": 35.157,
+   "end": 43.072,
+   "show": "米政府がTMCの計画を認定",
+   "part": 2
+  },
+  {
+   "start": 43.322,
+   "end": 47.301,
+   "show": "採掘の許可はまだ",
+   "part": 2
+  },
+  {
+   "start": 48.101,
+   "end": 53.285,
+   "show": "海外の情報流出と深海資源の動きでした",
+   "part": 3
+  },
+  {
+   "start": 53.535,
+   "end": 57.033,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 3
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.573
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.573,
+   "end": 30.235
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.235,
+   "end": 48.101
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 48.101,
+   "end": 58.03
+  }
+ ],
+ "made_at": "2026-12-27T14:24:40"
+}

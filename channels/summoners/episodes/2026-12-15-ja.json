@@ -1,0 +1,191 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "lang": "ja",
+ "title": "新モンスターの特別召喚は1月3日まで",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月十五日火曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月15日火曜日、おはようございます。"
+  },
+  {
+   "say": "今日は二本のニュースをお届けします。",
+   "show": "今日は2本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "新モンスター召喚",
+   "points": [
+    "特別召喚は1月3日まで",
+    "ワールドアリーナは制限",
+    "日本は17時30分に更新"
+   ],
+   "details": [
+    "スチームの9.4.3のお知らせによると、スターシップコマンドーとスターシップオペレーターの特別召喚は、更新後から太平洋時間1月3日午前6時59分まで",
+    "新しい2体は、ワールドアリーナのシーズン39と、その後のレジェンドトーナメントでは一時的に使えない。シーズン39は太平洋時間12月19日に終わる",
+    "更新の時刻は、日本のサーバーが日本時間の午後5時30分とされている"
+   ],
+   "lines": [
+    {
+     "say": "前回お伝えした九・四・三の更新について、公式のお知らせで、くわしい日程がわかりました。",
+     "show": "9.4.3の公式お知らせ"
+    },
+    {
+     "say": "新モンスター、スターシップコマンドーとスターシップオペレーターの特別召喚は、太平洋時間の一月三日朝までです。",
+     "show": "特別召喚は太平洋時間1月3日まで"
+    },
+    {
+     "say": "なお、二体はワールドアリーナのシーズン三十九と、続くレジェンドトーナメントでは、しばらく使えないので気をつけてね。",
+     "show": "WAシーズン39とレジェンド戦は使用不可"
+    }
+   ],
+   "url": "https://store.steampowered.com/news/app/2426960/view/688650672310061040",
+   "link": {
+    "url": "https://store.steampowered.com/news/app/2426960/view/688650672310061040",
+    "title": "サマナーズウォー: Sky Arena－v9.4.3 Update Notice (Modified)－Steamニュース",
+    "site": "store.steampowered.com",
+    "description": "Greetings from Com2uS!\nv9.4.3 has been updated on Steam today, and an auto update will be held to install the new version.\nThe process won't take long, but you may experience a sudden crash if you are logged in when the update begins.\nPlease make sure to come back to the Village and end your game sa",
+    "image": "https://clan.akamai.steamstatic.com/images/44752586/1feb8c543da644675ae2cd44c49ab5167fcacd93.jpg",
+    "icon": "https://store.steampowered.com/favicon.ico"
+   }
+  },
+  {
+   "label": "年末イベント2つ",
+   "points": [
+    "12月27日まで開催",
+    "毎日の星5召喚チャンス",
+    "スクロールは31日まで"
+   ],
+   "details": [
+    "海外ニュースサイトによると、運営は「グッバイ2026」という年末イベントを2つ開催中で、どちらも12月27日まで",
+    "エネルギーなどを使ってポイントをため、1日で1000ポイントに達すると、生まれつき星5のモンスターを召喚するチャンスが1回もらえる",
+    "アリーナやワールドアリーナ、占領戦でもポイントがたまり、グッバイ2026スクロールは最大100枚。スクロールは12月31日までに使う必要がある"
+   ],
+   "lines": [
+    {
+     "say": "続いては、年末のイベントです。海外のニュースサイトによると、グッバイ二千二十六というイベントが二つ、十二月二十七日まで開かれています。",
+     "show": "年末イベント2つ、12月27日まで"
+    },
+    {
+     "say": "エネルギーを使ってポイントをため、一日で千ポイントに届くと、生まれつき星五のモンスターを召喚するチャンスがもらえます。",
+     "show": "1日1000ポイントで★5召喚チャンス"
+    },
+    {
+     "say": "もらえるグッバイ二千二十六スクロールは、十二月三十一日までに使わないと消えてしまうそうなので、忘れずにね。",
+     "show": "スクロールは12月31日までに使用"
+    }
+   ],
+   "url": "https://www.archynewsy.com/com2us-hosts-dual-year-end-events-in-summoners-war-with-daily-5-star-summon-chance/",
+   "link": {
+    "url": "https://www.archynewsy.com/com2us-hosts-dual-year-end-events-in-summoners-war-with-daily-5-star-summon-chance/",
+    "title": "Com2uS Hosts Dual Year-End Events in Summoners War With Daily 5-Star Summon Chance",
+    "site": "Archynewsy",
+    "description": "Summoners War: Sky Arena has two year-end events from developer Com2uS, both called \"Goodbye 2026\" and both running until December 27. (The article cites Kotak Game as its source.)\nEvent 1, the \"Year-",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、新モンスターの召喚期間と、年末のイベントをお届けしました。",
+   "show": "新モンスターの日程と年末イベント"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 67.2,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.08,
+   "show": "サマナ朝通信です。12月15日火曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.33,
+   "end": 7.389,
+   "show": "今日は2本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.189,
+   "end": 15.058,
+   "show": "9.4.3の公式お知らせ",
+   "part": 1
+  },
+  {
+   "start": 15.308,
+   "end": 22.839,
+   "show": "特別召喚は太平洋時間1月3日まで",
+   "part": 1
+  },
+  {
+   "start": 23.089,
+   "end": 30.587,
+   "show": "WAシーズン39とレジェンド戦は使用不可",
+   "part": 1
+  },
+  {
+   "start": 31.387,
+   "end": 40.998,
+   "show": "年末イベント2つ、12月27日まで",
+   "part": 2
+  },
+  {
+   "start": 41.248,
+   "end": 48.693,
+   "show": "1日1000ポイントで★5召喚チャンス",
+   "part": 2
+  },
+  {
+   "start": 48.943,
+   "end": 56.271,
+   "show": "スクロールは12月31日までに使用",
+   "part": 2
+  },
+  {
+   "start": 57.071,
+   "end": 61.903,
+   "show": "新モンスターの日程と年末イベント",
+   "part": 3
+  },
+  {
+   "start": 62.153,
+   "end": 66.196,
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "part": 3
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.189
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.189,
+   "end": 31.387
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.387,
+   "end": 57.071
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 57.071,
+   "end": 67.2
+  }
+ ],
+ "made_at": "2026-12-15T14:19:32"
+}

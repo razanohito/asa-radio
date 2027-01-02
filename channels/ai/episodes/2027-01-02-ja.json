@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2027-01-02",
+ "lang": "ja",
+ "title": "「グロック5」ベータ版が登場",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。一月二日土曜日、おはようございます。",
+   "show": "あさAIラジオです。1月2日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "グロック5ベータ版",
+   "points": [
+    "12月31日に発表",
+    "各社の最上位と並ぶ性能",
+    "ベータ中は料金半額"
+   ],
+   "details": [
+    "スペースエックス・スーパーインテリジェンスが12月31日に発表。いまはベータ版として一部の利用者に提供されている",
+    "第三者の総合性能指標でスコア60となり、前の世代の34から伸びて、アンソロピックやオープンエーアイなどの最上位モデルと並んだ",
+    "100万トークンあたり入力2ドル、出力6ドル。ベータ期間中は半額で、ウルトラプランの加入者がベータへの参加を申請できる"
+   ],
+   "lines": [
+    {
+     "say": "まずは、新しいエーアイモデル、グロック5のベータ版が発表されたニュースです。",
+     "show": "グロック5のベータ版が発表"
+    },
+    {
+     "say": "第三者の総合ベンチマークで60点となり、前の世代の34点から大きく伸びたそうです。",
+     "show": "総合指標で34から60へ"
+    },
+    {
+     "say": "少ないコストで高い点を出せるのも特徴で、ベータ期間中は料金が半額です。",
+     "show": "コスパが良く、ベータ中は半額"
+    }
+   ],
+   "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+   "link": {
+    "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+    "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+    "site": "GIGAZINE",
+    "description": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。",
+    "image": "https://i.gzn.jp/img/2027/01/01/grok-5-beta/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "ジェミニのコード流出",
+   "points": [
+    "テスト環境に不正アクセス",
+    "2つのモデルのコードが流出",
+    "利用者データの流出は確認なし"
+   ],
+   "details": [
+    "12月24日と25日、ジェミニのモデルを置く独立したテスト環境に外部から不正アクセスがあった。従業員の認証情報の弱点が悪用された",
+    "ジェミニ4ハイドロジェンとジェミニ4カーボンの、2つのモデルのコードのコピーが持ち出された。グーグルは12月29日に発表した",
+    "アクセスは遮断済みで、法執行機関と調査中。顧客やユーザーのデータ、学習データへの不正アクセスを示す兆候はないとしている"
+   ],
+   "lines": [
+    {
+     "say": "続いては、グーグルのエーアイモデルのコードが持ち出されたニュースです。",
+     "show": "続いてはグーグルのニュース"
+    },
+    {
+     "say": "テスト環境に不正アクセスがあり、ジェミニ4の二つのモデルのコードのコピーが流出しました。",
+     "show": "ジェミニ4の2モデルのコードが流出"
+    },
+    {
+     "say": "グーグルによると、利用者のデータへの不正アクセスを示す兆候はないそうです。",
+     "show": "利用者データへの兆候はなし"
+    }
+   ],
+   "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+    "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+    "site": "INTERNET Watch",
+    "description": "Googleは12月29日、Geminiモデルのテスト環境に不正アクセスを受け、同社のAIモデル（基盤モデル）「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のコードのコピーが持ち出されたと発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2168/816/01.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "チャットの題を外部送信",
+   "points": [
+    "不正対策の会社へ送信",
+    "2年以上にわたり続いた",
+    "データ削除へ協力中"
+   ],
+   "details": [
+    "アンソロピックは、クロードのチャットの題や位置情報を、不正防止サービスのシフトに意図せず送っていたと明らかにした",
+    "チャットやプロジェクトなどの題の送信は、2024年6月から2026年12月まで、すべてのプランの利用者に影響した",
+    "シフトと協力してデータを消しているとし、プライバシーの原則の公表や、取引先とデータ収集の見直しも予定している"
+   ],
+   "lines": [
+    {
+     "say": "最後は、アンソロピックが、クロードのチャットの題を外部の会社に送っていたと認めたニュースです。",
+     "show": "最後はアンソロピックのニュース"
+    },
+    {
+     "say": "送り先は、不正対策のサービスで、二年以上にわたって、意図せず送っていたそうです。",
+     "show": "2年以上、意図せず送信"
+    },
+    {
+     "say": "会社はデータの削除を進めていて、プライバシーの原則も公表する予定です。",
+     "show": "データ削除と原則の公表へ"
+    }
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "link": {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "site": "The Verge",
+    "description": "Anthropic says it “shouldn’t have sent” this data to Sift.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、新しいモデルの登場と、エーアイの安全やプライバシーのニュースでした。新しい年も、守りが大事になりそうですね。",
+   "show": "新モデルと、安全・プライバシーの話題"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 71.76,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.717,
+   "show": "あさAIラジオです。1月2日土曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 4.967,
+   "end": 7.069,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 7.869,
+   "end": 12.711,
+   "show": "グロック5のベータ版が発表",
+   "part": 1
+  },
+  {
+   "start": 12.961,
+   "end": 18.977,
+   "show": "総合指標で34から60へ",
+   "part": 1
+  },
+  {
+   "start": 19.227,
+   "end": 24.262,
+   "show": "コスパが良く、ベータ中は半額",
+   "part": 1
+  },
+  {
+   "start": 25.062,
+   "end": 28.902,
+   "show": "続いてはグーグルのニュース",
+   "part": 2
+  },
+  {
+   "start": 29.152,
+   "end": 34.667,
+   "show": "ジェミニ4の2モデルのコードが流出",
+   "part": 2
+  },
+  {
+   "start": 34.917,
+   "end": 39.567,
+   "show": "利用者データへの兆候はなし",
+   "part": 2
+  },
+  {
+   "start": 40.367,
+   "end": 46.341,
+   "show": "最後はアンソロピックのニュース",
+   "part": 3
+  },
+  {
+   "start": 46.591,
+   "end": 52.617,
+   "show": "2年以上、意図せず送信",
+   "part": 3
+  },
+  {
+   "start": 52.867,
+   "end": 57.667,
+   "show": "データ削除と原則の公表へ",
+   "part": 3
+  },
+  {
+   "start": 58.467,
+   "end": 66.83,
+   "show": "新モデルと、安全・プライバシーの話題",
+   "part": 4
+  },
+  {
+   "start": 67.08,
+   "end": 70.76,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 7.869
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 7.869,
+   "end": 25.062
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.062,
+   "end": 40.367
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.367,
+   "end": 58.467
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 58.467,
+   "end": 71.76
+  }
+ ],
+ "made_at": "2027-01-02T14:18:58"
+}

@@ -1,0 +1,131 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-10",
+ "lang": "ja",
+ "title": "12月の開発者ノート、次元アリーナβ第2期",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月十日木曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月10日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は一本のニュースをお届けします。",
+   "show": "今日は1本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "12月の開発者ノート",
+   "points": [
+    "一年をふり返る",
+    "次元アリーナβが第2期",
+    "正式開始へデータ分析"
+   ],
+   "details": [
+    "12周年アップデート、新しいディメンション・インフェラス、デッキプリセット、指輪物語とフリーレンのコラボなどを今年の出来事として挙げた",
+    "先月始まったディメンションアリーナのβは第2期に入った。第1期は2014年の配信開始時のモンスター、第2期は初期の星5の光と闇のモンスターが対象",
+    "正式シーズンに向け、戦闘数、勝率、ランキング、スコアの分布などを分析し、モンスターの範囲やルール、報酬のしくみも検討を続けている"
+   ],
+   "lines": [
+    {
+     "say": "サマナーズウォーの開発チームが、12月の開発者ノートを公開しました。",
+     "show": "12月の開発者ノートが公開"
+    },
+    {
+     "say": "先月始まった、ディメンションアリーナのベータは第2期に入り、初期の星5の、光と闇のモンスターが登場しています。",
+     "show": "次元アリーナβ第2期は光闇★5"
+    },
+    {
+     "say": "運営は正式開始に向けて、勝率などのデータを分析しているそうです。どんな形になるか楽しみですね。",
+     "show": "正式開始に向けデータを分析"
+    }
+   ],
+   "url": "https://store.steampowered.com/news/app/2426960/view/688650672310059072",
+   "link": {
+    "url": "https://store.steampowered.com/news/app/2426960/view/688650672310059072",
+    "title": "サマナーズウォー: Sky Arena－December Developer's Note－Steamニュース",
+    "site": "store.steampowered.com",
+    "description": "Greetings from the Summoners War Dev Team! December, the final month of the year, is already here. Looking at the calendar with just one page left, we can't help but feel how quickly this year has passed. We wonder what kind of year it has been for you. Looking back, it has been another eventful yea",
+    "image": "https://clan.fastly.steamstatic.com/images/44752586/dccc3f1c0cbcc2747b0d5535e6b62ed7572d2c9d.jpg",
+    "icon": "https://store.steampowered.com/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、ディメンションアリーナの正式開始に向けた準備の話題でした。",
+   "show": "次元アリーナ正式開始へ準備進む"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 37.71,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.92,
+   "show": "サマナ朝通信です。12月10日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.17,
+   "end": 7.314,
+   "show": "今日は1本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.114,
+   "end": 12.786,
+   "show": "12月の開発者ノートが公開",
+   "part": 1
+  },
+  {
+   "start": 13.036,
+   "end": 20.695,
+   "show": "次元アリーナβ第2期は光闇★5",
+   "part": 1
+  },
+  {
+   "start": 20.945,
+   "end": 27.579,
+   "show": "正式開始に向けデータを分析",
+   "part": 1
+  },
+  {
+   "start": 28.379,
+   "end": 32.422,
+   "show": "次元アリーナ正式開始へ準備進む",
+   "part": 2
+  },
+  {
+   "start": 32.672,
+   "end": 36.715,
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "part": 2
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.114
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.114,
+   "end": 28.379
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 28.379,
+   "end": 37.71
+  }
+ ],
+ "made_at": "2026-12-10T14:23:47"
+}

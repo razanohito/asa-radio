@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-09",
+ "lang": "ja",
+ "title": "ウィンドウズ更新の証明書、2027年に期限",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月九日水曜日、おはようございます。",
+   "show": "あさテックラジオです。12月9日水曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "更新の証明書が期限へ",
+   "points": [
+    "2027年5月と6月に期限",
+    "多くは月例更新で対応",
+    "放置すると更新不能に"
+   ],
+   "details": [
+    "Windows Updateの証明書の一部が2027年5月17日と6月19日に有効期限を迎え、入れ替えが行われる",
+    "多くのデバイスは月次アップデートに新しい証明書が含まれる。一部のバージョンではIT部門による対応が必要",
+    "更新しなかったデバイスは期限後に接続できなくなる。Microsoft Updateカタログから更新を入手すれば回復できる"
+   ],
+   "lines": [
+    {
+     "say": "マイクロソフトが、ウィンドウズアップデートの証明書の入れ替えに備えて、パソコンを最新に保つよう改めて呼びかけました。",
+     "show": "マイクロソフトが再告知"
+    },
+    {
+     "say": "証明書の一部は、二〇二七年の五月と六月に期限を迎えます。多くのパソコンは、毎月の更新で新しい証明書が入ります。",
+     "show": "2027年5月・6月に期限"
+    },
+    {
+     "say": "長く更新していないパソコンは、期限のあと、ウィンドウズアップデートにつながらなくなるおそれがあります。",
+     "show": "未更新の端末は接続できなくなる"
+    }
+   ],
+   "url": "https://pc.watch.impress.co.jp/docs/news/2163137.html",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2163137.html",
+    "title": "Windows Update証明書が2027年に期限切れ、Microsoftが再告知",
+    "site": "PC Watch",
+    "description": "長期間更新していないWindows PCは、2027年の半ばからWindows Updateを利用できなくなる可能性がある。Microsoftは12月7日(現地時間)、Windows Updateの公式X(旧Twitter)アカウントにて、デバイスを最新の状態に保つよう改めて呼びかけた。2027年に実施されるWindows Update証明書の入れ替えに備えるためだ。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2163/137/1.png",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "アップルのサービス障害",
+   "points": [
+    "9日午前9時半ごろから",
+    "App Storeなどが不調",
+    "課金できないとの声"
+   ],
+   "details": [
+    "12月9日午前9時半ごろから、米Appleの一部サービスで障害が発生している",
+    "App Store、Apple Music、iTunes Store、Apple TVが利用しにくい状態",
+    "SNSでは「音楽が聞けない」「アプリがダウンロードできない」「ゲームに課金できない」といった投稿が見られる"
+   ],
+   "lines": [
+    {
+     "say": "続いては、アップルのサービスで起きている障害です。九日の午前九時半ごろから、一部のサービスが使いにくくなっています。",
+     "show": "Appleの一部サービスで障害"
+    },
+    {
+     "say": "対象は、アップストアやアップルミュージック、アイチューンズストア、アップルティービーです。",
+     "show": "App Store、Apple Musicなど"
+    },
+    {
+     "say": "エスエヌエスでは、アプリがダウンロードできない、ゲームに課金できない、といった声が上がっています。",
+     "show": "「課金できない」などの声"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+    "title": "Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数",
+    "site": "ITmedia NEWS",
+    "description": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003858/10014144/2048",
+    "icon": null
+   }
+  },
+  {
+   "label": "プレステのディスク",
+   "points": [
+    "新作のディスクは2028年1月で終了",
+    "注文の締め切りは2027年12月1日",
+    "注文済みなら後でも発売可"
+   ],
+   "details": [
+    "ソニーは7月、2028年1月から新作ゲームのPlayStation用ディスクの生産をやめると発表していた",
+    "Game Fileによると、新作のディスク注文は2027年12月1日までに出すようパブリッシャーに伝えた",
+    "期限内に注文すれば、2028年1月以降でも発売できる。期限前に発売したゲームのディスクの再注文も可能"
+   ],
+   "lines": [
+    {
+     "say": "次は、プレイステーションの新作ゲームのディスクについてです。",
+     "show": "PS5新作のディスク、締め切り判明"
+    },
+    {
+     "say": "ソニーは、新作ディスクの注文を、二〇二七年十二月一日までに出すよう、ゲーム会社に伝えたそうです。",
+     "show": "注文は2027年12月1日まで"
+    },
+    {
+     "say": "期限までに注文すれば、二〇二八年になってもディスク版を発売できます。ディスク派には、少しほっとする話ですね。",
+     "show": "2028年以降の発売も可能"
+    }
+   ],
+   "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+   "link": {
+    "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+    "title": "Brand-new PS5 games can ship on disc in 2028",
+    "site": "The Verge",
+    "description": "Sony shared more details about its disc phase-out with publishers.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、パソコンの更新の備えと、サービス障害、ゲームのディスクの話題をお届けしました。",
+   "show": "更新の備え、障害、ディスクの話題"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 85.53,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.176,
+   "show": "あさテックラジオです。12月9日水曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.426,
+   "end": 7.57,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.37,
+   "end": 15.89,
+   "show": "マイクロソフトが再告知",
+   "part": 1
+  },
+  {
+   "start": 16.14,
+   "end": 25.623,
+   "show": "2027年5月・6月に期限",
+   "part": 1
+  },
+  {
+   "start": 25.873,
+   "end": 32.294,
+   "show": "未更新の端末は接続できなくなる",
+   "part": 1
+  },
+  {
+   "start": 33.094,
+   "end": 41.201,
+   "show": "Appleの一部サービスで障害",
+   "part": 2
+  },
+  {
+   "start": 41.451,
+   "end": 47.008,
+   "show": "App Store、Apple Musicなど",
+   "part": 2
+  },
+  {
+   "start": 47.258,
+   "end": 53.53,
+   "show": "「課金できない」などの声",
+   "part": 2
+  },
+  {
+   "start": 54.33,
+   "end": 57.914,
+   "show": "PS5新作のディスク、締め切り判明",
+   "part": 3
+  },
+  {
+   "start": 58.164,
+   "end": 65.545,
+   "show": "注文は2027年12月1日まで",
+   "part": 3
+  },
+  {
+   "start": 65.795,
+   "end": 73.859,
+   "show": "2028年以降の発売も可能",
+   "part": 3
+  },
+  {
+   "start": 74.659,
+   "end": 80.782,
+   "show": "更新の備え、障害、ディスクの話題",
+   "part": 4
+  },
+  {
+   "start": 81.032,
+   "end": 84.531,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.37
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.37,
+   "end": 33.094
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.094,
+   "end": 54.33
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 54.33,
+   "end": 74.659
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 74.659,
+   "end": 85.53
+  }
+ ],
+ "made_at": "2026-12-09T14:19:34"
+}

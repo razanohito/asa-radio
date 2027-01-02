@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "lang": "ja",
+ "title": "グーグル、新しいGeminiエージェント",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月十五日火曜日、おはようございます。",
+   "show": "あさAIラジオです。12月15日火曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ジェミニエージェント",
+   "points": [
+    "連続した会話で用事を処理",
+    "毎朝の概要を表示",
+    "ライブも作業を継続"
+   ],
+   "details": [
+    "グーグルが、継続的な会話でタスクを進める「Geminiエージェント」を無料で展開すると発表。まず米国、カナダ、豪州、韓国が対象で、日本は未対応",
+    "毎朝、最優先事項や予定の重複、受信トレイとカレンダーの重要な更新をまとめた概要を表示する",
+    "Gemini Liveも、会話が途切れても作業を続けられるように。12月15日から順次、日本を含む70以上の言語で使える"
+   ],
+   "lines": [
+    {
+     "say": "グーグルが、ジェミニとの続いた会話で用事を片付けていく、新しいジェミニエージェントを発表しました。",
+     "show": "Google「Geminiエージェント」発表"
+    },
+    {
+     "say": "毎朝、その日の最優先事項や、予定の重なりなどをまとめて教えてくれるそうです。まずはアメリカなど四か国向けで、日本はまだです。",
+     "show": "まず米・加・豪・韓で、日本は未対応"
+    },
+    {
+     "say": "声で話せるジェミニライブも、会話が途切れても作業を続けられるようになり、こちらは日本語でも順次使えます。",
+     "show": "Gemini Liveは日本語でも順次"
+    }
+   ],
+   "url": "https://gigazine.net/news/20261215-gemini-agent/",
+   "link": {
+    "url": "https://gigazine.net/news/20261215-gemini-agent/",
+    "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
+    "site": "GIGAZINE",
+    "description": "GoogleがAIモデル・Geminiとの継続的な会話を通じてタスクを完了させる「Geminiエージェント」を無料でグローバル展開することを発表しました。",
+    "image": "https://i.gzn.jp/img/2026/12/15/gemini-agent/00.png",
+    "icon": "https://gigazine.net/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "声でPC操作スカイダイブ",
+   "points": [
+    "声でパソコンを操作",
+    "1分に300回クリック",
+    "プロ向けで計算量大"
+   ],
+   "details": [
+    "オープンエーアイが、チャットジーピーティーのデスクトップアプリで、声でパソコンを操作できる機能「Skydive」を公開",
+    "最速モードでは1分間に300回クリックでき、同社の既存の音声機能より17倍速いという",
+    "Proユーザー向けで、月100ドルのプランでは週5時間、月500ドルでは週25時間使える"
+   ],
+   "lines": [
+    {
+     "say": "続いては、オープンエーアイが、声でパソコンを操作できる新機能、スカイダイブを公開しました。",
+     "show": "OpenAI、声でPCを操作「Skydive」"
+    },
+    {
+     "say": "いちばん速いモードでは、一分間に三百回もクリックできるそうです。",
+     "show": "最速で1分間に300回クリック"
+    },
+    {
+     "say": "プロ向けの機能で、月百ドルのプランだと、使えるのは週に五時間ほどとのことです。",
+     "show": "月100ドルのプランで週5時間"
+    }
+   ],
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "link": {
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "title": "OpenAI's Skydive offers high-speed voice-controlled computer use | TechCrunch",
+    "site": "TechCrunch",
+    "description": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+    "icon": "https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=180"
+   }
+  },
+  {
+   "label": "サカナコード公開",
+   "points": [
+    "オープンソースで公開",
+    "まずマック向け",
+    "先着で10ドル分無料"
+   ],
+   "details": [
+    "サカナエーアイが12月15日、オープンソースのコーディングエージェント「Sakana Code」を発表。コアエンジンとCLIをGitHubで公開する",
+    "まずmacOS向けアプリと、macOS・Linux向けCLIとして展開。資料をもとにレポートやグラフも作れる",
+    "2027年1月31日まで、先着5000アカウントにクレジット10ドル分を無料で提供する"
+   ],
+   "lines": [
+    {
+     "say": "次は国内から。サカナエーアイが、プログラムづくりを手伝うエージェント、サカナコードをオープンソースで公開しました。",
+     "show": "Sakana AI「Sakana Code」公開"
+    },
+    {
+     "say": "まずはマック向けのアプリなどで提供され、資料からレポートやグラフも作れるそうです。",
+     "show": "まずmacOS向け、グラフ作成も"
+    },
+    {
+     "say": "来年一月末まで、先着五千アカウントに、十ドル分のクレジットが無料でもらえます。",
+     "show": "先着5000アカウントに10ドル分"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+    "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+    "site": "ITmedia AI＋",
+    "description": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。（1/2 ページ）",
+    "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/15/2000004039/10014779/2048",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、グーグルとオープンエーアイのエージェント、そしてサカナエーアイの新しい道具の話題でした。",
+   "show": "エージェントの話題がそろった一日"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 79.18,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.027,
+   "show": "あさAIラジオです。12月15日火曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.277,
+   "end": 7.378,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.178,
+   "end": 14.354,
+   "show": "Google「Geminiエージェント」発表",
+   "part": 1
+  },
+  {
+   "start": 14.604,
+   "end": 23.98,
+   "show": "まず米・加・豪・韓で、日本は未対応",
+   "part": 1
+  },
+  {
+   "start": 24.23,
+   "end": 31.131,
+   "show": "Gemini Liveは日本語でも順次",
+   "part": 1
+  },
+  {
+   "start": 31.931,
+   "end": 38.321,
+   "show": "OpenAI、声でPCを操作「Skydive」",
+   "part": 2
+  },
+  {
+   "start": 38.571,
+   "end": 42.859,
+   "show": "最速で1分間に300回クリック",
+   "part": 2
+  },
+  {
+   "start": 43.109,
+   "end": 48.431,
+   "show": "月100ドルのプランで週5時間",
+   "part": 2
+  },
+  {
+   "start": 49.231,
+   "end": 56.549,
+   "show": "Sakana AI「Sakana Code」公開",
+   "part": 3
+  },
+  {
+   "start": 56.799,
+   "end": 61.684,
+   "show": "まずmacOS向け、グラフ作成も",
+   "part": 3
+  },
+  {
+   "start": 61.934,
+   "end": 67.779,
+   "show": "先着5000アカウントに10ドル分",
+   "part": 3
+  },
+  {
+   "start": 68.579,
+   "end": 74.254,
+   "show": "エージェントの話題がそろった一日",
+   "part": 4
+  },
+  {
+   "start": 74.504,
+   "end": 78.184,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.178
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.178,
+   "end": 31.931
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.931,
+   "end": 49.231
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.231,
+   "end": 68.579
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 68.579,
+   "end": 79.18
+  }
+ ],
+ "made_at": "2026-12-15T14:18:49"
+}

@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-23",
+ "lang": "ja",
+ "title": "金融向けチャットジーピーティーが新モデルで強化",
+ "opening": [
+  {
+   "say": "あさエーアイラジオです。十二月二十三日水曜日、おはようございます。",
+   "show": "あさAIラジオです。12月23日水曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "金融向けAIを強化",
+   "points": [
+    "新モデルで金融の推論が向上",
+    "条件で企業を探す機能",
+    "外部の金融データも追加"
+   ],
+   "details": [
+    "オープンAIは今月出したGPT-6.3 Astraを使い、金融向けChatGPTを更新。社内の投資銀行業務56課題で平均50.9%、Claude Fable 5.2は46.8%で、課題あたりの費用は約70%低いという",
+    "投資の条件に合う企業を探すCompany Screenersと、より正確な金融検索を追加。長い開示資料の脚注に埋もれた情報も見つけやすくした",
+    "LSEGのコンセンサス予想と、Grata Intelligenceの未上場企業データも加わった"
+   ],
+   "lines": [
+    {
+     "say": "オープンエーアイが、金融のお仕事向けのチャットジーピーティーを更新しました。",
+     "show": "OpenAIが金融向けChatGPTを更新"
+    },
+    {
+     "say": "今月出した新モデル、ジーピーティー6.3アストラを使い、投資銀行の社内課題では平均50.9パーセントのスコアだったそうです。",
+     "show": "GPT-6.3 Astraで社内課題50.9%"
+    },
+    {
+     "say": "条件に合う企業を探す機能や、外部の金融データも加わりました。専門家の調べものが速くなりそうですね。",
+     "show": "企業を探す機能や金融データも"
+    }
+   ],
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "link": {
+    "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "site": "OpenAI",
+    "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "AIどうしで予定調整",
+   "points": [
+    "ミューズどうしが会話",
+    "共有する範囲は自分で選ぶ",
+    "スペースも共有できる"
+   ],
+   "details": [
+    "メタは「Muse Network」を発表。家族や友人、同僚のMuseとつながり、送り迎えや旅行の計画などを裏で調整し合う",
+    "誰とつながり、何を共有するかは利用者が選ぶ。エージェントどうしは暗号化された通信でやりとりし、会話は接続ページでリアルタイムに見られる",
+    "Muse内で作れる「スペース」も他の利用者と共有でき、公開・非公開を選べる。WhatsAppでも使えるようになるという"
+   ],
+   "lines": [
+    {
+     "say": "続いては、メタのエーアイエージェント、ミューズのニュースです。",
+     "show": "続いてはMetaのMuseのニュース"
+    },
+    {
+     "say": "新しいミューズネットワークで、家族や友人、同僚のミューズどうしが話し合って、予定を調整できるようになりました。",
+     "show": "Museどうしで予定を調整"
+    },
+    {
+     "say": "何を共有するかは自分で選べて、やりとりはリアルタイムで見られるそうです。",
+     "show": "共有範囲を選べ、会話も見られる"
+    }
+   ],
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "link": {
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "title": "Meta Muses can now talk to each other",
+    "site": "The Verge",
+    "description": "Muse Network is a social system for Meta’s AI agents.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "楽天とみずほのAI活用",
+   "points": [
+    "分析が数週間から数分に",
+    "約100のDWHを横断",
+    "みずほは数千のエージェントへ"
+   ],
+   "details": [
+    "楽天はDatabricksのAIアシスタントGenieで、自然言語でデータを分析。2〜3週間かかっていた問い合わせに数分で答えられるようになったという",
+    "グループ内の約100のDWHを、データを動かさずに横断して使えるデータハブ「Rakuten Databridge」を整えた",
+    "みずほFGはAI活用に今後3年で1000億円規模の予算。数千規模になると見込むAIエージェントの稼働状況・コスト・利用状況をダッシュボードで見える化する"
+   ],
+   "lines": [
+    {
+     "say": "次は、日本の企業の話題です。データ基盤のイベントに、楽天とみずほが登壇しました。",
+     "show": "次は楽天とみずほの話題"
+    },
+    {
+     "say": "楽天は、言葉で質問できるエーアイを使い、2〜3週間かかっていた分析が数分で終わるようになったそうです。",
+     "show": "楽天、分析が数週間→数分に"
+    },
+    {
+     "say": "みずほは、数千になると見込むエーアイエージェントを、まとめて管理する仕組みを紹介しました。",
+     "show": "みずほ、数千のAIを一元管理へ"
+    }
+   ],
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+   "link": {
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+    "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+    "site": "ITmedia AI＋",
+    "description": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+    "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/23/2000004311/10015684/2048",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、仕事の現場で広がるエーアイの話題が中心でした。",
+   "show": "今日は仕事で広がるAIの話題でした"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさエーアイラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 76.09,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.389,
+   "show": "あさAIラジオです。12月23日水曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.639,
+   "end": 7.741,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.541,
+   "end": 12.861,
+   "show": "OpenAIが金融向けChatGPTを更新",
+   "part": 1
+  },
+  {
+   "start": 13.111,
+   "end": 21.58,
+   "show": "GPT-6.3 Astraで社内課題50.9%",
+   "part": 1
+  },
+  {
+   "start": 21.83,
+   "end": 29.019,
+   "show": "企業を探す機能や金融データも",
+   "part": 1
+  },
+  {
+   "start": 29.819,
+   "end": 33.521,
+   "show": "続いてはMetaのMuseのニュース",
+   "part": 2
+  },
+  {
+   "start": 33.771,
+   "end": 41.44,
+   "show": "Museどうしで予定を調整",
+   "part": 2
+  },
+  {
+   "start": 41.69,
+   "end": 46.287,
+   "show": "共有範囲を選べ、会話も見られる",
+   "part": 2
+  },
+  {
+   "start": 47.087,
+   "end": 53.295,
+   "show": "次は楽天とみずほの話題",
+   "part": 3
+  },
+  {
+   "start": 53.545,
+   "end": 60.959,
+   "show": "楽天、分析が数週間→数分に",
+   "part": 3
+  },
+  {
+   "start": 61.209,
+   "end": 66.702,
+   "show": "みずほ、数千のAIを一元管理へ",
+   "part": 3
+  },
+  {
+   "start": 67.502,
+   "end": 71.161,
+   "show": "今日は仕事で広がるAIの話題でした",
+   "part": 4
+  },
+  {
+   "start": 71.411,
+   "end": 75.091,
+   "show": "それでは今日も、いってらっしゃい。あさAIラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.541
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.541,
+   "end": 29.819
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 29.819,
+   "end": 47.087
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.087,
+   "end": 67.502
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 67.502,
+   "end": 76.09
+  }
+ ],
+ "made_at": "2026-12-23T14:19:53"
+}

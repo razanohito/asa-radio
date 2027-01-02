@@ -1,0 +1,251 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-08",
+ "lang": "ja",
+ "title": "3COINSなどの通販、会員960万件流出",
+ "opening": [
+  {
+   "say": "あさテックラジオです。十二月八日火曜日、おはようございます。",
+   "show": "あさテックラジオです。12月8日火曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "通販で960万件流出",
+   "points": [
+    "パルの通販に不正アクセス",
+    "退会者を含む約960万件",
+    "カード情報は含まれず"
+   ],
+   "details": [
+    "3COINSなどを展開するパルが12月8日に発表。12月1日に不正アクセスが判明し、システムの一部の脆弱性が悪用された",
+    "氏名、メールアドレス、ハッシュ化されたパスワード、住所、電話番号など。うち約408万件は注文情報を含む",
+    "クレジットカード情報は保持していない。念のためパスワードの変更と、使い回しているほかのサービスの変更も呼び掛け"
+   ],
+   "lines": [
+    {
+     "say": "スリーコインズなどを展開するパルの公式通販サイト、パルクローゼットが不正アクセスを受けました。",
+     "show": "PAL CLOSETに不正アクセス"
+    },
+    {
+     "say": "退会した人を含む、約九百六十万件の会員情報が流出したと判断したそうです。クレジットカード情報は含まれません。",
+     "show": "会員情報約960万件が流出"
+    },
+    {
+     "say": "同じパスワードをほかで使い回している人は、そちらも変えておくと安心です。",
+     "show": "パスワードの使い回しに注意"
+    }
+   ],
+   "url": "https://internet.watch.impress.co.jp/docs/news/2162830.html",
+   "link": {
+    "url": "https://internet.watch.impress.co.jp/docs/news/2162830.html",
+    "title": "3COINSなどの運営元の通販サイト「PAL CLOSET」に不正アクセス、会員情報約960万件が流出",
+    "site": "INTERNET Watch",
+    "description": "株式会社パルは12月8日、同社が運営する通販サイト「PAL CLOSET」のシステムが不正アクセスを受け、会員の個人情報約960万件が「外部へ流出したものと判断しております」と発表した。",
+    "image": "https://internet.watch.impress.co.jp/img/iw/list/2162/830/01.png",
+    "icon": "https://internet.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "宇宙望遠鏡の初画像",
+   "points": [
+    "ローマン宇宙望遠鏡",
+    "最初の7枚を公開",
+    "天の川の中心も"
+   ],
+   "details": [
+    "ナサが、8月に打ち上げたナンシー・グレース・ローマン宇宙望遠鏡の最初の7枚の画像を公開した",
+    "天の川銀河の中心を写した100億画素の画像や、りゅうこつ座の星雲の画像、オリオン大星雲などが含まれる",
+    "太陽系の外の惑星や、ダークマター、ダークエネルギーを調べるための望遠鏡。10万個を超す新たな系外惑星の発見も期待"
+   ],
+   "lines": [
+    {
+     "say": "続いては宇宙の話題です。ナサが、八月に打ち上げたローマン宇宙望遠鏡の、最初の画像を公開しました。",
+     "show": "NASAのローマン望遠鏡が初画像"
+    },
+    {
+     "say": "公開されたのは七枚で、天の川銀河の中心を写した、百億画素の画像も含まれています。",
+     "show": "天の川の中心は100億画素"
+    },
+    {
+     "say": "この望遠鏡は、太陽系の外の惑星や、ダークマターなどを調べるために使われます。",
+     "show": "系外惑星やダークマターを調査"
+    }
+   ],
+   "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+   "link": {
+    "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+    "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+    "site": "The Verge",
+    "description": "The Milky Way in 10 billion pixels.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0%2C2.547352578574%2C100%2C94.905294842852&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "消せない原因を表示",
+   "points": [
+    "ウィンドウズ11の試験版",
+    "使用中のアプリ名を表示",
+    "段階的に展開"
+   ],
+   "details": [
+    "マイクロソフトが12月4日、Experimentalチャネル向けにInsider Previewビルド26340.10147を公開した",
+    "ほかのアプリが使っていてフォルダーを操作できないとき、エクスプローラーが可能な限りそのアプリ名を表示する",
+    "すべての場合に表示されるわけではないようで、機能は段階的に展開されるため、すぐには使えない場合がある"
+   ],
+   "lines": [
+    {
+     "say": "次は、ウィンドウズ十一の小さいけれどうれしい改良です。",
+     "show": "Windows 11の改良"
+    },
+    {
+     "say": "ほかのアプリが使っていてフォルダーを消せないとき、エクスプローラーが、そのアプリの名前をできる限り表示するようになります。",
+     "show": "フォルダーを使うアプリ名を表示"
+    },
+    {
+     "say": "いまは試験版での提供で、段階的に広がっていくそうです。",
+     "show": "試験版で段階的に展開"
+    }
+   ],
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162789.html",
+   "link": {
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162789.html",
+    "title": "消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ",
+    "site": "PC Watch",
+    "description": "不要になったフォルダーを削除しようとしたら「別のプログラムがこのフォルダーまたはファイルを開いているので、操作を完了できません」といわれ、片っ端からアプリを閉じては削除を試みた……という経験はないだろうか。Microsoftが12月4日(現地時間)に、Experimentalチャネル向けに公開したWindows 11のInsider Previewビルド26340.10147で、ついにこの悩みを解消する改良を加えた。",
+    "image": "https://pc.watch.impress.co.jp/img/pcw/list/2162/789/1.png",
+    "icon": "https://pc.watch.impress.co.jp/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、大規模な情報流出と、宇宙望遠鏡の初画像、そしてウィンドウズの便利な改良をお伝えしました。",
+   "show": "情報流出、宇宙望遠鏡、Windowsの改良"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 78.06,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.92,
+   "show": "あさテックラジオです。12月8日火曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.17,
+   "end": 7.314,
+   "show": "今日は3本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.114,
+   "end": 14.045,
+   "show": "PAL CLOSETに不正アクセス",
+   "part": 1
+  },
+  {
+   "start": 14.295,
+   "end": 22.935,
+   "show": "会員情報約960万件が流出",
+   "part": 1
+  },
+  {
+   "start": 23.185,
+   "end": 27.835,
+   "show": "パスワードの使い回しに注意",
+   "part": 1
+  },
+  {
+   "start": 28.635,
+   "end": 36.091,
+   "show": "NASAのローマン望遠鏡が初画像",
+   "part": 2
+  },
+  {
+   "start": 36.341,
+   "end": 42.667,
+   "show": "天の川の中心は100億画素",
+   "part": 2
+  },
+  {
+   "start": 42.917,
+   "end": 48.687,
+   "show": "系外惑星やダークマターを調査",
+   "part": 2
+  },
+  {
+   "start": 49.487,
+   "end": 53.242,
+   "show": "Windows 11の改良",
+   "part": 3
+  },
+  {
+   "start": 53.492,
+   "end": 60.767,
+   "show": "フォルダーを使うアプリ名を表示",
+   "part": 3
+  },
+  {
+   "start": 61.017,
+   "end": 65.059,
+   "show": "試験版で段階的に展開",
+   "part": 3
+  },
+  {
+   "start": 65.859,
+   "end": 73.315,
+   "show": "情報流出、宇宙望遠鏡、Windowsの改良",
+   "part": 4
+  },
+  {
+   "start": 73.565,
+   "end": 77.064,
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.114
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.114,
+   "end": 28.635
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.635,
+   "end": 49.487
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.487,
+   "end": 65.859
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 65.859,
+   "end": 78.06
+  }
+ ],
+ "made_at": "2026-12-08T14:19:38"
+}

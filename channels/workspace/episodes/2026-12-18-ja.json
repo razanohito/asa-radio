@@ -1,0 +1,311 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-18",
+ "lang": "ja",
+ "title": "マークダウンがスマホのドキュメントでも",
+ "opening": [
+  {
+   "say": "あさワークスペース通信です。十二月十八日金曜日、おはようございます。",
+   "show": "あさワークスペース通信です。12月18日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は四本のニュースをお届けします。",
+   "show": "今日は4本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "スマホでマークダウン",
+   "points": [
+    "スマホでも表示・編集",
+    "アンドロイドとiOSに対応",
+    "すべての利用者が対象"
+   ],
+   "details": [
+    "ドキュメントとドライブのモバイルアプリで、Markdownファイルのプレビュー、編集、共同編集ができるようになった",
+    "AndroidとiOSに対応し、ファイルは元の形式のまま扱える。管理者や利用者の設定はない",
+    "すべてのGoogle Workspaceのお客様と個人のGoogleアカウントが対象で、即時リリース・計画的リリースともに提供中"
+   ],
+   "lines": [
+    {
+     "say": "ドキュメントとドライブのスマホアプリで、マークダウンのファイルを表示、編集できるようになりました。",
+     "show": "スマホでMarkdownを表示・編集"
+    },
+    {
+     "say": "アンドロイドとアイオーエスに対応していて、ほかの人との共同編集もできます。",
+     "show": "AndroidとiOS、共同編集も"
+    },
+    {
+     "say": "ファイルは元の形式のままなので、外出先での資料の確認に便利ですね。",
+     "show": "元の形式のまま扱える"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
+    "title": "Google Workspace Updates: View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvdhB5kU0XvSPohx8AuwGNQ11oV0FXPeEhcUDo4Rljl2i_JA5tVqBDh_6PXSzmeSMNPqBYgcP_rXvIfMiJSxHZiJss9Emy0ib1ivrePCIpqzDtbfUGtCKZP64dNAQWvCpLm-y1rFnNa_8It7Wir49D1T1gzypYHntmNcZnU33Dhh1p7Ld2gj3jW8CY530/w1200-h630-p-k-no-nu/View,%20edit,%20and%20collaborate%20on%20Markdown%20(.md)%20files%20natively%20on%20Google%20Docs%20and%20Drive%20mobile%20apps%20-%207446.png",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "ワンクリックで絞り込み",
+   "points": [
+    "新しい「only」ボタン",
+    "一つの値だけを表示",
+    "ウェブ版のみ、順次展開"
+   ],
+   "details": [
+    "スプレッドシートの「値でフィルタ」で、項目にカーソルを合わせてOnlyボタンを押すと、その値だけを表示できる",
+    "この機能はウェブブラウザのスプレッドシートのみ。管理者や利用者の設定はなく、最初から有効",
+    "即時リリースは12月14日から、計画的リリースは2027年1月11日から順次展開（最大15日）。すべての利用者が対象"
+   ],
+   "lines": [
+    {
+     "say": "続いては、スプレッドシートです。フィルタで、一つの値だけをワンクリックで表示できるようになりました。",
+     "show": "スプレッドシートでワンクリック絞り込み"
+    },
+    {
+     "say": "値の一覧で項目にカーソルを合わせ、オンリーボタンを押すだけです。",
+     "show": "項目のOnlyボタンを押すだけ"
+    },
+    {
+     "say": "地域ごと、担当者ごとに順番に見ていくときに、チェックを外す手間が省けますよ。",
+     "show": "チェックを外す手間が省ける"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+    "title": "Google Workspace Updates: Filter data to a single value in one click in Google Sheets",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdYOWGZz1D6V7aA4BN3XiMB3RwWMxjasn5dHhnnNM60kUdL4j1jkg7CvtLn0FREBefgMMaqCrQ2boBqC_vdtSo9W-cAJpSpFlsdk7aBxOgXxxP6OL2km8zPTtKUYsJcKN75bjCxZyzjgHHB1R0Huu4EVRGcIK6tEnN32yJDwjvyTJcOJwNJCuXjE6he-8/w1200-h630-p-k-no-nu/Filter%20data%20to%20a%20single%20value%20in%20one%20click%20in%20Google%20Sheets.gif",
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "Vidsの動画化を強化",
+   "points": [
+    "動画の種類を選べる",
+    "長さや見た目も指定",
+    "資料の画像も自動で入る"
+   ],
+   "details": [
+    "ドキュメントやPDFから動画を作るとき、要約、売り込み、手順の解説から種類を選べ、本文をそのまま台本にもできる",
+    "長さは30秒、1分、2〜3分から選べ、3Dイラストなどの見た目や、自分の参考画像も使える",
+    "Business Starter以上、Enterprise Starter以上、Education Plusなどが対象。12月10日から順次展開（最大15日）"
+   ],
+   "lines": [
+    {
+     "say": "次は、ビッズです。ドキュメントやピーディーエフから作る動画が、より細かく作れるようになりました。",
+     "show": "Vids、資料からの動画づくりを強化"
+    },
+    {
+     "say": "要約や手順の解説など動画の種類と、三十秒から三分ほどまでの長さを選べます。",
+     "show": "動画の種類と長さを選べる"
+    },
+    {
+     "say": "資料の中の画像も、自動で動画に入れてくれるそうです。",
+     "show": "資料の画像も自動で入る"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
+    "title": "Google Workspace Updates: Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  },
+  {
+   "label": "監査ログを直接送信",
+   "points": [
+    "クラウドロギングへ送れる",
+    "ほぼリアルタイムで転送",
+    "特権管理者が有効にする"
+   ],
+   "details": [
+    "Gmailやドライブ、Chatなど選んだアプリの監査ログを、Google Cloud Loggingのプロジェクトへほぼリアルタイムで送れる",
+    "既定ではオフ。特権管理者が管理コンソールのレポート、データ統合から有効にする。課金を有効にしたプロジェクトが必要",
+    "Enterprise Standard・Plus、Education Standard・Plusなどが対象で、提供中。有効にする前のログは送られない"
+   ],
+   "lines": [
+    {
+     "say": "最後は、管理者の方向けです。ワークスペースの監査ログを、グーグルクラウドロギングへ直接送れるようになりました。",
+     "show": "監査ログをCloud Loggingへ直接送信"
+    },
+    {
+     "say": "ジーメールやドライブなど、選んだアプリのログを、ほぼリアルタイムで転送できます。",
+     "show": "選んだアプリのログを、ほぼリアルタイムで"
+    },
+    {
+     "say": "最初はオフなので、特権管理者が管理コンソールで有効にしてくださいね。",
+     "show": "既定はオフ、特権管理者が有効に"
+    }
+   ],
+   "url": "http://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+   "link": {
+    "url": "https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+    "title": "Google Workspace Updates: Stream Google Workspace audit log events directly to Google Cloud Logging",
+    "site": "Workspace Updates Blog",
+    "description": "",
+    "image": null,
+    "icon": "https://workspace.google.com/static/favicon.ico?cache=4926369"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、スマホやスプレッドシートの便利な機能と、管理者向けのログの話題でした。",
+   "show": "便利機能と管理者向けログの話題"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 111.59,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.491,
+   "show": "あさワークスペース通信です。12月18日金曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 7.741,
+   "end": 10.247,
+   "show": "今日は4本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.047,
+   "end": 18.429,
+   "show": "スマホでMarkdownを表示・編集",
+   "part": 1
+  },
+  {
+   "start": 18.679,
+   "end": 24.759,
+   "show": "AndroidとiOS、共同編集も",
+   "part": 1
+  },
+  {
+   "start": 25.009,
+   "end": 30.801,
+   "show": "元の形式のまま扱える",
+   "part": 1
+  },
+  {
+   "start": 31.601,
+   "end": 40.518,
+   "show": "スプレッドシートでワンクリック絞り込み",
+   "part": 2
+  },
+  {
+   "start": 40.768,
+   "end": 45.845,
+   "show": "項目のOnlyボタンを押すだけ",
+   "part": 2
+  },
+  {
+   "start": 46.095,
+   "end": 53.114,
+   "show": "チェックを外す手間が省ける",
+   "part": 2
+  },
+  {
+   "start": 53.914,
+   "end": 62.373,
+   "show": "Vids、資料からの動画づくりを強化",
+   "part": 3
+  },
+  {
+   "start": 62.623,
+   "end": 69.503,
+   "show": "動画の種類と長さを選べる",
+   "part": 3
+  },
+  {
+   "start": 69.753,
+   "end": 74.201,
+   "show": "資料の画像も自動で入る",
+   "part": 3
+  },
+  {
+   "start": 75.001,
+   "end": 84.611,
+   "show": "監査ログをCloud Loggingへ直接送信",
+   "part": 4
+  },
+  {
+   "start": 84.861,
+   "end": 91.251,
+   "show": "選んだアプリのログを、ほぼリアルタイムで",
+   "part": 4
+  },
+  {
+   "start": 91.501,
+   "end": 97.282,
+   "show": "既定はオフ、特権管理者が有効に",
+   "part": 4
+  },
+  {
+   "start": 98.082,
+   "end": 104.823,
+   "show": "便利機能と管理者向けログの話題",
+   "part": 5
+  },
+  {
+   "start": 105.073,
+   "end": 110.588,
+   "show": "それでは今日も、いってらっしゃい。あさワークスペース通信でした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.047
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.047,
+   "end": 31.601
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.601,
+   "end": 53.914
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 53.914,
+   "end": 75.001
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 75.001,
+   "end": 98.082
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 98.082,
+   "end": 111.59
+  }
+ ],
+ "made_at": "2026-12-18T14:22:03"
+}

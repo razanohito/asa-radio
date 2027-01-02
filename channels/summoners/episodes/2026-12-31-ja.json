@@ -1,0 +1,131 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-31",
+ "lang": "ja",
+ "title": "v9.4.4でワールドアリーナの新ルール",
+ "opening": [
+  {
+   "say": "サマナ朝通信です。十二月三十一日木曜日、おはようございます。",
+   "show": "サマナ朝通信です。12月31日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は一本のニュースをお届けします。",
+   "show": "今日は1本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "9.4.4の新ルール",
+   "points": [
+    "9.4.4に更新",
+    "新ルールは順に適用",
+    "ランク戦はシーズン40から"
+   ],
+   "details": [
+    "運営の告知によると、スチーム版がバージョン9.4.4に更新された。日本サーバーは日本時間の午後5時30分から",
+    "ワールドアリーナの新しい対戦ルールは、ノーマル対戦と親善対戦は12月30日の更新後から。チャレンジ対戦は太平洋時間1月1日午前0時のシーズン9から",
+    "ランキング対戦は太平洋時間1月4日午前0時のシーズン40から。スペシャルリーグや2対2のチーム対戦は、更新後に始まる回から"
+   ],
+   "lines": [
+    {
+     "say": "運営のお知らせによると、スチーム版がバージョン9.4.4に更新されたよ。日本サーバーは、日本時間の夕方5時半からだったね。",
+     "show": "Steam版がv9.4.4に更新"
+    },
+    {
+     "say": "ワールドアリーナの新しい対戦ルールは、順番に始まるの。チャレンジ対戦はシーズン9、ランキング対戦は1月4日のシーズン40からだよ。",
+     "show": "新ルールはランク戦シーズン40から"
+    },
+    {
+     "say": "更新の直前には、ワールドアリーナなどに入れない時間もあったみたい。ルールの中身は、お知らせで確かめておこうね。",
+     "show": "詳しくは公式のお知らせで"
+    }
+   ],
+   "url": "https://store.steampowered.com/news/app/2426960/view/617719704881991161",
+   "link": {
+    "url": "https://store.steampowered.com/news/app/2426960/view/617719704881991161",
+    "title": "サマナーズウォー: Sky Arena－v9.4.4 Update Notice－Steamニュース",
+    "site": "store.steampowered.com",
+    "description": "Greetings from Com2uS!\nv9.4.4 has been updated on Steam today, and an auto update will be held to install the new version.\nThe process won't take long, but you may experience a sudden crash if you are logged in when the update begins.\nPlease make sure to come back to the Village and end your game sa",
+    "image": "https://clan.fastly.steamstatic.com/images/44752586/e906ec9118f3249b575ca2e505eedadef7c19f4a.jpg",
+    "icon": "https://store.steampowered.com/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、9.4.4の更新と、ワールドアリーナの新ルールの始まる時期を紹介したよ。",
+   "show": "v9.4.4と新ルールの開始時期"
+  },
+  {
+   "say": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。"
+  }
+ ],
+ "highlight": 0,
+ "seconds": 47.99,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.496,
+   "show": "サマナ朝通信です。12月31日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.746,
+   "end": 7.89,
+   "show": "今日は1本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.69,
+   "end": 18.162,
+   "show": "Steam版がv9.4.4に更新",
+   "part": 1
+  },
+  {
+   "start": 18.412,
+   "end": 27.927,
+   "show": "新ルールはランク戦シーズン40から",
+   "part": 1
+  },
+  {
+   "start": 28.177,
+   "end": 35.494,
+   "show": "詳しくは公式のお知らせで",
+   "part": 1
+  },
+  {
+   "start": 36.294,
+   "end": 42.694,
+   "show": "v9.4.4と新ルールの開始時期",
+   "part": 2
+  },
+  {
+   "start": 42.944,
+   "end": 46.987,
+   "show": "それでは今日も、よいサマナーライフを。サマナ朝通信でした。",
+   "part": 2
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.69
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.69,
+   "end": 36.294
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 36.294,
+   "end": 47.99
+  }
+ ],
+ "made_at": "2026-12-31T14:20:53"
+}
