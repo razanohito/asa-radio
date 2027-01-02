@@ -1,0 +1,137 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2027-01-02",
+ "lang": "ja",
+ "title": "グーグル、ピクセル11を最大350ドル値上げ",
+ "opening": [
+  {
+   "say": "あさテックラジオです。一月二日土曜日、おはようございます。",
+   "show": "あさテックラジオです。1月2日土曜日、おはようございます。"
+  },
+  {
+   "say": "今日は三本のニュースをお届けします。",
+   "show": "今日は3本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ピクセル11値上げ",
+   "points": [
+    "全ラインナップで値上げ",
+    "最大で350ドル高く",
+    "メモリー市場のひっ迫が背景"
+   ],
+   "details": [
+    "グーグルがピクセル11シリーズ全体の価格を上げた。プロエックスエルやフォールドのモデルも対象になっている",
+    "ピクセル11プロの256ギガバイトは1099ドルから1199ドルに。1テラバイト版は1449ドルから1799ドルと350ドル上がった",
+    "この1年のテック業界の値上げの流れの一つで、AIの需要がメモリーやストレージの市場を圧迫していると記事は伝えている"
+   ],
+   "lines": [
+    {
+     "say": "まずは、グーグルが、スマホのピクセル11シリーズを値上げしたニュースです。",
+     "show": "グーグルがピクセル11を値上げ"
+    },
+    {
+     "say": "ピクセル11プロの1テラバイト版は、1449ドルから1799ドルになり、350ドル上がりました。",
+     "show": "1TB版は350ドル上昇"
+    },
+    {
+     "say": "背景には、エーアイの需要でメモリーの市場がひっ迫していることがあるそうです。",
+     "show": "メモリー市場のひっ迫が背景"
+    }
+   ],
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "link": {
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "site": "The Verge",
+    "description": "Google starts 2027 with a price hike.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "ドコモ箱根駅伝対策",
+   "points": [
+    "5G設備を増強",
+    "小田原に基地局を新設",
+    "dポイントの6%を寄付"
+   ],
+   "details": [
+    "1月2日と3日の第103回箱根駅伝で、沿道の観戦者や関係者のために、主に5Gのサブシックス帯の周波数を追加し設備を増強する",
+    "大手町には仮設基地局、芦ノ湖には移動基地局車を置く。山に囲まれた小田原中継所の近くには基地局を新設する",
+    "1月31日まで、d払いなどの券面を箱根駅伝デザインにすると、獲得ポイントの6%相当をドコモが関東学連に届ける"
+   ],
+   "lines": [
+    {
+     "say": "続いては、ドコモが、今日から始まる箱根駅伝にあわせて、通信の対策を強めるニュースです。",
+     "show": "続いてはドコモの箱根駅伝対策"
+    },
+    {
+     "say": "生中継を見ながら待つ人が増えていて、スタートやゴール、中継所で、5Gの設備を増やします。",
+     "show": "5G設備を増強"
+    },
+    {
+     "say": "山に囲まれた小田原中継所の近くには、基地局を新しく作るそうです。",
+     "show": "小田原中継所に基地局新設"
+    }
+   ],
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+   "link": {
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+    "title": "ドコモ、「第103回箱根駅伝」で通信対策強化　5G設備を増強、d払いでの応援施策も",
+    "site": "ケータイ Watch",
+    "description": "NTTドコモは、2027年1月2日・3日に開催される「第103回箱根駅伝」において、沿道で観戦する利用者や大会関係者の快適な通信環境を確保するため、通信ネットワークの対策を強化する。",
+    "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/063/04.jpg",
+    "icon": "https://k-tai.watch.impress.co.jp/favicon.ico"
+   }
+  },
+  {
+   "label": "録音データに不正アクセス",
+   "points": [
+    "12月15日に検知",
+    "録音や要約に不正アクセス",
+    "影響の人数は非公表"
+   ],
+   "details": [
+    "エーアイ録音機器のプラウドが、12月15日にサイバーセキュリティの事案を検知したと発表した",
+    "一部の利用者の録音、文字起こし、エーアイの要約が、権限のない者にアクセスされた。影響を受けた人には直接連絡するという",
+    "影響した人数は明らかにしていない。不正アクセスは遮断し、法執行機関に届け出て、外部の専門家も入れたとしている"
+   ],
+   "lines": [
+    {
+     "say": "最後は、録音機器のプラウドで、利用者の録音データに不正アクセスがあったニュースです。",
+     "show": "最後はプラウドのニュース"
+    },
+    {
+     "say": "一部の利用者の録音や文字起こし、要約に、権限のない者がアクセスしたそうです。",
+     "show": "録音・文字起こし・要約が対象"
+    },
+    {
+     "say": "会社は、影響を受けた人には直接連絡するとしていますが、人数は明らかにしていません。",
+     "show": "対象者へ直接連絡、人数は非公表"
+    }
+   ],
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "link": {
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "site": "The Verge",
+    "description": "The company doesn’t say how many were affected.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+    "icon": "https://www.theverge.com/static-assets/icons/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日は、スマホの値上げ、駅伝の通信対策、録音データの流出のニュースでした。",
+   "show": "Pixel値上げ、箱根駅伝、Plaud"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。あさテックラジオでした。",
+   "show": "それでは今日も、いってらっしゃい。あさテックラジオでした。"
+  }
+ ],
+ "highlight": 0
+}
